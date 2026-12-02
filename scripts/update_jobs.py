@@ -158,15 +158,43 @@ STRONG_KEYS = [
     "cloud", "cyber", "keamanan siber",
 ]
 
+# Kata "teknisi" terlalu umum: teknisi AC/listrik/las/laundry ikut lolos.
+# Teknisi hanya lolos bila judulnya menyebut konteks IT, atau ringkasannya
+# mengandung frasa teknis kuat (mis. teknisi jaringan di perusahaan ISP).
+TEKNISI_IT_KEYS = [
+    "komputer", "laptop", "jaringan", "server", "fiber", "optik",
+    "optic", "gps", "edc", "cctv", "printer", "network", "internet",
+    "wifi", "telekom", "software", "sistem", "elektronik",
+]
+# Sales/promotor hanya lolos bila yang dijual jelas produk/solusi IT;
+# sales engineer industri (valve, sensor, otomasi pabrik) tersaring.
+SALES_IT_KEYS = [
+    "software", "saas", "cloud", "erp", "solution", "solusi",
+    "teknologi", "technology", "network", "sistem", "digital",
+]
+
+def _word_in(text: str, word: str) -> bool:
+    return re.search(r"\b" + re.escape(word) + r"\b", text) is not None
+
 def it_role_gate(title: str, teaser: str = "") -> bool:
     t = title.lower()
+    s = (teaser or "").lower()
+    if "teknisi" in t:
+        if any(w in t for w in TEKNISI_IT_KEYS) or _word_in(t, "it") or _word_in(t, "pc"):
+            pass  # konteks IT jelas di judul — lanjut ke gerbang biasa
+        elif any(k in s for k in STRONG_KEYS):
+            return True
+        else:
+            return False
+    if "sales" in t or "promotor" in t:
+        if not (_word_in(t, "it") or any(w in t for w in SALES_IT_KEYS)):
+            return False
     for k in ROLE_KEYS:
         if len(k) >= 4:
             if k in t:
                 return True
-        elif re.search(r"\b" + re.escape(k) + r"\b", t):
+        elif _word_in(t, k):
             return True
-    s = (teaser or "").lower()
     return any(k in s for k in STRONG_KEYS)
 
 # ===== Sumber utama: API Jobstreet (SEEK), klasifikasi IT 6281 =====
