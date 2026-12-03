@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T02:40:53.262Z",
+ "fetchedAt": "2026-12-03T03:36:03.824Z",
  "jobs": [
   {
    "id": "96091810",
@@ -87,7 +87,7 @@
    "summary": "TANGGUNG JAWAB & TUGAS UTAMA:  Melakukan perencanaan, pengembangan, perawatan dan perbaikan sistem Informasi teknologi.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96137352",
    "cityQuery": "surabaya"
@@ -210,6 +210,19 @@
    "cityQuery": "surabaya"
   },
   {
+   "id": "96171496",
+   "title": "IT Implementor - System/ERP",
+   "company": "PT Solusi Mudah Satu Mitra Bersama",
+   "location": "Sidoarjo, Jawa Timur",
+   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
+   "posted": "5 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96171496",
+   "cityQuery": "surabaya"
+  },
+  {
    "id": "95802016",
    "title": "IT STAFF",
    "company": "PT Mitracitra Mandirioffset",
@@ -262,19 +275,6 @@
    "cityQuery": "surabaya"
   },
   {
-   "id": "96114033",
-   "title": "Core Network Specialist",
-   "company": "PT Dutakom Wibawa Putra (D~NET)",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Manage critical network infrastructure. Competitive salary, training & career growth in modern tech environment.",
-   "subClassification": "Administrasi Jaringan & Sistem",
-   "salary": "",
-   "posted": "7 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96114033",
-   "cityQuery": "surabaya"
-  },
-  {
    "id": "96164001",
    "title": "Sales Engineer",
    "company": "PT Tempsens Asia jaya",
@@ -308,22 +308,22 @@
    "summary": "Provide technical support when needed and recommend troubleshooting for application's technical issue",
    "subClassification": "Teknik Industri",
    "salary": "",
-   "posted": "21 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95821636",
    "cityQuery": "surabaya"
   },
   {
-   "id": "96171496",
-   "title": "IT Implementator - System/ERP",
-   "company": "PT Solusi Mudah Satu Mitra Bersama",
-   "location": "Sidoarjo, Jawa Timur",
-   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
-   "subClassification": "Analis Bisnis/Sistem",
-   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
-   "posted": "5 hari yang lalu",
+   "id": "96114033",
+   "title": "Core Network Specialist",
+   "company": "PT Dutakom Wibawa Putra (D~NET)",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Manage critical network infrastructure. Competitive salary, training & career growth in modern tech environment.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96171496",
+   "url": "https://id.jobstreet.com/id/job/96114033",
    "cityQuery": "surabaya"
   },
   {
@@ -405,19 +405,6 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "96091810",
-   "title": "IT Supervisor",
-   "company": "PT Indofood Sukses Makmur Tbk (Divisi Bogasari)",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Provide management and control system for operational and strategic activities",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "8 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96091810",
-   "cityQuery": "sidoarjo"
-  },
-  {
    "id": "95881296",
    "title": "IT Officer",
    "company": "PT Panca Aditya Sejahtera",
@@ -428,6 +415,19 @@
    "posted": "19 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95881296",
+   "cityQuery": "sidoarjo"
+  },
+  {
+   "id": "96091810",
+   "title": "IT Supervisor",
+   "company": "PT Indofood Sukses Makmur Tbk (Divisi Bogasari)",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Provide management and control system for operational and strategic activities",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "8 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96091810",
    "cityQuery": "sidoarjo"
   },
   {
@@ -457,6 +457,19 @@
    "cityQuery": "sidoarjo"
   },
   {
+   "id": "96268767",
+   "title": "IT & Social Media",
+   "company": "PT. Marthys Orthopaedic Indonesia",
+   "location": "Prigen, Jawa Timur",
+   "summary": "Mengelola dan memelihara sistem ERP, database, IoT serta mengembangkan otomasi untuk mendukung kelancaran operasional pabrik.",
+   "subClassification": "Pemasaran Digital & Pencarian",
+   "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
+   "posted": "35 menit yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96268767",
+   "cityQuery": "sidoarjo"
+  },
+  {
    "id": "95941776",
    "title": "IT Staff",
    "company": "PT BABA RAFI INTERNASIONAL",
@@ -467,19 +480,6 @@
    "posted": "15 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95941776",
-   "cityQuery": "sidoarjo"
-  },
-  {
-   "id": "96137352",
-   "title": "IT Support Staff",
-   "company": "PT Susanti Megah",
-   "location": "Gresik, Jawa Timur",
-   "summary": "TANGGUNG JAWAB & TUGAS UTAMA:  Melakukan perencanaan, pengembangan, perawatan dan perbaikan sistem Informasi teknologi.",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96137352",
    "cityQuery": "sidoarjo"
   },
   {
@@ -496,6 +496,32 @@
    "cityQuery": "sidoarjo"
   },
   {
+   "id": "96137352",
+   "title": "IT Support Staff",
+   "company": "PT Susanti Megah",
+   "location": "Gresik, Jawa Timur",
+   "summary": "TANGGUNG JAWAB & TUGAS UTAMA:  Melakukan perencanaan, pengembangan, perawatan dan perbaikan sistem Informasi teknologi.",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "7 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96137352",
+   "cityQuery": "sidoarjo"
+  },
+  {
+   "id": "96171496",
+   "title": "IT Implementor - System/ERP",
+   "company": "PT Solusi Mudah Satu Mitra Bersama",
+   "location": "Sidoarjo, Jawa Timur",
+   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
+   "posted": "5 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96171496",
+   "cityQuery": "sidoarjo"
+  },
+  {
    "id": "95705785",
    "title": "Sales Executive area Surabaya (Aksesoris IT / Aksesoris Gadget / Audio)",
    "company": "PT. Sinshe Tekno Indonesia",
@@ -506,19 +532,6 @@
    "posted": "28 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95705785",
-   "cityQuery": "sidoarjo"
-  },
-  {
-   "id": "95757097",
-   "title": "IT System Development Specialist",
-   "company": "PT. Platinum Ceramics Industry",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "IT System Development bachelor degree in IT or Computer Science, open to fresh graduate",
-   "subClassification": "Developer/Programmer",
-   "salary": "",
-   "posted": "25 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95757097",
    "cityQuery": "sidoarjo"
   },
   {
@@ -535,16 +548,16 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "96058570",
-   "title": "Deployment Officer",
-   "company": "Pengiklan Anonim",
-   "location": "Gresik, Jawa Timur",
-   "summary": "Deployment Officer responsible for system installation, commissioning, and field coordination across Indonesia.",
-   "subClassification": "Meja Bantuan & Dukungan IT",
+   "id": "95757097",
+   "title": "IT System Development Specialist",
+   "company": "PT. Platinum Ceramics Industry",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "IT System Development bachelor degree in IT or Computer Science, open to fresh graduate",
+   "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "9 hari yang lalu",
+   "posted": "25 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96058570",
+   "url": "https://id.jobstreet.com/id/job/95757097",
    "cityQuery": "sidoarjo"
   },
   {
@@ -561,6 +574,19 @@
    "cityQuery": "sidoarjo"
   },
   {
+   "id": "96058570",
+   "title": "Deployment Officer",
+   "company": "Pengiklan Anonim",
+   "location": "Gresik, Jawa Timur",
+   "summary": "Deployment Officer responsible for system installation, commissioning, and field coordination across Indonesia.",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "9 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96058570",
+   "cityQuery": "sidoarjo"
+  },
+  {
    "id": "95980582",
    "title": "Junior NOC",
    "company": "Artorius Telemetri Sentosa, PT",
@@ -574,16 +600,16 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "96171496",
-   "title": "IT Implementator - System/ERP",
-   "company": "PT Solusi Mudah Satu Mitra Bersama",
-   "location": "Sidoarjo, Jawa Timur",
-   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
-   "subClassification": "Analis Bisnis/Sistem",
-   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
-   "posted": "5 hari yang lalu",
+   "id": "95876408",
+   "title": "IT Software Engineer & Programmer Staff",
+   "company": "PT Avia Avian Tbk",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Teknologi terkini, proyek strategis, dan pengembangan karier di perusahaan terkemuka Indonesia.",
+   "subClassification": "Developer/Programmer",
+   "salary": "",
+   "posted": "19 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96171496",
+   "url": "https://id.jobstreet.com/id/job/95876408",
    "cityQuery": "sidoarjo"
   },
   {
@@ -597,19 +623,6 @@
    "posted": "16 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95913715",
-   "cityQuery": "sidoarjo"
-  },
-  {
-   "id": "95876408",
-   "title": "IT Software Engineer & Programmer Staff",
-   "company": "PT Avia Avian Tbk",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Teknologi terkini, proyek strategis, dan pengembangan karier di perusahaan terkemuka Indonesia.",
-   "subClassification": "Developer/Programmer",
-   "salary": "",
-   "posted": "19 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95876408",
    "cityQuery": "sidoarjo"
   },
   {
@@ -665,16 +678,29 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "96114033",
-   "title": "Core Network Specialist",
-   "company": "PT Dutakom Wibawa Putra (D~NET)",
+   "id": "95656968",
+   "title": "Area Sales Manager",
+   "company": "PT Tera Data Indonusa, Tbk",
    "location": "Surabaya, Jawa Timur",
-   "summary": "Manage critical network infrastructure. Competitive salary, training & career growth in modern tech environment.",
-   "subClassification": "Administrasi Jaringan & Sistem",
+   "summary": "meningkatkan penjualan di area melalui strategi pemasaran, pengelolaan tim sales, pengembangan hubungan dgn dealer & monitoring pencapaian target",
+   "subClassification": "Manajemen – Area/Multi-lokasi",
    "salary": "",
-   "posted": "7 hari yang lalu",
+   "posted": "29 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96114033",
+   "url": "https://id.jobstreet.com/id/job/95656968",
+   "cityQuery": "sidoarjo"
+  },
+  {
+   "id": "95821636",
+   "title": "Technical Support Surabaya",
+   "company": "PT Makmur Meta Graha Dinamika",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Provide technical support when needed and recommend troubleshooting for application's technical issue",
+   "subClassification": "Teknik Industri",
+   "salary": "",
+   "posted": "22 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95821636",
    "cityQuery": "sidoarjo"
   },
   {
@@ -691,16 +717,16 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "95656968",
-   "title": "Area Sales Manager",
-   "company": "PT Tera Data Indonusa, Tbk",
+   "id": "96114033",
+   "title": "Core Network Specialist",
+   "company": "PT Dutakom Wibawa Putra (D~NET)",
    "location": "Surabaya, Jawa Timur",
-   "summary": "meningkatkan penjualan di area melalui strategi pemasaran, pengelolaan tim sales, pengembangan hubungan dgn dealer & monitoring pencapaian target",
-   "subClassification": "Manajemen – Area/Multi-lokasi",
+   "summary": "Manage critical network infrastructure. Competitive salary, training & career growth in modern tech environment.",
+   "subClassification": "Administrasi Jaringan & Sistem",
    "salary": "",
-   "posted": "29 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95656968",
+   "url": "https://id.jobstreet.com/id/job/96114033",
    "cityQuery": "sidoarjo"
   },
   {
@@ -717,19 +743,6 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "95821636",
-   "title": "Technical Support Surabaya",
-   "company": "PT Makmur Meta Graha Dinamika",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Provide technical support when needed and recommend troubleshooting for application's technical issue",
-   "subClassification": "Teknik Industri",
-   "salary": "",
-   "posted": "21 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95821636",
-   "cityQuery": "sidoarjo"
-  },
-  {
    "id": "95855243",
    "title": "Staff IT Software",
    "company": "PT Woodone Integra Indonesia",
@@ -740,6 +753,19 @@
    "posted": "20 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95855243",
+   "cityQuery": "sidoarjo"
+  },
+  {
+   "id": "96054559",
+   "title": "IT STAFF",
+   "company": "French Korean Aromatics",
+   "location": "Jawa Timur",
+   "summary": "Mengelola sistem dan infrastruktur IT perusahaan, memastikan ERP dan IT Inventory berjalan optimal, serta memberikan dukungan dan pendampingan IT",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "9 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96054559",
    "cityQuery": "sidoarjo"
   },
   {
@@ -756,32 +782,6 @@
    "cityQuery": "sidoarjo"
   },
   {
-   "id": "95719117",
-   "title": "Network Infrastructure Specialist",
-   "company": "PT Bimasakti Multi Sinergi",
-   "location": "Sidoarjo, Jawa Timur",
-   "summary": "-",
-   "subClassification": "Teknik – Jaringan",
-   "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
-   "posted": "27 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/95719117",
-   "cityQuery": "sidoarjo"
-  },
-  {
-   "id": "95132268",
-   "title": "Enrollment & eVoting Product Owner",
-   "company": "PT Jasuindo Tiga Perkasa Tbk",
-   "location": "Sidoarjo, Jawa Timur",
-   "summary": "QUALIFICATION : Memiliki pemahaman mendalam tentang siklus hidup pembuatan produk mulai dari tahap penggalian ide, perencanaan dan merchandizing, ...",
-   "subClassification": "Manajemen & Pengembangan Produk",
-   "salary": "",
-   "posted": "",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95132268",
-   "cityQuery": "sidoarjo"
-  },
-  {
    "id": "96229332",
    "title": "IT Support Staff",
    "company": "PT Aryan PP Properti",
@@ -795,19 +795,6 @@
    "cityQuery": "gresik"
   },
   {
-   "id": "96091810",
-   "title": "IT Supervisor",
-   "company": "PT Indofood Sukses Makmur Tbk (Divisi Bogasari)",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Provide management and control system for operational and strategic activities",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "8 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96091810",
-   "cityQuery": "gresik"
-  },
-  {
    "id": "95881296",
    "title": "IT Officer",
    "company": "PT Panca Aditya Sejahtera",
@@ -818,6 +805,19 @@
    "posted": "19 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95881296",
+   "cityQuery": "gresik"
+  },
+  {
+   "id": "96091810",
+   "title": "IT Supervisor",
+   "company": "PT Indofood Sukses Makmur Tbk (Divisi Bogasari)",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Provide management and control system for operational and strategic activities",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "8 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96091810",
    "cityQuery": "gresik"
   },
   {
@@ -841,22 +841,9 @@
    "summary": "TANGGUNG JAWAB & TUGAS UTAMA:  Melakukan perencanaan, pengembangan, perawatan dan perbaikan sistem Informasi teknologi.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96137352",
-   "cityQuery": "gresik"
-  },
-  {
-   "id": "96240708",
-   "title": "IT ERP Asst. Manager",
-   "company": "Pengiklan Anonim",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Oversees an organization’s technology infrastructure,computer systems,and IT personnel to ensure secure, efficient, and uninterrupted daily operations",
-   "subClassification": "Manajemen & Pengembangan Produk",
-   "salary": "",
-   "posted": "1 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96240708",
    "cityQuery": "gresik"
   },
   {
@@ -870,6 +857,19 @@
    "posted": "12 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96022035",
+   "cityQuery": "gresik"
+  },
+  {
+   "id": "96240708",
+   "title": "IT ERP Asst. Manager",
+   "company": "Pengiklan Anonim",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Oversees an organization’s technology infrastructure,computer systems,and IT personnel to ensure secure, efficient, and uninterrupted daily operations",
+   "subClassification": "Manajemen & Pengembangan Produk",
+   "salary": "",
+   "posted": "1 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96240708",
    "cityQuery": "gresik"
   },
   {
@@ -977,19 +977,6 @@
    "cityQuery": "gresik"
   },
   {
-   "id": "95913715",
-   "title": "Customer Experience & Technical Support",
-   "company": "PT Mesin Kasir Online",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Memberikan layanan after sales dengan menangani kendala dan perbaikan mesin, serta memastikan solusi cepat, tepat, dan menjaga kepuasan customer.",
-   "subClassification": "Teknik Elektro/Elektronik",
-   "salary": "Rp 3.500.000 – Rp 5.000.000 per month",
-   "posted": "16 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/95913715",
-   "cityQuery": "gresik"
-  },
-  {
    "id": "95656968",
    "title": "Area Sales Manager",
    "company": "PT Tera Data Indonusa, Tbk",
@@ -1000,6 +987,19 @@
    "posted": "29 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95656968",
+   "cityQuery": "gresik"
+  },
+  {
+   "id": "95913715",
+   "title": "Customer Experience & Technical Support",
+   "company": "PT Mesin Kasir Online",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Memberikan layanan after sales dengan menangani kendala dan perbaikan mesin, serta memastikan solusi cepat, tepat, dan menjaga kepuasan customer.",
+   "subClassification": "Teknik Elektro/Elektronik",
+   "salary": "Rp 3.500.000 – Rp 5.000.000 per month",
+   "posted": "16 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/95913715",
    "cityQuery": "gresik"
   },
   {
@@ -1016,6 +1016,19 @@
    "cityQuery": "gresik"
   },
   {
+   "id": "95802016",
+   "title": "IT STAFF",
+   "company": "PT Mitracitra Mandirioffset",
+   "location": "Taman, Jawa Timur",
+   "summary": "Melakukan maintenance dan pengembangan database perusahaan",
+   "subClassification": "Pengembangan & Administrasi Database",
+   "salary": "",
+   "posted": "22 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95802016",
+   "cityQuery": "gresik"
+  },
+  {
    "id": "96172395",
    "title": "Store Manager (Penempatan Jawa)",
    "company": "DUA PENDEKAR AYAM",
@@ -1029,16 +1042,29 @@
    "cityQuery": "gresik"
   },
   {
-   "id": "95802016",
-   "title": "IT STAFF",
-   "company": "PT Mitracitra Mandirioffset",
-   "location": "Taman, Jawa Timur",
-   "summary": "Melakukan maintenance dan pengembangan database perusahaan",
-   "subClassification": "Pengembangan & Administrasi Database",
-   "salary": "",
-   "posted": "22 hari yang lalu",
+   "id": "96171496",
+   "title": "IT Implementor - System/ERP",
+   "company": "PT Solusi Mudah Satu Mitra Bersama",
+   "location": "Sidoarjo, Jawa Timur",
+   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
+   "posted": "5 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95802016",
+   "url": "https://id.jobstreet.com/id/job/96171496",
+   "cityQuery": "gresik"
+  },
+  {
+   "id": "94683734",
+   "title": "Sales Laptop & Product IT",
+   "company": "Alibaba Original Store",
+   "location": "Gresik, Jawa Timur",
+   "summary": "• Memasarkan/menjual produk laptop, printer, accesoris\n• Menjelaskan kepada customer tentang produk yang ada.\n• Memberikan saran dan masukan kepada...",
+   "subClassification": "Asisten Ritel",
+   "salary": "",
+   "posted": "",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/94683734",
    "cityQuery": "gresik"
   },
   {
@@ -1068,32 +1094,6 @@
    "cityQuery": "gresik"
   },
   {
-   "id": "94683734",
-   "title": "Sales Laptop & Product IT",
-   "company": "Alibaba Original Store",
-   "location": "Gresik, Jawa Timur",
-   "summary": "• Memasarkan/menjual produk laptop, printer, accesoris\n• Menjelaskan kepada customer tentang produk yang ada.\n• Memberikan saran dan masukan kepada...",
-   "subClassification": "Asisten Ritel",
-   "salary": "",
-   "posted": "",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/94683734",
-   "cityQuery": "gresik"
-  },
-  {
-   "id": "96114033",
-   "title": "Core Network Specialist",
-   "company": "PT Dutakom Wibawa Putra (D~NET)",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Manage critical network infrastructure. Competitive salary, training & career growth in modern tech environment.",
-   "subClassification": "Administrasi Jaringan & Sistem",
-   "salary": "",
-   "posted": "7 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96114033",
-   "cityQuery": "gresik"
-  },
-  {
    "id": "96054559",
    "title": "IT STAFF",
    "company": "French Korean Aromatics",
@@ -1114,22 +1114,9 @@
    "summary": "Bergabunglah bersama kami dan kembangkan karier IT Anda di lingkungan kerja yang profesional dan suportif!",
    "subClassification": "Administrasi Jaringan & Sistem",
    "salary": "Rp 5.500.000 – Rp 7.000.000 per month",
-   "posted": "29 hari yang lalu",
+   "posted": "",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95655455",
-   "cityQuery": "gresik"
-  },
-  {
-   "id": "95821636",
-   "title": "Technical Support Surabaya",
-   "company": "PT Makmur Meta Graha Dinamika",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Provide technical support when needed and recommend troubleshooting for application's technical issue",
-   "subClassification": "Teknik Industri",
-   "salary": "",
-   "posted": "21 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95821636",
    "cityQuery": "gresik"
   },
   {
@@ -1146,6 +1133,32 @@
    "cityQuery": "gresik"
   },
   {
+   "id": "95821636",
+   "title": "Technical Support Surabaya",
+   "company": "PT Makmur Meta Graha Dinamika",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Provide technical support when needed and recommend troubleshooting for application's technical issue",
+   "subClassification": "Teknik Industri",
+   "salary": "",
+   "posted": "22 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95821636",
+   "cityQuery": "gresik"
+  },
+  {
+   "id": "96114033",
+   "title": "Core Network Specialist",
+   "company": "PT Dutakom Wibawa Putra (D~NET)",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Manage critical network infrastructure. Competitive salary, training & career growth in modern tech environment.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "",
+   "posted": "7 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96114033",
+   "cityQuery": "gresik"
+  },
+  {
    "id": "95808646",
    "title": "Data Analyst & AI Engineer Backend Developer Information System Software Web IT",
    "company": "PT Greenly Lifestyle Indonesia",
@@ -1156,19 +1169,6 @@
    "posted": "22 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95808646",
-   "cityQuery": "gresik"
-  },
-  {
-   "id": "95667315",
-   "title": "Technical Support Implant Orthopedic",
-   "company": "PT RONTHKARD SPINETION INDONESIA",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Adaptif, bertumbuh, knowledgeable, fokus pada keselamatan dan safety pasien",
-   "subClassification": "Keperawatan – Medis & Pembedahan Umum",
-   "salary": "Rp 7.000.000 – Rp 8.000.000 per month",
-   "posted": "29 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/95667315",
    "cityQuery": "gresik"
   },
   {
@@ -1218,7 +1218,7 @@
    "summary": "TANGGUNG JAWAB & TUGAS UTAMA:  Melakukan perencanaan, pengembangan, perawatan dan perbaikan sistem Informasi teknologi.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96137352",
    "cityQuery": "mojokerto"
@@ -1247,6 +1247,19 @@
    "posted": "1 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96240708",
+   "cityQuery": "mojokerto"
+  },
+  {
+   "id": "96268767",
+   "title": "IT & Social Media",
+   "company": "PT. Marthys Orthopaedic Indonesia",
+   "location": "Prigen, Jawa Timur",
+   "summary": "Mengelola dan memelihara sistem ERP, database, IoT serta mengembangkan otomasi untuk mendukung kelancaran operasional pabrik.",
+   "subClassification": "Pemasaran Digital & Pencarian",
+   "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
+   "posted": "35 menit yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96268767",
    "cityQuery": "mojokerto"
   },
   {
@@ -1286,6 +1299,19 @@
    "posted": "28 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95705785",
+   "cityQuery": "mojokerto"
+  },
+  {
+   "id": "96171496",
+   "title": "IT Implementor - System/ERP",
+   "company": "PT Solusi Mudah Satu Mitra Bersama",
+   "location": "Sidoarjo, Jawa Timur",
+   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
+   "posted": "5 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96171496",
    "cityQuery": "mojokerto"
   },
   {
@@ -1341,19 +1367,6 @@
    "cityQuery": "mojokerto"
   },
   {
-   "id": "95802016",
-   "title": "IT STAFF",
-   "company": "PT Mitracitra Mandirioffset",
-   "location": "Taman, Jawa Timur",
-   "summary": "Melakukan maintenance dan pengembangan database perusahaan",
-   "subClassification": "Pengembangan & Administrasi Database",
-   "salary": "",
-   "posted": "22 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95802016",
-   "cityQuery": "mojokerto"
-  },
-  {
    "id": "95997600",
    "title": "Cybersecurity Specialist",
    "company": "PT Tiga Inti Utama",
@@ -1367,16 +1380,16 @@
    "cityQuery": "mojokerto"
   },
   {
-   "id": "95757097",
-   "title": "IT System Development Specialist",
-   "company": "PT. Platinum Ceramics Industry",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "IT System Development bachelor degree in IT or Computer Science, open to fresh graduate",
-   "subClassification": "Developer/Programmer",
+   "id": "95802016",
+   "title": "IT STAFF",
+   "company": "PT Mitracitra Mandirioffset",
+   "location": "Taman, Jawa Timur",
+   "summary": "Melakukan maintenance dan pengembangan database perusahaan",
+   "subClassification": "Pengembangan & Administrasi Database",
    "salary": "",
-   "posted": "25 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95757097",
+   "url": "https://id.jobstreet.com/id/job/95802016",
    "cityQuery": "mojokerto"
   },
   {
@@ -1393,6 +1406,19 @@
    "cityQuery": "mojokerto"
   },
   {
+   "id": "95757097",
+   "title": "IT System Development Specialist",
+   "company": "PT. Platinum Ceramics Industry",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "IT System Development bachelor degree in IT or Computer Science, open to fresh graduate",
+   "subClassification": "Developer/Programmer",
+   "salary": "",
+   "posted": "25 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95757097",
+   "cityQuery": "mojokerto"
+  },
+  {
    "id": "96164001",
    "title": "Sales Engineer",
    "company": "PT Tempsens Asia jaya",
@@ -1403,32 +1429,6 @@
    "posted": "5 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96164001",
-   "cityQuery": "mojokerto"
-  },
-  {
-   "id": "96171496",
-   "title": "IT Implementator - System/ERP",
-   "company": "PT Solusi Mudah Satu Mitra Bersama",
-   "location": "Sidoarjo, Jawa Timur",
-   "summary": "Bertanggung jawab mengimplementasikan dan mengoptimalkan sistem ERP, integrasi aplikasi, serta memastikan sistem sesuai kebutuhan operasional bisnis.",
-   "subClassification": "Analis Bisnis/Sistem",
-   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
-   "posted": "5 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96171496",
-   "cityQuery": "mojokerto"
-  },
-  {
-   "id": "96148772",
-   "title": "Network Engineer",
-   "company": "PT Netmarks Indonesia",
-   "location": "Sidoarjo, Jawa Timur",
-   "summary": "Having CCNA Exam Certification, Fluent in English, ble to handle Layer 2, 3, and 4 Configuration & Troubleshooting, capability to handle Layer 5,6,7",
-   "subClassification": "Administrasi Jaringan & Sistem",
-   "salary": "Rp 6.000.000 – Rp 7.000.000 per month",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96148772",
    "cityQuery": "mojokerto"
   },
   {
@@ -1455,6 +1455,19 @@
    "posted": "16 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95913715",
+   "cityQuery": "mojokerto"
+  },
+  {
+   "id": "96148772",
+   "title": "Network Engineer",
+   "company": "PT Netmarks Indonesia",
+   "location": "Sidoarjo, Jawa Timur",
+   "summary": "Having CCNA Exam Certification, Fluent in English, ble to handle Layer 2, 3, and 4 Configuration & Troubleshooting, capability to handle Layer 5,6,7",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "Rp 6.000.000 – Rp 7.000.000 per month",
+   "posted": "6 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96148772",
    "cityQuery": "mojokerto"
   },
   {
@@ -1497,19 +1510,6 @@
    "cityQuery": "mojokerto"
   },
   {
-   "id": "95876408",
-   "title": "IT Software Engineer & Programmer Staff",
-   "company": "PT Avia Avian Tbk",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Teknologi terkini, proyek strategis, dan pengembangan karier di perusahaan terkemuka Indonesia.",
-   "subClassification": "Developer/Programmer",
-   "salary": "",
-   "posted": "19 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95876408",
-   "cityQuery": "mojokerto"
-  },
-  {
    "id": "95719117",
    "title": "Network Infrastructure Specialist",
    "company": "PT Bimasakti Multi Sinergi",
@@ -1520,19 +1520,6 @@
    "posted": "27 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95719117",
-   "cityQuery": "mojokerto"
-  },
-  {
-   "id": "95835875",
-   "title": "Channel Sales (Sell Out) CCTV – Surabaya / Manado / Samarinda",
-   "company": "Elitez Pte Ltd",
-   "location": "Surabaya, Jawa Timur",
-   "summary": "Grow your career in Channel Sales! Build partnerships and drive success across 3 regions in Indonesia.",
-   "subClassification": "Perwakilan/Konsultan Penjualan",
-   "salary": "Rp 14,000,000 – Rp 20,000,000 per month",
-   "posted": "21 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95835875",
    "cityQuery": "mojokerto"
   },
   {
@@ -1549,16 +1536,29 @@
    "cityQuery": "mojokerto"
   },
   {
-   "id": "95735307",
-   "title": "Wordpress Specialist",
-   "company": "PT DORAN SUKSES INDONESIA (JETE INDONESIA)",
+   "id": "95876408",
+   "title": "IT Software Engineer & Programmer Staff",
+   "company": "PT Avia Avian Tbk",
    "location": "Surabaya, Jawa Timur",
-   "summary": "Mengelola tim developer WordPress, mengembangkan website, integrasi sistem, serta optimasi performa, keamanan, dan SEO.",
-   "subClassification": "Pemasaran Digital & Pencarian",
+   "summary": "Teknologi terkini, proyek strategis, dan pengembangan karier di perusahaan terkemuka Indonesia.",
+   "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "3 hari yang lalu",
+   "posted": "19 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95735307",
+   "url": "https://id.jobstreet.com/id/job/95876408",
+   "cityQuery": "mojokerto"
+  },
+  {
+   "id": "95835875",
+   "title": "Channel Sales (Sell Out) CCTV – Surabaya / Manado / Samarinda",
+   "company": "Elitez Pte Ltd",
+   "location": "Surabaya, Jawa Timur",
+   "summary": "Grow your career in Channel Sales! Build partnerships and drive success across 3 regions in Indonesia.",
+   "subClassification": "Perwakilan/Konsultan Penjualan",
+   "salary": "Rp 14,000,000 – Rp 20,000,000 per month",
+   "posted": "21 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95835875",
    "cityQuery": "mojokerto"
   },
   {
@@ -1582,7 +1582,7 @@
    "summary": "Kembangkan bisnis B2B dengan menjual solusi IT dan membangun hubungan pelanggan jangka panjang.",
    "subClassification": "Penjualan – Pra & Pasca",
    "salary": "Rp 7.000.000 – Rp 10.000.000 per month",
-   "posted": "19 jam yang lalu",
+   "posted": "20 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96250849",
    "cityQuery": "jakarta"
@@ -1614,19 +1614,6 @@
    "cityQuery": "jakarta"
   },
   {
-   "id": "96204093",
-   "title": "IT Quality Control Officer",
-   "company": "PT Teknologi Skoring Nusantara",
-   "location": "Jakarta Pusat, Jakarta Raya",
-   "summary": "IT QC bertugas memastikan kondisi fisik, kelengkapan, dan fungsi perangkat IT sebelum diserahkan kepada pelanggan memenuhi standar kualitas perusahaan",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96204093",
-   "cityQuery": "jakarta"
-  },
-  {
    "id": "96062143",
    "title": "IT SUPPORT",
    "company": "PT Total Trans Logistik",
@@ -1637,6 +1624,19 @@
    "posted": "9 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96062143",
+   "cityQuery": "jakarta"
+  },
+  {
+   "id": "96204093",
+   "title": "IT Quality Control Officer",
+   "company": "PT Teknologi Skoring Nusantara",
+   "location": "Jakarta Pusat, Jakarta Raya",
+   "summary": "IT QC bertugas memastikan kondisi fisik, kelengkapan, dan fungsi perangkat IT sebelum diserahkan kepada pelanggan memenuhi standar kualitas perusahaan",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96204093",
    "cityQuery": "jakarta"
   },
   {
@@ -1692,19 +1692,6 @@
    "cityQuery": "jakarta"
   },
   {
-   "id": "96138163",
-   "title": "Data Center IT Engineer-Hardware(Fresh Grad Welcomed!)",
-   "company": "TITANICOM TECH LIMITED",
-   "location": "Jakarta Raya",
-   "summary": "Confident in server and switch maintenance, cabling, asset management, remote troubleshooting, and site coordination? Join us as a team!",
-   "subClassification": "Teknik – Perangkat Keras",
-   "salary": "",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96138163",
-   "cityQuery": "jakarta"
-  },
-  {
    "id": "96090275",
    "title": "IT Technician Officer",
    "company": "PT. Tiki Jalur Nugraha Ekakurir ( JNE)",
@@ -1741,6 +1728,19 @@
    "posted": "13 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96002123",
+   "cityQuery": "jakarta"
+  },
+  {
+   "id": "96138163",
+   "title": "Data Center IT Engineer-Hardware(Fresh Grad Welcomed!)",
+   "company": "TITANICOM TECH LIMITED",
+   "location": "Jakarta Raya",
+   "summary": "Confident in server and switch maintenance, cabling, asset management, remote troubleshooting, and site coordination? Join us as a team!",
+   "subClassification": "Teknik – Perangkat Keras",
+   "salary": "",
+   "posted": "6 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96138163",
    "cityQuery": "jakarta"
   },
   {
@@ -1809,19 +1809,6 @@
    "cityQuery": "jakarta"
   },
   {
-   "id": "96192169",
-   "title": "Junior IT Consultant",
-   "company": "PT Lifelong Learning",
-   "location": "Setiabudi, Jakarta Raya",
-   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
-   "subClassification": "Konsultan",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96192169",
-   "cityQuery": "jakarta"
-  },
-  {
    "id": "96142227",
    "title": "Network Engineer",
    "company": "PT Techdirect Indonesia Services",
@@ -1832,6 +1819,19 @@
    "posted": "6 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96142227",
+   "cityQuery": "jakarta"
+  },
+  {
+   "id": "96192169",
+   "title": "Junior IT Consultant",
+   "company": "PT Lifelong Learning",
+   "location": "Setiabudi, Jakarta Raya",
+   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
+   "subClassification": "Konsultan",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96192169",
    "cityQuery": "jakarta"
   },
   {
@@ -1868,7 +1868,7 @@
    "summary": "IT SUPPORT",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
-   "posted": "19 hari yang lalu",
+   "posted": "20 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95873073",
    "cityQuery": "jakarta"
@@ -1913,16 +1913,16 @@
    "cityQuery": "jakarta"
   },
   {
-   "id": "96223824",
-   "title": "IT Security & Data Officer",
-   "company": "PT. REA KALTIM PLANTATIONS",
+   "id": "96025394",
+   "title": "IT Manager",
+   "company": "PT. Daewoong Group Indonesia",
    "location": "Jakarta Selatan, Jakarta Raya",
-   "summary": "Support secure, reliable IT operations through security monitoring, data insights, technical support, and service coordination.",
-   "subClassification": "Keamanan",
+   "summary": "Lead multi-entity IT operations, infrastructure, service delivery, IT projects, vendor management, and AI-driven automation across Daewoong Indonesia.",
+   "subClassification": "Manajemen",
    "salary": "",
-   "posted": "1 hari yang lalu",
+   "posted": "12 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96223824",
+   "url": "https://id.jobstreet.com/id/job/96025394",
    "cityQuery": "jakarta"
   },
   {
@@ -1939,16 +1939,16 @@
    "cityQuery": "jakarta"
   },
   {
-   "id": "96025394",
-   "title": "IT Manager",
-   "company": "PT. Daewoong Group Indonesia",
+   "id": "96223824",
+   "title": "IT Security & Data Officer",
+   "company": "PT. REA KALTIM PLANTATIONS",
    "location": "Jakarta Selatan, Jakarta Raya",
-   "summary": "Lead multi-entity IT operations, infrastructure, service delivery, IT projects, vendor management, and AI-driven automation across Daewoong Indonesia.",
-   "subClassification": "Manajemen",
+   "summary": "Support secure, reliable IT operations through security monitoring, data insights, technical support, and service coordination.",
+   "subClassification": "Keamanan",
    "salary": "",
-   "posted": "12 hari yang lalu",
+   "posted": "1 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96025394",
+   "url": "https://id.jobstreet.com/id/job/96223824",
    "cityQuery": "jakarta"
   },
   {
@@ -1998,7 +1998,7 @@
    "summary": "IT Project Manager",
    "subClassification": "Arsitek",
    "salary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96264897",
    "cityQuery": "tangerang"
@@ -2056,16 +2056,16 @@
    "cityQuery": "tangerang"
   },
   {
-   "id": "96204093",
-   "title": "IT Quality Control Officer",
-   "company": "PT Teknologi Skoring Nusantara",
-   "location": "Jakarta Pusat, Jakarta Raya",
-   "summary": "IT QC bertugas memastikan kondisi fisik, kelengkapan, dan fungsi perangkat IT sebelum diserahkan kepada pelanggan memenuhi standar kualitas perusahaan",
+   "id": "96267123",
+   "title": "IT Support (Tangerang)",
+   "company": "PT Seiv Indonesia",
+   "location": "Tangerang, Banten",
+   "summary": "Memberikan dukungan teknis, instalasi & pemeliharaan IT, kelola jaringan & aset, serta menjaga keamanan dan performa sistem.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96204093",
+   "posted": "37 menit yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96267123",
    "cityQuery": "tangerang"
   },
   {
@@ -2082,6 +2082,19 @@
    "cityQuery": "tangerang"
   },
   {
+   "id": "96204093",
+   "title": "IT Quality Control Officer",
+   "company": "PT Teknologi Skoring Nusantara",
+   "location": "Jakarta Pusat, Jakarta Raya",
+   "summary": "IT QC bertugas memastikan kondisi fisik, kelengkapan, dan fungsi perangkat IT sebelum diserahkan kepada pelanggan memenuhi standar kualitas perusahaan",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96204093",
+   "cityQuery": "tangerang"
+  },
+  {
    "id": "96062143",
    "title": "IT SUPPORT",
    "company": "PT Total Trans Logistik",
@@ -2095,19 +2108,6 @@
    "cityQuery": "tangerang"
   },
   {
-   "id": "96090275",
-   "title": "IT Technician Officer",
-   "company": "PT. Tiki Jalur Nugraha Ekakurir ( JNE)",
-   "location": "Jakarta Barat, Jakarta Raya",
-   "summary": "Melakukan perbaikan hardware sesuai dengan pembagian tugas apabila terjadi kerusakan ringan/sedang/berat",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "Rp 6.000.000 – Rp 6.900.000 per month",
-   "posted": "8 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96090275",
-   "cityQuery": "tangerang"
-  },
-  {
    "id": "95938543",
    "title": "Solution Architect - Platform Technology",
    "company": "PT IT Group Indonesia",
@@ -2115,7 +2115,7 @@
    "summary": "Design innovative enterprise solutions by combining AI, emerging technologies, and scalable architectures.",
    "subClassification": "Arsitek",
    "salary": "",
-   "posted": "15 hari yang lalu",
+   "posted": "16 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95938543",
    "cityQuery": "tangerang"
@@ -2134,19 +2134,6 @@
    "cityQuery": "tangerang"
   },
   {
-   "id": "96118941",
-   "title": "IT Service Desk Leader",
-   "company": "PT Visionet Data Internasional",
-   "location": "Tangerang, Banten",
-   "summary": "Lead IT Service Desk operations, team performance, SLA compliance, and service improvement.",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "7 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96118941",
-   "cityQuery": "tangerang"
-  },
-  {
    "id": "96265977",
    "title": "Staff IT/ EDP",
    "company": "PT DNP Indonesia",
@@ -2157,6 +2144,45 @@
    "posted": "1 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96265977",
+   "cityQuery": "tangerang"
+  },
+  {
+   "id": "96090275",
+   "title": "IT Technician Officer",
+   "company": "PT. Tiki Jalur Nugraha Ekakurir ( JNE)",
+   "location": "Jakarta Barat, Jakarta Raya",
+   "summary": "Melakukan perbaikan hardware sesuai dengan pembagian tugas apabila terjadi kerusakan ringan/sedang/berat",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "Rp 6.000.000 – Rp 6.900.000 per month",
+   "posted": "8 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96090275",
+   "cityQuery": "tangerang"
+  },
+  {
+   "id": "96269221",
+   "title": "Team Leader Desk Collection",
+   "company": "PT. MITRA PELITA TERANGI BANGSA",
+   "location": "Tangerang Selatan, Banten",
+   "summary": "Memiliki pengalaman sebagai Team Leader untuk memantau kinerja Desk Collection menjadi nilai tambah",
+   "subClassification": "Kredit",
+   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
+   "posted": "19 menit yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96269221",
+   "cityQuery": "tangerang"
+  },
+  {
+   "id": "96118941",
+   "title": "IT Service Desk Leader",
+   "company": "PT Visionet Data Internasional",
+   "location": "Tangerang, Banten",
+   "summary": "Lead IT Service Desk operations, team performance, SLA compliance, and service improvement.",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "7 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96118941",
    "cityQuery": "tangerang"
   },
   {
@@ -2225,19 +2251,6 @@
    "cityQuery": "tangerang"
   },
   {
-   "id": "96146865",
-   "title": "IT Operation",
-   "company": "PT Sarana Yukti Bandhana",
-   "location": "Tangerang, Banten",
-   "summary": "H2H Integration, Reconciliation process, Production System Monitoring, Incident Handling",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96146865",
-   "cityQuery": "tangerang"
-  },
-  {
    "id": "96193817",
    "title": "IT Solution Sales",
    "company": "PT Astra Graphia Information Technology (AGIT)",
@@ -2248,45 +2261,6 @@
    "posted": "2 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96193817",
-   "cityQuery": "tangerang"
-  },
-  {
-   "id": "96119428",
-   "title": "IT Infrastructure (Network & Internet)",
-   "company": "Altius Hospitals Puri Indah",
-   "location": "Jakarta Barat, Jakarta Raya",
-   "summary": "An IT Infrastructure designs, implements, manages, supports physical and virtual technology systems, including networks, servers, and cloud services",
-   "subClassification": "Teknik – Jaringan",
-   "salary": "",
-   "posted": "7 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96119428",
-   "cityQuery": "tangerang"
-  },
-  {
-   "id": "96192169",
-   "title": "Junior IT Consultant",
-   "company": "PT Lifelong Learning",
-   "location": "Setiabudi, Jakarta Raya",
-   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
-   "subClassification": "Konsultan",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96192169",
-   "cityQuery": "tangerang"
-  },
-  {
-   "id": "96109673",
-   "title": "Manager IT",
-   "company": "PT Mitra Koleksi Mandiri",
-   "location": "Tangerang, Banten",
-   "summary": "Manajer IT bertugas mengelola operasional memastikan informasi teknologi, tim IT, serta sistem dan infrastruktur teknologi mendukung tujuan perusahaan",
-   "subClassification": "Manajemen",
-   "salary": "Rp 8.000.000 – Rp 10.000.000 per month",
-   "posted": "7 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96109673",
    "cityQuery": "tangerang"
   },
   {
@@ -2303,29 +2277,42 @@
    "cityQuery": "tangerang"
   },
   {
-   "id": "96010301",
-   "title": "IT Support (ICT)",
-   "company": "Universitas Ciputra Jakarta",
+   "id": "96119428",
+   "title": "IT Infrastructure (Network & Internet)",
+   "company": "Altius Hospitals Puri Indah",
    "location": "Jakarta Barat, Jakarta Raya",
-   "summary": "Dukung ekosistem akademik dengan teknologi. , dan lingkungan kolaboratif menanti.",
-   "subClassification": "Meja Bantuan & Dukungan IT",
+   "summary": "An IT Infrastructure designs, implements, manages, supports physical and virtual technology systems, including networks, servers, and cloud services",
+   "subClassification": "Teknik – Jaringan",
    "salary": "",
-   "posted": "13 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96010301",
+   "url": "https://id.jobstreet.com/id/job/96119428",
    "cityQuery": "tangerang"
   },
   {
-   "id": "95946771",
-   "title": "Head of Information & Technology",
-   "company": "PT Adi Pragata Logistik",
+   "id": "96146865",
+   "title": "IT Operation",
+   "company": "PT Sarana Yukti Bandhana",
    "location": "Tangerang, Banten",
-   "summary": "Memimpin transformasi digital, keamanan siber, dan inovasi IT di seluruh grup perusahaan.",
-   "subClassification": "Arsitek",
+   "summary": "H2H Integration, Reconciliation process, Production System Monitoring, Incident Handling",
+   "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "15 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95946771",
+   "url": "https://id.jobstreet.com/id/job/96146865",
+   "cityQuery": "tangerang"
+  },
+  {
+   "id": "96192169",
+   "title": "Junior IT Consultant",
+   "company": "PT Lifelong Learning",
+   "location": "Setiabudi, Jakarta Raya",
+   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
+   "subClassification": "Konsultan",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96192169",
    "cityQuery": "tangerang"
   },
   {
@@ -2339,6 +2326,19 @@
    "posted": "6 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96149124",
+   "cityQuery": "tangerang"
+  },
+  {
+   "id": "96109673",
+   "title": "Manager IT",
+   "company": "PT Mitra Koleksi Mandiri",
+   "location": "Tangerang, Banten",
+   "summary": "Manajer IT bertugas mengelola operasional memastikan informasi teknologi, tim IT, serta sistem dan infrastruktur teknologi mendukung tujuan perusahaan",
+   "subClassification": "Manajemen",
+   "salary": "Rp 8.000.000 – Rp 10.000.000 per month",
+   "posted": "8 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96109673",
    "cityQuery": "tangerang"
   },
   {
@@ -2388,7 +2388,7 @@
    "summary": "Manage IT infrastructure, security, systems, and digital marketing to ensure reliable and efficient operations.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "22 hari yang lalu",
+   "posted": "23 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95795337",
    "cityQuery": "bekasi"
@@ -2505,7 +2505,7 @@
    "summary": "IT Project Manager",
    "subClassification": "Arsitek",
    "salary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96264897",
    "cityQuery": "bekasi"
@@ -2680,19 +2680,6 @@
    "cityQuery": "bekasi"
   },
   {
-   "id": "96223824",
-   "title": "IT Security & Data Officer",
-   "company": "PT. REA KALTIM PLANTATIONS",
-   "location": "Jakarta Selatan, Jakarta Raya",
-   "summary": "Support secure, reliable IT operations through security monitoring, data insights, technical support, and service coordination.",
-   "subClassification": "Keamanan",
-   "salary": "",
-   "posted": "1 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96223824",
-   "cityQuery": "bekasi"
-  },
-  {
    "id": "95826725",
    "title": "Technical Support Engineer",
    "company": "PT Belfone Communications Indonesia",
@@ -2703,6 +2690,19 @@
    "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95826725",
+   "cityQuery": "bekasi"
+  },
+  {
+   "id": "96223824",
+   "title": "IT Security & Data Officer",
+   "company": "PT. REA KALTIM PLANTATIONS",
+   "location": "Jakarta Selatan, Jakarta Raya",
+   "summary": "Support secure, reliable IT operations through security monitoring, data insights, technical support, and service coordination.",
+   "subClassification": "Keamanan",
+   "salary": "",
+   "posted": "1 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96223824",
    "cityQuery": "bekasi"
   },
   {
@@ -2752,7 +2752,7 @@
    "summary": "bridges business needs and technology or operational systems to solve organizational problems, improve efficiency, and support growth.",
    "subClassification": "Analis Bisnis/Sistem",
    "salary": "",
-   "posted": "2 hari yang lalu",
+   "posted": "3 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96194727",
    "cityQuery": "bogor"
@@ -2791,7 +2791,7 @@
    "summary": "IT Project Manager",
    "subClassification": "Arsitek",
    "salary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96264897",
    "cityQuery": "bogor"
@@ -2875,19 +2875,6 @@
    "cityQuery": "bogor"
   },
   {
-   "id": "96223824",
-   "title": "IT Security & Data Officer",
-   "company": "PT. REA KALTIM PLANTATIONS",
-   "location": "Jakarta Selatan, Jakarta Raya",
-   "summary": "Support secure, reliable IT operations through security monitoring, data insights, technical support, and service coordination.",
-   "subClassification": "Keamanan",
-   "salary": "",
-   "posted": "1 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96223824",
-   "cityQuery": "bogor"
-  },
-  {
    "id": "95760018",
    "title": "Project Coordinator (IT & Agile)",
    "company": "PT IT Group Indonesia",
@@ -2911,6 +2898,19 @@
    "posted": "8 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96090275",
+   "cityQuery": "bogor"
+  },
+  {
+   "id": "96223824",
+   "title": "IT Security & Data Officer",
+   "company": "PT. REA KALTIM PLANTATIONS",
+   "location": "Jakarta Selatan, Jakarta Raya",
+   "summary": "Support secure, reliable IT operations through security monitoring, data insights, technical support, and service coordination.",
+   "subClassification": "Keamanan",
+   "salary": "",
+   "posted": "1 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96223824",
    "cityQuery": "bogor"
   },
   {
@@ -2947,7 +2947,7 @@
    "summary": "Manage IT infrastructure, security, systems, and digital marketing to ensure reliable and efficient operations.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "22 hari yang lalu",
+   "posted": "23 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95795337",
    "cityQuery": "bogor"
@@ -3031,19 +3031,6 @@
    "cityQuery": "bogor"
   },
   {
-   "id": "96192169",
-   "title": "Junior IT Consultant",
-   "company": "PT Lifelong Learning",
-   "location": "Setiabudi, Jakarta Raya",
-   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
-   "subClassification": "Konsultan",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96192169",
-   "cityQuery": "bogor"
-  },
-  {
    "id": "96175443",
    "title": "IT Support & Network Engineer",
    "company": "PT Mitra Distribusi Utama",
@@ -3067,6 +3054,19 @@
    "posted": "19 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95876360",
+   "cityQuery": "bogor"
+  },
+  {
+   "id": "96192169",
+   "title": "Junior IT Consultant",
+   "company": "PT Lifelong Learning",
+   "location": "Setiabudi, Jakarta Raya",
+   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
+   "subClassification": "Konsultan",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96192169",
    "cityQuery": "bogor"
   },
   {
@@ -3142,7 +3142,7 @@
    "summary": "IT Project Manager",
    "subClassification": "Arsitek",
    "salary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96264897",
    "cityQuery": "depok"
@@ -3213,19 +3213,6 @@
    "cityQuery": "depok"
   },
   {
-   "id": "96204093",
-   "title": "IT Quality Control Officer",
-   "company": "PT Teknologi Skoring Nusantara",
-   "location": "Jakarta Pusat, Jakarta Raya",
-   "summary": "IT QC bertugas memastikan kondisi fisik, kelengkapan, dan fungsi perangkat IT sebelum diserahkan kepada pelanggan memenuhi standar kualitas perusahaan",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96204093",
-   "cityQuery": "depok"
-  },
-  {
    "id": "96265977",
    "title": "Staff IT/ EDP",
    "company": "PT DNP Indonesia",
@@ -3249,6 +3236,19 @@
    "posted": "1 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96222896",
+   "cityQuery": "depok"
+  },
+  {
+   "id": "96204093",
+   "title": "IT Quality Control Officer",
+   "company": "PT Teknologi Skoring Nusantara",
+   "location": "Jakarta Pusat, Jakarta Raya",
+   "summary": "IT QC bertugas memastikan kondisi fisik, kelengkapan, dan fungsi perangkat IT sebelum diserahkan kepada pelanggan memenuhi standar kualitas perusahaan",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96204093",
    "cityQuery": "depok"
   },
   {
@@ -3278,19 +3278,6 @@
    "cityQuery": "depok"
   },
   {
-   "id": "96062143",
-   "title": "IT SUPPORT",
-   "company": "PT Total Trans Logistik",
-   "location": "Jakarta Utara, Jakarta Raya",
-   "summary": "S1 Teknik Informatika (IT), Pengalaman Minimal 3 Tahun diposisi yang sama, Memiliki pengalaman dalam membuat program khususnya aplikasi mobile dan",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "9 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96062143",
-   "cityQuery": "depok"
-  },
-  {
    "id": "95834654",
    "title": "IT Data Engineer Senior Specialist",
    "company": "PT Surganya Motor Indonesia (PLANET BAN)",
@@ -3301,6 +3288,19 @@
    "posted": "21 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95834654",
+   "cityQuery": "depok"
+  },
+  {
+   "id": "96062143",
+   "title": "IT SUPPORT",
+   "company": "PT Total Trans Logistik",
+   "location": "Jakarta Utara, Jakarta Raya",
+   "summary": "S1 Teknik Informatika (IT), Pengalaman Minimal 3 Tahun diposisi yang sama, Memiliki pengalaman dalam membuat program khususnya aplikasi mobile dan",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "9 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96062143",
    "cityQuery": "depok"
   },
   {
@@ -3369,19 +3369,6 @@
    "cityQuery": "depok"
   },
   {
-   "id": "96192169",
-   "title": "Junior IT Consultant",
-   "company": "PT Lifelong Learning",
-   "location": "Setiabudi, Jakarta Raya",
-   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
-   "subClassification": "Konsultan",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96192169",
-   "cityQuery": "depok"
-  },
-  {
    "id": "96090275",
    "title": "IT Technician Officer",
    "company": "PT. Tiki Jalur Nugraha Ekakurir ( JNE)",
@@ -3392,6 +3379,19 @@
    "posted": "8 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96090275",
+   "cityQuery": "depok"
+  },
+  {
+   "id": "95946053",
+   "title": "IT Consultant",
+   "company": "PT Care Technologies",
+   "location": "Jakarta Selatan, Jakarta Raya",
+   "summary": "Drive end-to-end application implementations and help clients improve their business processes through effective technology solutions.",
+   "subClassification": "Konsultan",
+   "salary": "Rp 5.800.000 – Rp 6.500.000 per month",
+   "posted": "15 hari yang lalu",
+   "workType": "",
+   "url": "https://id.jobstreet.com/id/job/95946053",
    "cityQuery": "depok"
   },
   {
@@ -3415,22 +3415,35 @@
    "summary": "Manage IT infrastructure, security, systems, and digital marketing to ensure reliable and efficient operations.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "22 hari yang lalu",
+   "posted": "23 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95795337",
    "cityQuery": "depok"
   },
   {
-   "id": "95946053",
-   "title": "IT Consultant",
-   "company": "PT Care Technologies",
-   "location": "Jakarta Selatan, Jakarta Raya",
-   "summary": "Drive end-to-end application implementations and help clients improve their business processes through effective technology solutions.",
+   "id": "96192169",
+   "title": "Junior IT Consultant",
+   "company": "PT Lifelong Learning",
+   "location": "Setiabudi, Jakarta Raya",
+   "summary": "Junior IT Consultant will become part of Consultant team to provide solutions in ITGRC, ITSM and Cyber Security field for client needs.",
    "subClassification": "Konsultan",
-   "salary": "Rp 5.800.000 – Rp 6.500.000 per month",
-   "posted": "15 hari yang lalu",
-   "workType": "",
-   "url": "https://id.jobstreet.com/id/job/95946053",
+   "salary": "",
+   "posted": "2 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96192169",
+   "cityQuery": "depok"
+  },
+  {
+   "id": "96269221",
+   "title": "Team Leader Desk Collection",
+   "company": "PT. MITRA PELITA TERANGI BANGSA",
+   "location": "Tangerang Selatan, Banten",
+   "summary": "Memiliki pengalaman sebagai Team Leader untuk memantau kinerja Desk Collection menjadi nilai tambah",
+   "subClassification": "Kredit",
+   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
+   "posted": "19 menit yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96269221",
    "cityQuery": "depok"
   },
   {
@@ -3460,19 +3473,6 @@
    "cityQuery": "depok"
   },
   {
-   "id": "96140050",
-   "title": "Junior IT Support Technician",
-   "company": "PT TTW Indonesia",
-   "location": "Jakarta Selatan, Jakarta Raya",
-   "summary": "-",
-   "subClassification": "Meja Bantuan & Dukungan IT",
-   "salary": "",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96140050",
-   "cityQuery": "depok"
-  },
-  {
    "id": "95999032",
    "title": "Application Support & IT Business Analyst",
    "company": "Pengiklan Anonim",
@@ -3486,6 +3486,19 @@
    "cityQuery": "depok"
   },
   {
+   "id": "96140050",
+   "title": "Junior IT Support Technician",
+   "company": "PT TTW Indonesia",
+   "location": "Jakarta Selatan, Jakarta Raya",
+   "summary": "-",
+   "subClassification": "Meja Bantuan & Dukungan IT",
+   "salary": "",
+   "posted": "6 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96140050",
+   "cityQuery": "depok"
+  },
+  {
    "id": "96090017",
    "title": "Hardware & Network Support Staff",
    "company": "PT Mane Indonesia",
@@ -3496,19 +3509,6 @@
    "posted": "8 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96090017",
-   "cityQuery": "depok"
-  },
-  {
-   "id": "96194727",
-   "title": "Business Solution Specialist",
-   "company": "PT Asthanesia Global Investama",
-   "location": "Bogor, Jawa Barat",
-   "summary": "bridges business needs and technology or operational systems to solve organizational problems, improve efficiency, and support growth.",
-   "subClassification": "Analis Bisnis/Sistem",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96194727",
    "cityQuery": "depok"
   },
   {
@@ -3571,7 +3571,7 @@
    "summary": "Memberikan dukungan teknis, melakukan troubleshooting infrastruktur IT, serta monitoring dan menjaga keamanan jaringan, server, dan sistem perusahaan.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "9 hari yang lalu",
+   "posted": "10 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96050828",
    "cityQuery": "bandung"
@@ -3623,7 +3623,7 @@
    "summary": "Manage end-to-end IT operations across full-stack software development, enterprise system implementation, and Smart City network infrastructure.",
    "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96136201",
    "cityQuery": "bandung"
@@ -3649,7 +3649,7 @@
    "summary": "Handle fixed assets, office facilities, waste management, and events coordination to support safety, compliance, and smooth office operations.",
    "subClassification": "Asisten Administratif",
    "salary": "",
-   "posted": "19 hari yang lalu",
+   "posted": "20 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95872708",
    "cityQuery": "bandung"
@@ -3844,7 +3844,7 @@
    "summary": "Evaluating manufacturing performance, analyzing operational costs, and identifying opportunities to improve factory efficiency & business performance.",
    "subClassification": "Akuntansi Biaya",
    "salary": "Rp 6.000.000 – Rp 9.000.000 per month",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96108346",
    "cityQuery": "bandung"
@@ -3860,6 +3860,19 @@
    "posted": "15 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96099821",
+   "cityQuery": "bandung"
+  },
+  {
+   "id": "96193056",
+   "title": "RO & Electrical Instrumentation Control Engineer",
+   "company": "PT Cinta Air Minum",
+   "location": "Bandung, Jawa Barat",
+   "summary": "Menjaga operasional mesin RO, kestabilan produksi, dan kualitas air melalui perawatan serta troubleshooting.",
+   "subClassification": "Pemeliharaan",
+   "salary": "Rp 8.000.000 – Rp 9.000.000 per month",
+   "posted": "22 jam yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96193056",
    "cityQuery": "bandung"
   },
   {
@@ -3889,19 +3902,6 @@
    "cityQuery": "bandung"
   },
   {
-   "id": "95671876",
-   "title": "PROJECT SALES ENGINEER – WEST JAVA",
-   "company": "PT TERRACO RAPI INDONESIA",
-   "location": "Bandung, Jawa Barat",
-   "summary": "Project Sales Engineer to build project specifications, open new accounts, and establish a challenger building-materials brand across West Java.",
-   "subClassification": "Perwakilan/Konsultan Penjualan",
-   "salary": "",
-   "posted": "29 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95671876",
-   "cityQuery": "bandung"
-  },
-  {
    "id": "95777577",
    "title": "IT & SYSTEM OFFICER (RESTO & BAR)",
    "company": "PT Dua Tiga Kemilau (Matoa Group)",
@@ -3974,7 +3974,7 @@
    "summary": "Memberikan dukungan teknis, melakukan troubleshooting infrastruktur IT, serta monitoring dan menjaga keamanan jaringan, server, dan sistem perusahaan.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "9 hari yang lalu",
+   "posted": "10 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96050828",
    "cityQuery": "cimahi"
@@ -4013,7 +4013,7 @@
    "summary": "Manage end-to-end IT operations across full-stack software development, enterprise system implementation, and Smart City network infrastructure.",
    "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96136201",
    "cityQuery": "cimahi"
@@ -4052,7 +4052,7 @@
    "summary": "Handle fixed assets, office facilities, waste management, and events coordination to support safety, compliance, and smooth office operations.",
    "subClassification": "Asisten Administratif",
    "salary": "",
-   "posted": "19 hari yang lalu",
+   "posted": "20 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95872708",
    "cityQuery": "cimahi"
@@ -4247,7 +4247,7 @@
    "summary": "Evaluating manufacturing performance, analyzing operational costs, and identifying opportunities to improve factory efficiency & business performance.",
    "subClassification": "Akuntansi Biaya",
    "salary": "Rp 6.000.000 – Rp 9.000.000 per month",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96108346",
    "cityQuery": "cimahi"
@@ -4377,7 +4377,7 @@
    "summary": "Menghubungi pelanggan yang belum membayar tagihan pinjaman dan bernegosiasi mengenai rencana pembayaran",
    "subClassification": "Kredit",
    "salary": "",
-   "posted": "20 jam yang lalu",
+   "posted": "21 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96248812",
    "cityQuery": "semarang"
@@ -4448,19 +4448,6 @@
    "cityQuery": "semarang"
   },
   {
-   "id": "95938816",
-   "title": "SALES MANAGER",
-   "company": "PT EVERGREEN GLOBAL LOGISTICS INDONESIA",
-   "location": "Semarang, Jawa Tengah",
-   "summary": "Lead business development and teams to drive growth across the logistics and freight forwarding sector.",
-   "subClassification": "Manajemen",
-   "salary": "",
-   "posted": "15 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95938816",
-   "cityQuery": "semarang"
-  },
-  {
    "id": "95950197",
    "title": "Staf Implementasi Software POS",
    "company": "PT BANGUNPERKASA  ADHITAMASENTRA",
@@ -4474,6 +4461,19 @@
    "cityQuery": "semarang"
   },
   {
+   "id": "95938816",
+   "title": "SALES MANAGER",
+   "company": "PT EVERGREEN GLOBAL LOGISTICS INDONESIA",
+   "location": "Semarang, Jawa Tengah",
+   "summary": "Lead business development and teams to drive growth across the logistics and freight forwarding sector.",
+   "subClassification": "Manajemen",
+   "salary": "",
+   "posted": "15 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95938816",
+   "cityQuery": "semarang"
+  },
+  {
    "id": "96246431",
    "title": "Medical Check Up Services Department Head (Semarang)",
    "company": "Siloam Hospitals Group (Tbk)",
@@ -4481,7 +4481,7 @@
    "summary": "MCU Department Head",
    "subClassification": "Manajemen",
    "salary": "",
-   "posted": "22 jam yang lalu",
+   "posted": "23 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96246431",
    "cityQuery": "semarang"
@@ -4721,19 +4721,6 @@
    "cityQuery": "yogyakarta"
   },
   {
-   "id": "95902027",
-   "title": "Teknisi Laptop",
-   "company": "PT SMART,Tbk",
-   "location": "Yogyakarta, DI Yogyakarta",
-   "summary": "Deskripsi Pekerjaan Teknisi laptop Syarat Pekerjaan Ada motor Domisili di Jogya",
-   "subClassification": "Teknisi",
-   "salary": "",
-   "posted": "17 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95902027",
-   "cityQuery": "yogyakarta"
-  },
-  {
    "id": "95858176",
    "title": "IT Support",
    "company": "PT Satu Bumi",
@@ -4744,6 +4731,19 @@
    "posted": "20 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95858176",
+   "cityQuery": "yogyakarta"
+  },
+  {
+   "id": "95902027",
+   "title": "Teknisi Laptop",
+   "company": "PT SMART,Tbk",
+   "location": "Yogyakarta, DI Yogyakarta",
+   "summary": "Deskripsi Pekerjaan Teknisi laptop Syarat Pekerjaan Ada motor Domisili di Jogya",
+   "subClassification": "Teknisi",
+   "salary": "",
+   "posted": "17 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95902027",
    "cityQuery": "yogyakarta"
   },
   {
@@ -4825,19 +4825,6 @@
    "cityQuery": "yogyakarta"
   },
   {
-   "id": "96140487",
-   "title": "Administrator Sistem",
-   "company": "PT Biometrik Citra Solusi",
-   "location": "Yogyakarta, DI Yogyakarta",
-   "summary": "Dibutuhkan System Administrator untuk mengelola server, database, cloud, troubleshooting, monitoring sistem SaaS, dan mendukung deployment.",
-   "subClassification": "Administrasi Jaringan & Sistem",
-   "salary": "",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96140487",
-   "cityQuery": "yogyakarta"
-  },
-  {
    "id": "95900767",
    "title": "IT Sales Executive",
    "company": "CV. Nikola Indonesia Grup",
@@ -4851,6 +4838,19 @@
    "cityQuery": "yogyakarta"
   },
   {
+   "id": "96140487",
+   "title": "Administrator Sistem",
+   "company": "PT Biometrik Citra Solusi",
+   "location": "Yogyakarta, DI Yogyakarta",
+   "summary": "Dibutuhkan System Administrator untuk mengelola server, database, cloud, troubleshooting, monitoring sistem SaaS, dan mendukung deployment.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "",
+   "posted": "6 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96140487",
+   "cityQuery": "yogyakarta"
+  },
+  {
    "id": "95961946",
    "title": "Desk Collection Staff - Sleman Yogyakarta",
    "company": "PT. Sahabat Mikro Fintek",
@@ -4858,7 +4858,7 @@
    "summary": "If you love working with targets, this position is for you!",
    "subClassification": "Kredit",
    "salary": "",
-   "posted": "14 hari yang lalu",
+   "posted": "15 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95961946",
    "cityQuery": "yogyakarta"
@@ -4981,19 +4981,6 @@
    "cityQuery": "yogyakarta"
   },
   {
-   "id": "96218181",
-   "title": "Desk Collection (Yogyakarta)",
-   "company": "PT NUSATECH SOLUSI INDONESIA",
-   "location": "Sleman, DI Yogyakarta",
-   "summary": "Sebagai Desk Collection, akan bertanggung jawab untuk melakukan penagihan ke nasabah yang memiliki tunggakan pembayaran melalui telepon dan whatapps.",
-   "subClassification": "Kepatuhan & Resiko",
-   "salary": "Rp 2.828.000 – Rp 3.300.000 per month",
-   "posted": "1 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96218181",
-   "cityQuery": "yogyakarta"
-  },
-  {
    "id": "95806075",
    "title": "Teknisi (TSE) Yogyakarta",
    "company": "PT Astrindo Senayasa",
@@ -5004,6 +4991,19 @@
    "posted": "22 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95806075",
+   "cityQuery": "yogyakarta"
+  },
+  {
+   "id": "96218181",
+   "title": "Desk Collection (Yogyakarta)",
+   "company": "PT NUSATECH SOLUSI INDONESIA",
+   "location": "Sleman, DI Yogyakarta",
+   "summary": "Sebagai Desk Collection, akan bertanggung jawab untuk melakukan penagihan ke nasabah yang memiliki tunggakan pembayaran melalui telepon dan whatapps.",
+   "subClassification": "Kepatuhan & Resiko",
+   "salary": "Rp 2.828.000 – Rp 3.300.000 per month",
+   "posted": "1 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96218181",
    "cityQuery": "yogyakarta"
   },
   {
@@ -5118,7 +5118,7 @@
    "summary": "Bergabunglah bersama tim elektrikal kami dan kembangkan potensi serta kompetensi profesional Anda dalam lingkungan yang profesional dan dinamis.",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "Rp 3.000.000 – Rp 3.500.000 per month",
-   "posted": "52 menit yang lalu",
+   "posted": "1 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96266087",
    "cityQuery": "solo"
@@ -5183,7 +5183,7 @@
    "summary": "Design, develop, and program PLC, HMI, and network-based control systems.",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "16 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96255409",
    "cityQuery": "solo"
@@ -5261,7 +5261,7 @@
    "summary": "Jobdesc :\n- Melakukan aktivitas instalasi dan aktivasi kepada pelanggan. (Pemasangan Baru)\n- Perbaikan Troubleshooting / Kendala Jaringan",
    "subClassification": "Telekomunikasi",
    "salary": "Rp 2.500.000 – Rp 2.800.000 per month",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96137485",
    "cityQuery": "solo"
@@ -5358,19 +5358,6 @@
    "cityQuery": "solo"
   },
   {
-   "id": "96182029",
-   "title": "STAF PROGRAMMER",
-   "company": "PT Multikemas Kencana Cemerlang",
-   "location": "Klaten, Jawa Tengah",
-   "summary": "Temukan karirmu disini. Gapai Sukses Masa Depanmu. Mari Gabung Bersama Kami. Lowongan karir di PT Multikemas Kencana Cemerlang, Jalan Jombor-Pokak...",
-   "subClassification": "Developer/Programmer",
-   "salary": "",
-   "posted": "19 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96182029",
-   "cityQuery": "solo"
-  },
-  {
    "id": "95836045",
    "title": "Global Finance Manager",
    "company": "PT Formulatrix Indonesia",
@@ -5404,7 +5391,7 @@
    "summary": "Bertanggung jawab melakukan pemeriksaan rutin perangkat/mesin, menangani gangguan ringan sesuai prosedur, melakukan pemeliharaan preventif sederhana.",
    "subClassification": "Pemeliharaan",
    "salary": "",
-   "posted": "1 hari yang lalu",
+   "posted": "2 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96215428",
    "cityQuery": "solo"
@@ -5430,7 +5417,7 @@
    "summary": "Cutting-edge tech, collaborative culture, and professional development opportunities - join our innovative team!",
    "subClassification": "Teknik Sistem",
    "salary": "",
-   "posted": "23 hari yang lalu",
+   "posted": "24 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95771709",
    "cityQuery": "solo"
@@ -5462,6 +5449,19 @@
    "cityQuery": "solo"
   },
   {
+   "id": "95683980",
+   "title": "Teknisi AC - Installer & Delivery (Sukoharjo)",
+   "company": "PT. Era Blu Elektronik",
+   "location": "Sukoharjo, Jawa Tengah",
+   "summary": "Melakukan pemasangan barang-barang elektronik",
+   "subClassification": "Pendinginan Udara & Pembekuan",
+   "salary": "",
+   "posted": "28 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/95683980",
+   "cityQuery": "solo"
+  },
+  {
    "id": "96172456",
    "title": "Store Supervisor (Penempatan Jawa)",
    "company": "DUA PENDEKAR AYAM",
@@ -5472,6 +5472,19 @@
    "posted": "5 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96172456",
+   "cityQuery": "malang"
+  },
+  {
+   "id": "96268767",
+   "title": "IT & Social Media",
+   "company": "PT. Marthys Orthopaedic Indonesia",
+   "location": "Prigen, Jawa Timur",
+   "summary": "Mengelola dan memelihara sistem ERP, database, IoT serta mengembangkan otomasi untuk mendukung kelancaran operasional pabrik.",
+   "subClassification": "Pemasaran Digital & Pencarian",
+   "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
+   "posted": "35 menit yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96268767",
    "cityQuery": "malang"
   },
   {
@@ -5690,7 +5703,7 @@
    "summary": "Technical Sales for area Surabaya, Sidoarjo and Jawa Timur.\nVisiting potential customer/project for business development.",
    "subClassification": "Perwakilan/Konsultan Penjualan",
    "salary": "",
-   "posted": "21 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95822966",
    "cityQuery": "malang"
@@ -5748,19 +5761,6 @@
    "cityQuery": "malang"
   },
   {
-   "id": "95921465",
-   "title": "Maintenance Technician",
-   "company": "Pengiklan Anonim",
-   "location": "Pasuruan, Jawa Timur",
-   "summary": "Keep production equipment reliable through hands-on maintenance, troubleshooting, and continuous improvement.",
-   "subClassification": "Pemeliharaan",
-   "salary": "",
-   "posted": "16 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95921465",
-   "cityQuery": "malang"
-  },
-  {
    "id": "95759350",
    "title": "Factory Analyst",
    "company": "Savoria Group",
@@ -5774,19 +5774,6 @@
    "cityQuery": "malang"
   },
   {
-   "id": "95734076",
-   "title": "QA Engineer - Solar PV",
-   "company": "PT Trust Recruit Indonesia",
-   "location": "Pasuruan, Jawa Timur",
-   "summary": "Oversees solar PV construction quality, conducts inspections and audits, manages NCRs, and ensures compliance with project standards and specification",
-   "subClassification": "Penjaminan & Kontrol Mutu",
-   "salary": "",
-   "posted": "27 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95734076",
-   "cityQuery": "malang"
-  },
-  {
    "id": "95652994",
    "title": "EXPERT GUITAR INSPECTOR & LUTHIER (FINAL QA/QC)",
    "company": "PT AKT Indonesia",
@@ -5797,6 +5784,32 @@
    "posted": "",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95652994",
+   "cityQuery": "malang"
+  },
+  {
+   "id": "95921465",
+   "title": "Maintenance Technician",
+   "company": "Pengiklan Anonim",
+   "location": "Pasuruan, Jawa Timur",
+   "summary": "Keep production equipment reliable through hands-on maintenance, troubleshooting, and continuous improvement.",
+   "subClassification": "Pemeliharaan",
+   "salary": "",
+   "posted": "16 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95921465",
+   "cityQuery": "malang"
+  },
+  {
+   "id": "95734076",
+   "title": "QA Engineer - Solar PV",
+   "company": "PT Trust Recruit Indonesia",
+   "location": "Pasuruan, Jawa Timur",
+   "summary": "Oversees solar PV construction quality, conducts inspections and audits, manages NCRs, and ensures compliance with project standards and specification",
+   "subClassification": "Penjaminan & Kontrol Mutu",
+   "salary": "",
+   "posted": "27 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95734076",
    "cityQuery": "malang"
   },
   {
@@ -5826,29 +5839,16 @@
    "cityQuery": "malang"
   },
   {
-   "id": "96093584",
-   "title": "Industrial Hygienist Technician",
-   "company": "PT Asih Eka Abadi",
-   "location": "Jawa Timur",
-   "summary": "To limit health risks through practical and cost-effective methods, carry out detailed surveys, measure hazard,  compile data reports and present it",
-   "subClassification": "Kesehatan, Keamanan & Lingkungan",
-   "salary": "",
-   "posted": "8 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96093584",
-   "cityQuery": "malang"
-  },
-  {
-   "id": "96186383",
-   "title": "Embedded System Programmer",
-   "company": "cv.global solusindo",
-   "location": "Malang, Jawa Timur",
-   "summary": "Tanggung Jawab Pekerjaan :– Membuat Alat Otomatis– Menulis source code sistemSyarat Pengalaman :Pengalaman minimal 1 tahun atau fresh...",
-   "subClassification": "Developer/Programmer",
-   "salary": "Rp 1.800.000 – Rp 2.500.000 per month",
-   "posted": "3 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96186383",
+   "id": "96269494",
+   "title": "Operator Maitenance PLC",
+   "company": "PT Lavilla Kreatif Perkasa",
+   "location": "Ngoro, Jawa Timur",
+   "summary": "Kuasai teknologi PLC terkini, berkembang bersama tim engineering inovatif dengan gaji kompetitif dan benefit lengkap.",
+   "subClassification": "Teknik Elektro/Elektronik",
+   "salary": "Rp 3.000.000 – Rp 4.125.000 per month",
+   "posted": "11 menit yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96269494",
    "cityQuery": "malang"
   },
   {
@@ -5989,7 +5989,7 @@
    "summary": "Technical Sales for area Surabaya, Sidoarjo and Jawa Timur.\nVisiting potential customer/project for business development.",
    "subClassification": "Perwakilan/Konsultan Penjualan",
    "salary": "",
-   "posted": "21 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95822966",
    "cityQuery": "kediri"
@@ -6054,7 +6054,7 @@
    "summary": "Benefit\n1. Gaji Pokok\n2. BPJS\n3. Jenjang Karir\n4. Cuti Tahunan\n5. Program Pengembangan Diri",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96136711",
    "cityQuery": "kediri"
@@ -6242,16 +6242,16 @@
    "cityQuery": "medan"
   },
   {
-   "id": "96266308",
-   "title": "IT SUPPPORT & DEVELOPMENT STAFF",
-   "company": "PT Bilah Baja Makmur Abadi",
+   "id": "95831795",
+   "title": "TEKNISI CCTV",
+   "company": "PT. Mega Bintang Mas Indonesia",
    "location": "Medan Kota, Sumatera Utara",
-   "summary": "Kandidat yang terpilih akan terlibat langsung dalam pengembangan sistem, data dan otomasi untuk mendukung pertumbuhan & efisiensi perusahaan",
-   "subClassification": "Teknik – Perangkat Lunak",
+   "summary": "Sebagai teknisi security system:\n1 Memasang mengelola solusi CCTV serta jaringan\n2 Pemeliharaan dan Pemecahan Masalah\n3 Keterampilan Lunak & Pendukung",
+   "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "51 menit yang lalu",
+   "posted": "21 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96266308",
+   "url": "https://id.jobstreet.com/id/job/95831795",
    "cityQuery": "medan"
   },
   {
@@ -6281,16 +6281,16 @@
    "cityQuery": "medan"
   },
   {
-   "id": "95831795",
-   "title": "TEKNISI CCTV",
-   "company": "PT. Mega Bintang Mas Indonesia",
-   "location": "Medan Kota, Sumatera Utara",
-   "summary": "Sebagai teknisi security system:\n1 Memasang mengelola solusi CCTV serta jaringan\n2 Pemeliharaan dan Pemecahan Masalah\n3 Keterampilan Lunak & Pendukung",
-   "subClassification": "Teknik Elektro/Elektronik",
+   "id": "95653334",
+   "title": "Account Manager / Sales B2B (Medan)",
+   "company": "FIBERSTAR (PT. Mega Akses Persada)",
+   "location": "Medan, Sumatera Utara",
+   "summary": "Mencari customer baru di area Medan dan melakukan follow-up kebutuhan existing customer untuk mencapai target revenue",
+   "subClassification": "Manajemen Akun & Relasi",
    "salary": "",
-   "posted": "21 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95831795",
+   "posted": "",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/95653334",
    "cityQuery": "medan"
   },
   {
@@ -6317,32 +6317,6 @@
    "posted": "1 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96224279",
-   "cityQuery": "medan"
-  },
-  {
-   "id": "95653334",
-   "title": "Account Manager / Sales B2B (Medan)",
-   "company": "FIBERSTAR (PT. Mega Akses Persada)",
-   "location": "Medan, Sumatera Utara",
-   "summary": "Mencari customer baru di area Medan dan melakukan follow-up kebutuhan existing customer untuk mencapai target revenue",
-   "subClassification": "Manajemen Akun & Relasi",
-   "salary": "",
-   "posted": "",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/95653334",
-   "cityQuery": "medan"
-  },
-  {
-   "id": "96204412",
-   "title": "Technical Sales",
-   "company": "Centratama Group",
-   "location": "Medan, Sumatera Utara",
-   "summary": "Seeking a Technical Sales professional to combine telecom expertise, customer engagement and business development to drive infrastructure sales.",
-   "subClassification": "Perwakilan/Konsultan Penjualan",
-   "salary": "",
-   "posted": "2 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96204412",
    "cityQuery": "medan"
   },
   {
@@ -6379,22 +6353,22 @@
    "summary": "Trijo mencari kandidat untuk posisi lead engineering dan akan lebih sering untuk on-site dan survei lokasi secara langsung",
    "subClassification": "Teknik – Perangkat Lunak",
    "salary": "",
-   "posted": "25 hari yang lalu",
+   "posted": "26 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95756292",
    "cityQuery": "medan"
   },
   {
-   "id": "96135739",
-   "title": "Teknisi Handphone",
-   "company": "PT ANGKASA SUKSES TELEKOMUNIKA",
+   "id": "96204412",
+   "title": "Technical Sales",
+   "company": "Centratama Group",
    "location": "Medan, Sumatera Utara",
-   "summary": "Deskripsi Pekerjaan Job Desc : 1. Melakukan perbaikan hp 2. Melakukan analisa kerusakan 3. Membantu menganalisa kebutuhan sparepart hp 4. Mencatat...",
-   "subClassification": "Asisten Ritel",
+   "summary": "Seeking a Technical Sales professional to combine telecom expertise, customer engagement and business development to drive infrastructure sales.",
+   "subClassification": "Perwakilan/Konsultan Penjualan",
    "salary": "",
-   "posted": "23 hari yang lalu",
+   "posted": "2 hari yang lalu",
    "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96135739",
+   "url": "https://id.jobstreet.com/id/job/96204412",
    "cityQuery": "medan"
   },
   {
@@ -6411,19 +6385,6 @@
    "cityQuery": "medan"
   },
   {
-   "id": "95999687",
-   "title": "Staff Teknisi Konveyor",
-   "company": "PT Global Jet Express",
-   "location": "Medan, Sumatera Utara",
-   "summary": "perbaikan dan pemeliharaan peralatan mesin dan konveyor",
-   "subClassification": "Teknik Elektro/Elektronik",
-   "salary": "",
-   "posted": "9 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95999687",
-   "cityQuery": "medan"
-  },
-  {
    "id": "95948457",
    "title": "Senior Care Representative",
    "company": "PT Belawan New Container Terminal",
@@ -6434,6 +6395,45 @@
    "posted": "14 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95948457",
+   "cityQuery": "medan"
+  },
+  {
+   "id": "96135739",
+   "title": "Teknisi Handphone",
+   "company": "PT ANGKASA SUKSES TELEKOMUNIKA",
+   "location": "Medan, Sumatera Utara",
+   "summary": "Deskripsi Pekerjaan Job Desc : 1. Melakukan perbaikan hp 2. Melakukan analisa kerusakan 3. Membantu menganalisa kebutuhan sparepart hp 4. Mencatat...",
+   "subClassification": "Asisten Ritel",
+   "salary": "",
+   "posted": "23 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96135739",
+   "cityQuery": "medan"
+  },
+  {
+   "id": "95973101",
+   "title": "Commercial Specialist",
+   "company": "PT Belawan New Container Terminal",
+   "location": "Medan Belawan, Sumatera Utara",
+   "summary": "Responsible for market analysis, financial monitoring, and revenue collection, ensuring accurate billing and timely payments.",
+   "subClassification": "Pengembangan Bisnis Baru",
+   "salary": "",
+   "posted": "14 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/95973101",
+   "cityQuery": "medan"
+  },
+  {
+   "id": "95999687",
+   "title": "Staff Teknisi Konveyor",
+   "company": "PT Global Jet Express",
+   "location": "Medan, Sumatera Utara",
+   "summary": "perbaikan dan pemeliharaan peralatan mesin dan konveyor",
+   "subClassification": "Teknik Elektro/Elektronik",
+   "salary": "",
+   "posted": "9 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95999687",
    "cityQuery": "medan"
   },
   {
@@ -6450,6 +6450,32 @@
    "cityQuery": "medan"
   },
   {
+   "id": "96137203",
+   "title": "Electrical Process Plant Group Leader",
+   "company": "SAMORA GROUP",
+   "location": "Sumatera Utara",
+   "summary": "Mengkoordinasikan serta melakukan perawatan & pemeriksaan alat-alat elektrik & pemeliharaan kondisi alat-alat elektrik dalam kondisi optimum.",
+   "subClassification": "Tukang Listrik",
+   "salary": "",
+   "posted": "7 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96137203",
+   "cityQuery": "medan"
+  },
+  {
+   "id": "96033840",
+   "title": "Web & Android Developer",
+   "company": "Pengiklan Anonim",
+   "location": "Medan, Sumatera Utara",
+   "summary": "Build and scale web and Android products across frontend, backend, databases, and mobile experiences.",
+   "subClassification": "Developer/Programmer",
+   "salary": "",
+   "posted": "12 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96033840",
+   "cityQuery": "medan"
+  },
+  {
    "id": "96134282",
    "title": "Marketing Specialist",
    "company": "PT. Alfa Scorpii Yamaha NEQ Medan - Sunggal",
@@ -6457,22 +6483,22 @@
    "summary": "Merancang dan mengevaluasi metode pengumpulan data seperti survei, kuesioner, dan polling - Mengumpulkan data tentang konsumen, pesaing, dan...",
    "subClassification": "Manajemen & Pengembangan Produk",
    "salary": "",
-   "posted": "13 hari yang lalu",
+   "posted": "14 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96134282",
    "cityQuery": "medan"
   },
   {
-   "id": "95973101",
-   "title": "Commercial Specialist",
-   "company": "PT Belawan New Container Terminal",
-   "location": "Medan Belawan, Sumatera Utara",
-   "summary": "Responsible for market analysis, financial monitoring, and revenue collection, ensuring accurate billing and timely payments.",
-   "subClassification": "Pengembangan Bisnis Baru",
+   "id": "96191239",
+   "title": "Manager Teknik",
+   "company": "Pengiklan Anonim",
+   "location": "Medan, Sumatera Utara",
+   "summary": "Mengelola pemeliharaan kapal, kepatuhan teknis, anggaran, dan kinerja divisi teknik.",
+   "subClassification": "Manajemen",
    "salary": "",
-   "posted": "14 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/95973101",
+   "posted": "3 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96191239",
    "cityQuery": "medan"
   },
   {
@@ -6502,6 +6528,19 @@
    "cityQuery": "medan"
   },
   {
+   "id": "95682806",
+   "title": "Head Project & Infrastructure",
+   "company": "PT Universal Indofood Product",
+   "location": "Medan Deli, Sumatera Utara",
+   "summary": "Manage facility maintenance, infrastructure, utilities, inspections, technicians, safety, and operational performance.",
+   "subClassification": "Manajemen Proyek",
+   "salary": "",
+   "posted": "29 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95682806",
+   "cityQuery": "medan"
+  },
+  {
    "id": "95812891",
    "title": "Sales Provider Internet (Medan)",
    "company": "PT Nuren Indah Perkasa",
@@ -6512,58 +6551,6 @@
    "posted": "23 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95812891",
-   "cityQuery": "medan"
-  },
-  {
-   "id": "96137203",
-   "title": "Electrical Process Plant Group Leader",
-   "company": "SAMORA GROUP",
-   "location": "Sumatera Utara",
-   "summary": "Mengkoordinasikan serta melakukan perawatan & pemeriksaan alat-alat elektrik & pemeliharaan kondisi alat-alat elektrik dalam kondisi optimum.",
-   "subClassification": "Tukang Listrik",
-   "salary": "",
-   "posted": "6 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96137203",
-   "cityQuery": "medan"
-  },
-  {
-   "id": "96191239",
-   "title": "Manager Teknik",
-   "company": "Pengiklan Anonim",
-   "location": "Medan, Sumatera Utara",
-   "summary": "Mengelola pemeliharaan kapal, kepatuhan teknis, anggaran, dan kinerja divisi teknik.",
-   "subClassification": "Manajemen",
-   "salary": "",
-   "posted": "3 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96191239",
-   "cityQuery": "medan"
-  },
-  {
-   "id": "95682806",
-   "title": "Head Project & Infrastructure",
-   "company": "PT Universal Indofood Product",
-   "location": "Medan Deli, Sumatera Utara",
-   "summary": "Manage facility maintenance, infrastructure, utilities, inspections, technicians, safety, and operational performance.",
-   "subClassification": "Manajemen Proyek",
-   "salary": "",
-   "posted": "28 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95682806",
-   "cityQuery": "medan"
-  },
-  {
-   "id": "96033840",
-   "title": "Web & Android Developer",
-   "company": "Pengiklan Anonim",
-   "location": "Medan, Sumatera Utara",
-   "summary": "Build and scale web and Android products across frontend, backend, databases, and mobile experiences.",
-   "subClassification": "Developer/Programmer",
-   "salary": "",
-   "posted": "12 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/96033840",
    "cityQuery": "medan"
   },
   {
@@ -6606,6 +6593,19 @@
    "cityQuery": "medan"
   },
   {
+   "id": "96266308",
+   "title": "IT SUPPPORT & DEVELOPMENT STAFF",
+   "company": "PT Bilah Baja Makmur Abadi",
+   "location": "Medan Kota, Sumatera Utara",
+   "summary": "Kandidat yang terpilih akan terlibat langsung dalam pengembangan sistem, data dan otomasi untuk mendukung pertumbuhan & efisiensi perusahaan",
+   "subClassification": "Teknik – Perangkat Lunak",
+   "salary": "",
+   "posted": "1 jam yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/96266308",
+   "cityQuery": "medan"
+  },
+  {
    "id": "96224533",
    "title": "Staff IT",
    "company": "PT.OTANI",
@@ -6619,6 +6619,19 @@
    "cityQuery": "medan"
   },
   {
+   "id": "96251428",
+   "title": "NETWORK ENGINEER (ON-SITE PALEMBANG)",
+   "company": "PT. INTERNET PRATAMA INDONESIA TBK",
+   "location": "Palembang, Sumatera Selatan",
+   "summary": "Currently looking new talent with focus and passionate about ICT especially network technology and other infrastructure systems for various placement",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "",
+   "posted": "20 jam yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96251428",
+   "cityQuery": "palembang"
+  },
+  {
    "id": "96079053",
    "title": "Software Engineering Lead",
    "company": "Brilliant Think Center",
@@ -6626,22 +6639,9 @@
    "summary": "Pimpin tim engineering dan bentuk arah teknis perusahaan dan pertumbuhan karir.",
    "subClassification": "Teknik – Perangkat Lunak",
    "salary": "",
-   "posted": "8 hari yang lalu",
+   "posted": "9 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96079053",
-   "cityQuery": "palembang"
-  },
-  {
-   "id": "96251428",
-   "title": "NETWORK ENGINEER (ON-SITE PALEMBANG)",
-   "company": "PT. INTERNET PRATAMA INDONESIA TBK",
-   "location": "Palembang, Sumatera Selatan",
-   "summary": "Currently looking new talent with focus and passionate about ICT especially network technology and other infrastructure systems for various placement",
-   "subClassification": "Teknik – Jaringan",
-   "salary": "",
-   "posted": "19 jam yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96251428",
    "cityQuery": "palembang"
   },
   {
@@ -6710,6 +6710,19 @@
    "cityQuery": "palembang"
   },
   {
+   "id": "96269728",
+   "title": "Full Time Computer Teacher",
+   "company": "Digikidz Indonesia (Palembang)",
+   "location": "Palembang, Sumatera Selatan",
+   "summary": "Guide students in exploring technology while building creativity, innovation, and confidence project with digital tools.",
+   "subClassification": "Tutor",
+   "salary": "",
+   "posted": "4 menit yang lalu",
+   "workType": "Full Time",
+   "url": "https://id.jobstreet.com/id/job/96269728",
+   "cityQuery": "palembang"
+  },
+  {
    "id": "95782452",
    "title": "Mill Manager",
    "company": "PT SMART,Tbk",
@@ -6743,7 +6756,7 @@
    "summary": "Responsible for preparing and ensuring Document and supporting tools for mechanic such as inventory for duty",
    "subClassification": "Asisten Administratif",
    "salary": "",
-   "posted": "26 hari yang lalu",
+   "posted": "27 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95736912",
    "cityQuery": "palembang"
@@ -6886,7 +6899,7 @@
    "summary": "Dukung pengurusan IUJP melalui keahlian teknis alat berat dan kesiapan operasional.",
    "subClassification": "Teknik Mesin",
    "salary": "Rp 8.000.000 – Rp 10.000.000 per month",
-   "posted": "17 jam yang lalu",
+   "posted": "18 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96254860",
    "cityQuery": "palembang"
@@ -6905,19 +6918,6 @@
    "cityQuery": "palembang"
   },
   {
-   "id": "96251715",
-   "title": "Teknisi Jaringan WIFI (Network Engineer) - Area Palembang",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Palembang, Sumatera Selatan",
-   "summary": "Teknisi wifi fiber optik penempatan kota Palembang",
-   "subClassification": "Teknik – Jaringan",
-   "salary": "Rp 4.100.000 – Rp 4.500.000 per month",
-   "posted": "19 jam yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96251715",
-   "cityQuery": "palembang"
-  },
-  {
    "id": "96074613",
    "title": "IT Support Staff",
    "company": "Thamrin Group",
@@ -6931,16 +6931,16 @@
    "cityQuery": "palembang"
   },
   {
-   "id": "96256695",
-   "title": "IT Project Coordinator – Device & Equipment",
-   "company": "PT Nityo Infotech",
-   "location": "Sumatera Selatan",
-   "summary": "We are hiring Project Coordinator for our client in IT Digital Solutions",
-   "subClassification": "Manajemen Program & Proyek",
-   "salary": "Rp 10.000.000 – Rp 13.000.000 per month",
-   "posted": "15 jam yang lalu",
+   "id": "96251715",
+   "title": "Teknisi Jaringan WIFI (Network Engineer) - Area Palembang",
+   "company": "PT Duta Generasi Mandiri",
+   "location": "Palembang, Sumatera Selatan",
+   "summary": "Teknisi wifi fiber optik penempatan kota Palembang",
+   "subClassification": "Teknik – Jaringan",
+   "salary": "Rp 4.100.000 – Rp 4.500.000 per month",
+   "posted": "19 jam yang lalu",
    "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96256695",
+   "url": "https://id.jobstreet.com/id/job/96251715",
    "cityQuery": "palembang"
   },
   {
@@ -6990,7 +6990,7 @@
    "summary": "Bertamelakukan maintenance&troubleshooting alat secara berkala di RS area Jabodetabek untuk memastikan alat berfungsi dengan baik & optimal",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "23 jam yang lalu",
+   "posted": "1 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96242701",
    "cityQuery": "palembang"
@@ -7042,7 +7042,7 @@
    "summary": "This position supports the IT Lead in daily IT operations, infrastructure maintenance, troubleshooting & user support in line with company IT standard",
    "subClassification": "Manajemen",
    "salary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96265507",
    "cityQuery": "batam"
@@ -7094,7 +7094,7 @@
    "summary": "Develops PLC/PC software, integrates automation systems, industrial networks, LabVIEW, and machine safety for manufacturing.",
    "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95847330",
    "cityQuery": "batam"
@@ -7107,7 +7107,7 @@
    "summary": "Hiring Data Center IT Engineer fluent in Mandarin for on-site server & network ops. Fresh grads (D3/S1) in major welcome. 24/7 shifts.",
    "subClassification": "Administrasi Jaringan & Sistem",
    "salary": "Rp 7.000.000 – Rp 10.000.000 per month",
-   "posted": "15 hari yang lalu",
+   "posted": "16 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95938583",
    "cityQuery": "batam"
@@ -7159,7 +7159,7 @@
    "summary": "Develop Internal Application System (Web Based), Develop Mobile Apps. Support end-user helpdesk and troubleshooting.",
    "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "29 hari yang lalu",
+   "posted": "",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95655936",
    "cityQuery": "batam"
@@ -7178,19 +7178,6 @@
    "cityQuery": "batam"
   },
   {
-   "id": "96265530",
-   "title": "Valve Team Leader",
-   "company": "PT Score Energy Indonesia",
-   "location": "Batam Kota, Kepulauan Riau",
-   "summary": "To lead a production crew of Fitters through hands-on assembly, testing and packing of ball valves and actuators, in line with inspection & test plan",
-   "subClassification": "Pemimpin Tim/Supervisor",
-   "salary": "Rp 15.000.000 – Rp 20.000.000 per month",
-   "posted": "1 jam yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96265530",
-   "cityQuery": "batam"
-  },
-  {
    "id": "95884615",
    "title": "Security Guard",
    "company": "Spark Operations Technology",
@@ -7201,6 +7188,19 @@
    "posted": "19 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95884615",
+   "cityQuery": "batam"
+  },
+  {
+   "id": "96265530",
+   "title": "Valve Team Leader",
+   "company": "PT Score Energy Indonesia",
+   "location": "Batam Kota, Kepulauan Riau",
+   "summary": "To lead a production crew of Fitters through hands-on assembly, testing and packing of ball valves and actuators, in line with inspection & test plan",
+   "subClassification": "Pemimpin Tim/Supervisor",
+   "salary": "Rp 15.000.000 – Rp 20.000.000 per month",
+   "posted": "2 jam yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96265530",
    "cityQuery": "batam"
   },
   {
@@ -7243,19 +7243,6 @@
    "cityQuery": "batam"
   },
   {
-   "id": "96214482",
-   "title": "Engineering Technician - QA/QC",
-   "company": "PT Score Energy Indonesia",
-   "location": "Batam Kota, Kepulauan Riau",
-   "summary": "The role inspects incoming, in-process and finished valves against purchase order, specification and inspection and test plan requirements.",
-   "subClassification": "Penjaminan & Kontrol Mutu",
-   "salary": "Rp 6.000.000 – Rp 8.000.000 per month",
-   "posted": "2 hari yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96214482",
-   "cityQuery": "batam"
-  },
-  {
    "id": "96190959",
    "title": "Project Documentation & Coordination",
    "company": "Pengiklan Anonim",
@@ -7269,6 +7256,19 @@
    "cityQuery": "batam"
   },
   {
+   "id": "96214482",
+   "title": "Engineering Technician - QA/QC",
+   "company": "PT Score Energy Indonesia",
+   "location": "Batam Kota, Kepulauan Riau",
+   "summary": "The role inspects incoming, in-process and finished valves against purchase order, specification and inspection and test plan requirements.",
+   "subClassification": "Penjaminan & Kontrol Mutu",
+   "salary": "Rp 6.000.000 – Rp 8.000.000 per month",
+   "posted": "2 hari yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96214482",
+   "cityQuery": "batam"
+  },
+  {
    "id": "95848057",
    "title": "Research & Development Technician",
    "company": "PT TDK ELECTRONICS INDONESIA",
@@ -7276,7 +7276,7 @@
    "summary": "Melakukan persiapan, pelaksanaan, dan pemantauan pengujian sesuai instruksi yang telah ditetapkan untuk mendukung kegiatan Product Development.",
    "subClassification": "Jasa Laboratorium & Teknis",
    "salary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95848057",
    "cityQuery": "batam"
@@ -7334,6 +7334,19 @@
    "cityQuery": "batam"
   },
   {
+   "id": "95848409",
+   "title": "TECHNICAL BUYER",
+   "company": "PT CICOR Panatec",
+   "location": "Batam Kota, Kepulauan Riau",
+   "summary": "Handle technical procurement, supplier partnerships, cost savings across new and existing projects.",
+   "subClassification": "Teknik Mesin",
+   "salary": "",
+   "posted": "21 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95848409",
+   "cityQuery": "batam"
+  },
+  {
    "id": "96168526",
    "title": "OSP Fiber Optic Project Engineer (Civil & Telecom)",
    "company": "RED Technologies (S) Pte Ltd",
@@ -7344,19 +7357,6 @@
    "posted": "5 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96168526",
-   "cityQuery": "batam"
-  },
-  {
-   "id": "95848409",
-   "title": "TECHNICAL BUYER",
-   "company": "PT CICOR Panatec",
-   "location": "Batam Kota, Kepulauan Riau",
-   "summary": "Handle technical procurement, supplier partnerships, cost savings across new and existing projects.",
-   "subClassification": "Teknik Mesin",
-   "salary": "",
-   "posted": "20 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95848409",
    "cityQuery": "batam"
   },
   {
@@ -7406,7 +7406,7 @@
    "summary": "Pimpin transformasi digital dan otomatisasi pabrik untuk meningkatkan efisiensi, keandalan aset, dan produktivitas.",
    "subClassification": "Manajemen Program & Proyek",
    "salary": "",
-   "posted": "22 jam yang lalu",
+   "posted": "23 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96245916",
    "cityQuery": "pekanbaru"
@@ -7445,7 +7445,7 @@
    "summary": "Promote IAS products, build customer relationships, and deliver responsive technical and after-sales support.",
    "subClassification": "Pengembangan Bisnis Baru",
    "salary": "Rp 4,500,000 – Rp 6,500,000 per month",
-   "posted": "16 hari yang lalu",
+   "posted": "17 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95865038",
    "cityQuery": "pekanbaru"
@@ -7549,7 +7549,7 @@
    "summary": "Melakukan quality control (pengecekan kualitas) dengan detail dan teliti pada Handphone yang telah diperbaiki",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "21 jam yang lalu",
+   "posted": "22 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96247026",
    "cityQuery": "pekanbaru"
@@ -7575,7 +7575,7 @@
    "summary": "IT Services Desk",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "Rp 6.000.000 – Rp 7.500.000 per month",
-   "posted": "23 jam yang lalu",
+   "posted": "1 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96242827",
    "cityQuery": "pekanbaru"
@@ -7614,7 +7614,7 @@
    "summary": "Dukung sistem 24/7 dengan gaji kompetitif, asuransi lengkap & jelas jalur karir di Pekanbaru",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "25 hari yang lalu",
+   "posted": "26 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95756481",
    "cityQuery": "pekanbaru"
@@ -7796,9 +7796,22 @@
    "summary": "Melakukan pemeliharaan rutin terhadap seluruh perangkat keras dan lunak IT, termasuk server, jaringan, CCTV, dan perangkat IoT.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95847270",
+   "cityQuery": "denpasar"
+  },
+  {
+   "id": "95745340",
+   "title": "IT Manager",
+   "company": "Pengiklan Anonim",
+   "location": "Bali",
+   "summary": "Lead IT infrastructure, networks, data storage, and technical support for a growing technology-driven company in Bali.",
+   "subClassification": "Administrasi Jaringan & Sistem",
+   "salary": "",
+   "posted": "26 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95745340",
    "cityQuery": "denpasar"
   },
   {
@@ -7841,19 +7854,6 @@
    "cityQuery": "denpasar"
   },
   {
-   "id": "95745340",
-   "title": "IT Manager",
-   "company": "Pengiklan Anonim",
-   "location": "Bali",
-   "summary": "Lead IT infrastructure, networks, data storage, and technical support for a growing technology-driven company in Bali.",
-   "subClassification": "Administrasi Jaringan & Sistem",
-   "salary": "",
-   "posted": "26 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95745340",
-   "cityQuery": "denpasar"
-  },
-  {
    "id": "95663096",
    "title": "IT Manager",
    "company": "PT. LIPPO KARAWACI TBK",
@@ -7874,7 +7874,7 @@
    "summary": "Responsible for maintaining the company's computer systems and networks, resolving technical issues, and providing technical support to staff.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
-   "posted": "39 menit yang lalu",
+   "posted": "1 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96266766",
    "cityQuery": "denpasar"
@@ -7900,7 +7900,7 @@
    "summary": "A wide destination of choice for holistic care widespread throughout Indonesia Job Description **Responsibilities:** Distribute goods and documents...",
    "subClassification": "Asisten Administratif",
    "salary": "",
-   "posted": "23 jam yang lalu",
+   "posted": "1 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96252283",
    "cityQuery": "denpasar"
@@ -7939,7 +7939,7 @@
    "summary": "[IMMEDIATE START] Owner-side project manager & site supervisor for a luxury villa build in Munduk. On site daily, foundations to opening.",
    "subClassification": "Manajemen Proyek",
    "salary": "Rp 12.000.000 – Rp 15.000.000 per month",
-   "posted": "11 jam yang lalu",
+   "posted": "12 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96258740",
    "cityQuery": "denpasar"
@@ -8082,7 +8082,7 @@
    "summary": "Kembangkan karir di keamanan elektronik. Gaji kompetitif, asuransi kesehatan, pelatihan sertifikasi & bonus kinerja.",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "Rp 3.000.000 – Rp 4.500.000 per month",
-   "posted": "20 jam yang lalu",
+   "posted": "21 jam yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96249276",
    "cityQuery": "denpasar"
@@ -8225,7 +8225,7 @@
    "summary": "Bergabunglah bersama Daikin sebagai  Service Technician dan kembangkan kemampuan teknis Anda di industri HVAC.",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96163065",
    "cityQuery": "makassar"
@@ -8400,19 +8400,6 @@
    "cityQuery": "makassar"
   },
   {
-   "id": "95862266",
-   "title": "Oncology Medical Representative - Makassar",
-   "company": "PT AstraZeneca Indonesia",
-   "location": "Makassar, Sulawesi Selatan",
-   "summary": "We are currently looking for an Oncology Medical Representative for Makassar, to join the Oncology Business Unit team to continue and build on the...",
-   "subClassification": "Perwakilan/Konsultan Penjualan",
-   "salary": "",
-   "posted": "20 hari yang lalu",
-   "workType": "Full time",
-   "url": "https://id.jobstreet.com/id/job/95862266",
-   "cityQuery": "makassar"
-  },
-  {
    "id": "95684287",
    "title": "Manager Operations",
    "company": "PT Medialink Global Mandiri",
@@ -8423,6 +8410,19 @@
    "posted": "28 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95684287",
+   "cityQuery": "makassar"
+  },
+  {
+   "id": "95862266",
+   "title": "Oncology Medical Representative - Makassar",
+   "company": "PT AstraZeneca Indonesia",
+   "location": "Makassar, Sulawesi Selatan",
+   "summary": "We are currently looking for an Oncology Medical Representative for Makassar, to join the Oncology Business Unit team to continue and build on the...",
+   "subClassification": "Perwakilan/Konsultan Penjualan",
+   "salary": "",
+   "posted": "20 hari yang lalu",
+   "workType": "Full time",
+   "url": "https://id.jobstreet.com/id/job/95862266",
    "cityQuery": "makassar"
   },
   {
@@ -8654,7 +8654,7 @@
    "summary": "Mengelola IT support, jaringan, perangkat, serta pengembangan dan pemeliharaan aplikasi untuk mendukung operasional dan digitalisasi perusahaan.",
    "subClassification": "Developer/Programmer",
    "salary": "",
-   "posted": "12 hari yang lalu",
+   "posted": "13 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95607790",
    "cityQuery": "balikpapan"
@@ -8680,7 +8680,7 @@
    "summary": "min. SMK Teknik Elektro Arus Lemah. Berpengalaman min. 1 tahun sebagai Engineer. Fresh Graduate dengan minat tinggi dipersilahakan melamar.",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96137385",
    "cityQuery": "balikpapan"
@@ -8706,7 +8706,7 @@
    "summary": "Jotun is seeking a dynamic professional to strengthen Technical Sales Support team as Coating Advisor at East Kalimantan and surroundings.",
    "subClassification": "Penjaminan & Kontrol Mutu",
    "salary": "",
-   "posted": "26 hari yang lalu",
+   "posted": "27 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95737592",
    "cityQuery": "balikpapan"
@@ -8719,7 +8719,7 @@
    "summary": "Teknisi jaringan fiber optik penempatan kota Balikpapan",
    "subClassification": "Teknik – Jaringan",
    "salary": "Rp 3.800.000 – Rp 4.200.000 per month",
-   "posted": "19 jam yang lalu",
+   "posted": "20 jam yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96251572",
    "cityQuery": "balikpapan"
@@ -8771,7 +8771,7 @@
    "summary": "To carry out survey/inspection of loss or damage in general and machinery breakdown.",
    "subClassification": "Teknik Mesin",
    "salary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95847999",
    "cityQuery": "balikpapan"
@@ -8901,9 +8901,22 @@
    "summary": "Bergabunglah dengan tim IT kami. Gaji kompetitif, asuransi kesehatan lengkap, dan pelatihan berkelanjutan menanti Anda.",
    "subClassification": "Manajemen & Pengembangan Produk",
    "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
-   "posted": "28 hari yang lalu",
+   "posted": "29 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95680782",
+   "cityQuery": "balikpapan"
+  },
+  {
+   "id": "96245373",
+   "title": "Teknisi Jaringan WIFI (Network Engineer) - Kota Balikpapan",
+   "company": "PT Duta Generasi Mandiri",
+   "location": "Balikpapan, Kalimantan Timur",
+   "summary": "Teknisi wifi fiber optik penempatan kota Balikpapan",
+   "subClassification": "Teknik – Jaringan",
+   "salary": "Rp 3.800.000 – Rp 4.200.000 per month",
+   "posted": "23 jam yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96245373",
    "cityQuery": "balikpapan"
   },
   {
@@ -8917,19 +8930,6 @@
    "posted": "",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95766382",
-   "cityQuery": "balikpapan"
-  },
-  {
-   "id": "96245373",
-   "title": "Teknisi Jaringan WIFI (Network Engineer) - Kota Balikpapan",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Balikpapan, Kalimantan Timur",
-   "summary": "Teknisi wifi fiber optik penempatan kota Balikpapan",
-   "subClassification": "Teknik – Jaringan",
-   "salary": "Rp 3.800.000 – Rp 4.200.000 per month",
-   "posted": "22 jam yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96245373",
    "cityQuery": "balikpapan"
   },
   {
@@ -8953,7 +8953,7 @@
    "summary": "The Store Supervisor will be responsible for running the store operations and maintaining sales performance of all Sales Associates.",
    "subClassification": "Manajemen – Toko",
    "salary": "",
-   "posted": "12 hari yang lalu",
+   "posted": "13 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96014000",
    "cityQuery": "samarinda"
@@ -9021,6 +9021,19 @@
    "posted": "8 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96093597",
+   "cityQuery": "samarinda"
+  },
+  {
+   "id": "96268845",
+   "title": "Sales Spesialis",
+   "company": "CV Prima Teknologi Chandra",
+   "location": "Samarinda, Kalimantan Timur",
+   "summary": "Bangun karier, perluas jaringan, raih komisi penjualan yang menarik,  dan jadilah bagian dari tim yang tumbuh dan sukses bersama!",
+   "subClassification": "Penjualan – Pra & Pasca",
+   "salary": "",
+   "posted": "32 menit yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96268845",
    "cityQuery": "samarinda"
   },
   {
@@ -9109,7 +9122,7 @@
    "summary": "Bergabunglah dengan tim IT kami. Gaji kompetitif, asuransi kesehatan lengkap, dan pelatihan berkelanjutan menanti Anda.",
    "subClassification": "Manajemen & Pengembangan Produk",
    "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
-   "posted": "28 hari yang lalu",
+   "posted": "29 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95680782",
    "cityQuery": "samarinda"
@@ -9135,7 +9148,7 @@
    "summary": "Bertanggung Jawab untuk segala aktivitas maintenance dan instalasi seluruh outlet restoran, melakukan kontrol & perawatan mesin",
    "subClassification": "Teknik Elektro/Elektronik",
    "salary": "",
-   "posted": "18 jam yang lalu",
+   "posted": "19 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96253707",
    "cityQuery": "samarinda"
@@ -9154,6 +9167,19 @@
    "cityQuery": "samarinda"
   },
   {
+   "id": "96249575",
+   "title": "Business Development Leader - Kalimantan",
+   "company": "PT Dachin Etech Global",
+   "location": "Kalimantan Timur",
+   "summary": "This role is responsible for running the BD team, acquiring new B2B clients, and supporting strategic sales initiatives in Kalimantan Area.",
+   "subClassification": "Pengembangan Bisnis Baru",
+   "salary": "",
+   "posted": "21 jam yang lalu",
+   "workType": "Kontrak",
+   "url": "https://id.jobstreet.com/id/job/96249575",
+   "cityQuery": "samarinda"
+  },
+  {
    "id": "95887160",
    "title": "Sales Engineer",
    "company": "Pengiklan Anonim",
@@ -9164,19 +9190,6 @@
    "posted": "19 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95887160",
-   "cityQuery": "samarinda"
-  },
-  {
-   "id": "96249575",
-   "title": "Business Development Leader - Kalimantan",
-   "company": "PT Dachin Etech Global",
-   "location": "Kalimantan Timur",
-   "summary": "This role is responsible for running the BD team, acquiring new B2B clients, and supporting strategic sales initiatives in Kalimantan Area.",
-   "subClassification": "Pengembangan Bisnis Baru",
-   "salary": "",
-   "posted": "20 jam yang lalu",
-   "workType": "Kontrak",
-   "url": "https://id.jobstreet.com/id/job/96249575",
    "cityQuery": "samarinda"
   },
   {
@@ -9330,7 +9343,7 @@
    "summary": "The Body Shop exists to fight for a fairer, more beautiful world. This is our purpose, and it drives everything we do.",
    "subClassification": "Asisten Ritel",
    "salary": "Rp 3.200.000 – Rp 3.500.000 per month",
-   "posted": "15 hari yang lalu",
+   "posted": "16 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95937390",
    "cityQuery": "pontianak"
@@ -9369,7 +9382,7 @@
    "summary": "Roles &amp; Responsibilities: Ensuring sales assistant team and cashier to follow SOP Managing staff shift schedule, developing staff skills, and...",
    "subClassification": "Manajemen – Toko",
    "salary": "",
-   "posted": "19 jam yang lalu",
+   "posted": "20 jam yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96250734",
    "cityQuery": "banjarmasin"
@@ -9408,7 +9421,7 @@
    "summary": "*  A professional work environment that supports career development.\n*  Room to continuously innovate and sharpen your technical skills.",
    "subClassification": "Teknisi",
    "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
-   "posted": "28 hari yang lalu",
+   "posted": "29 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95681276",
    "cityQuery": "banjarmasin"
@@ -9473,7 +9486,7 @@
    "summary": "Port Engineer",
    "subClassification": "Transportasi Rel & Maritim",
    "salary": "",
-   "posted": "23 hari yang lalu",
+   "posted": "24 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95771870",
    "cityQuery": "banjarmasin"
@@ -9512,7 +9525,7 @@
    "summary": "1. Melakukan perbaikan dan pergantian komponen mobil\n2. Melakukan suatu diagnosa kerusakan mobil\n3. Mengoperasikan peralatan Bengkel\n4. Melakukan...",
    "subClassification": "Teknik Otomotif",
    "salary": "",
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96179641",
    "cityQuery": "banjarmasin"
@@ -9538,7 +9551,7 @@
    "summary": "Teknisi Laptop berpengalaman dicari. Dukungan teknis responsif, pelatihan berkelanjutan, kompensasi kompetitif.",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "Rp 3.800.000 – Rp 4.000.000 per month",
-   "posted": "16 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96255324",
    "cityQuery": "banjarmasin"
@@ -9603,7 +9616,7 @@
    "summary": "Menjaga keandalan sistem kelistrikan kapal dan floating crane melalui maintenance dan troubleshooting yang andal.",
    "subClassification": "Transportasi Rel & Maritim",
    "salary": "",
-   "posted": "16 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/96256418",
    "cityQuery": "banjarmasin"
@@ -9707,7 +9720,7 @@
    "summary": "Memastikan operasi STS batubara berjalan aman, patuh, dan ramah lingkungan melalui pengawasan HSE yang menyeluruh.",
    "subClassification": "Kesehatan, Keamanan & Lingkungan",
    "salary": "Rp 6.000.000 – Rp 7.500.000 per month",
-   "posted": "27 hari yang lalu",
+   "posted": "28 hari yang lalu",
    "workType": "Full time",
    "url": "https://id.jobstreet.com/id/job/95709016",
    "cityQuery": "banjarmasin"
@@ -9798,7 +9811,7 @@
    "summary": "Melakukan Backup: CCTV, call back recorder nice digital recorder dan perangkat IT lainnya.\nb. Maintenance Software:\nMelakukan instalasi dan setting...",
    "subClassification": "Meja Bantuan & Dukungan IT",
    "salary": "",
-   "posted": "17 jam yang lalu",
+   "posted": "18 jam yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/96254935",
    "cityQuery": "manado"
@@ -9837,7 +9850,7 @@
    "summary": "Silahkan kirimkan CV, Ijazah, transkrip nilai dan Paklaring dalam satu file pdf ke 08119059997.",
    "subClassification": "Penjualan – Pra & Pasca",
    "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
-   "posted": "21 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "workType": "Kontrak",
    "url": "https://id.jobstreet.com/id/job/95822539",
    "cityQuery": "manado"
