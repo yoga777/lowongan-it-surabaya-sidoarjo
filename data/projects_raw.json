@@ -1,1 +1,212 @@
-{"fetchedAt":"2026-12-04T02:00:00Z","jobs":[{"bidCount":9,"budgetHigh":300000,"budgetLow":200000,"budgetText":"Rp 200,000 - 300,000","city":"Bogor","description":"Saya sedang mencari script cek id game seperti mlbb yang mana bisa cek nickname, region, dan topup nya","finishDays":3,"owner":"ChannX","publishedDate":"04/12/2026","skills":["Laravel Framework","NodeJS","ReactJS","TypeScript"],"title":"Script Check ID Game","url":"https://projects.co.id/public/browse_projects/view/8e691d/script-check-id-game"},{"bidCount":96,"budgetHigh":10000000,"budgetLow":5000000,"budgetText":"Rp 5,000,000 - 10,000,000","city":"Jakarta Barat","description":"OPEN RECRUITMENT — FULL-STACK WEB DEVELOPER. Oslera | EdTech Startup. Platform belajar kedokteran berbasis flashcard dan spaced repetition untuk persiapan ujian kompetensi. Membangun MVP web app: PWA responsif (mobile-first), registrasi/login, flashcard dengan algoritma FSRS, Practice Mode, bookmark, streak dan progres belajar.","finishDays":21,"owner":"Andi555","publishedDate":"02/12/2026","skills":["Web Programming","Web Design","Website Building"],"title":"Pembuatan Website Pembelajaran Kedokteran Berbasis Flashcard","url":"https://projects.co.id/public/browse_projects/view/3d691d/pembuatan-website-pembelajaran-kedokteran-berbasis-flashcard"},{"bidCount":100,"budgetHigh":7000000,"budgetLow":5000000,"budgetText":"Rp 5,000,000 - 7,000,000","city":"Jakarta Barat","description":"Kami membutuhkan WordPress Developer berpengalaman untuk mengembangkan website corporate dengan estimasi 35–40 halaman. Pekerjaan berfokus pada implementasi desain menjadi website yang responsif dan berfungsi penuh, dilengkapi fitur custom: Regulatory Database, Visa Finder, Position Finder, serta Certificate Validity Checker.","finishDays":14,"owner":"Andi555","publishedDate":"01/12/2026","skills":["Programming","Cross Platform Programming","Database Programming","Web Programming","Wordpress","Wordpress Templates"],"title":"WordPress Developer – Corporate Website & Custom Features","url":"https://projects.co.id/public/browse_projects/view/46691d/wordpress-developer-corporate-website-amp-custom-features"},{"bidCount":305,"budgetHigh":750000,"budgetLow":400000,"budgetText":"Rp 400,000 - 750,000","city":"","description":"Saya mencari freelancer yang bisa membuat aplikasi berbasis web. MEMBER: login member (user ID dan password diterbitkan ADMIN), halaman utama berisi form & upload gambar, setelah itu langsung logout. ADMIN: login admin, halaman utama list data dan gambar yang diinput member, fitur pembuatan user ID dan password.","finishDays":5,"owner":"pakjo073","publishedDate":"29/11/2026","skills":["Web Programming","Web Design"],"title":"Membuat Aplikasi sederhana Berbasis WEB","url":"https://projects.co.id/public/browse_projects/view/f5681d/membuat-aplikasi-sederhana-berbasis-web"},{"bidCount":10,"budgetHigh":250000,"budgetLow":200000,"budgetText":"Rp 200,000 - 250,000","city":"","description":"Kami ingin membuktikan bahwa panduan menghubungkan server dengan agen dPanel berjalan lancar di perangkat rumahan: hubungkan Raspberry Pi milik Anda ke dPanel dengan satu perintah, lalu kelola lewat dashboard (terminal di browser dan file manager), dan laporkan kesulitan serta feedback dokumentasinya.","finishDays":7,"owner":"","publishedDate":"29/11/2026","skills":["Linux","Embedded Linux","Debian","Ubuntu","Linux Administration"],"title":"Uji Dokumentasi dPanel: Hubungkan Raspberry Pi (Ubuntu/Debian) dengan Agen dPanel","url":"https://projects.co.id/public/browse_projects/view/e9681d/uji-dokumentasi-dpanel-hubungkan-raspberry-pi-ubuntudebian-dengan-agen-dpanel"},{"bidCount":19,"budgetHigh":200000,"budgetLow":150000,"budgetText":"Rp 150,000 - 200,000","city":"","description":"Membuat video tutorial (diposting di Threads) tentang cara membuat aplikasi PPOB di HP menggunakan AI, mengikuti panduan resmi penyelenggara, termasuk demo sandbox dan segmen MCP sekitar 1 menit.","finishDays":0,"owner":"","publishedDate":"","skills":["Video Tutorial","AI"],"title":"Video Tutorial Threads: Bikin Aplikasi PPOB di HP Pakai AI","url":"https://projects.co.id/public/browse_projects/view/8c681d/video-tutorial-threads-bikin-aplikasi-ppob-di-hp-pakai-ai-35-menit"},{"bidCount":1,"budgetHigh":25000000,"budgetLow":2500000,"budgetText":"Rp 2,500,000 - 25,000,000","city":"","description":"Saya sedang mencari akun adsense yang sudah PO beserta blog dan domainnya. CMS blogger atau wordpress tidak apa2.","finishDays":100,"owner":"","publishedDate":"28/11/2026","skills":["Blog","Wordpress","Google Adsense"],"title":"DI BELI AKUN ADSENSE 2024 KEBAWAH YANG SUDAH PIN PO PLUS BLOG/DOMAIN","url":"https://projects.co.id/public/browse_projects/view/000000/dibeli-akun-adsense-contoh-uji"}]}
+{
+ "fetchedAt": "2026-12-04T02:00:00Z",
+ "jobs": [
+  {
+   "bidCount": 9,
+   "budgetHigh": 300000,
+   "budgetLow": 200000,
+   "budgetText": "Rp 200,000 - 300,000",
+   "city": "Bogor",
+   "description": "Saya sedang mencari script cek id game seperti mlbb yang mana bisa cek nickname, region, dan topup nya",
+   "finishDays": 3,
+   "owner": "ChannX",
+   "publishedDate": "04/12/2026",
+   "skills": [
+    "Laravel Framework",
+    "NodeJS",
+    "ReactJS",
+    "TypeScript"
+   ],
+   "title": "Script Check ID Game",
+   "url": "https://projects.co.id/public/browse_projects/view/8e691d/script-check-id-game"
+  },
+  {
+   "bidCount": 96,
+   "budgetHigh": 10000000,
+   "budgetLow": 5000000,
+   "budgetText": "Rp 5,000,000 - 10,000,000",
+   "city": "Jakarta Barat",
+   "description": "OPEN RECRUITMENT — FULL-STACK WEB DEVELOPER. Oslera | EdTech Startup. Platform belajar kedokteran berbasis flashcard dan spaced repetition untuk persiapan ujian kompetensi. Membangun MVP web app: PWA responsif (mobile-first), registrasi/login, flashcard dengan algoritma FSRS, Practice Mode, bookmark, streak dan progres belajar.",
+   "finishDays": 21,
+   "owner": "Andi555",
+   "publishedDate": "02/12/2026",
+   "skills": [
+    "Web Programming",
+    "Web Design",
+    "Website Building"
+   ],
+   "title": "Pembuatan Website Pembelajaran Kedokteran Berbasis Flashcard",
+   "url": "https://projects.co.id/public/browse_projects/view/3d691d/pembuatan-website-pembelajaran-kedokteran-berbasis-flashcard"
+  },
+  {
+   "bidCount": 100,
+   "budgetHigh": 7000000,
+   "budgetLow": 5000000,
+   "budgetText": "Rp 5,000,000 - 7,000,000",
+   "city": "Jakarta Barat",
+   "description": "Kami membutuhkan WordPress Developer berpengalaman untuk mengembangkan website corporate dengan estimasi 35–40 halaman. Pekerjaan berfokus pada implementasi desain menjadi website yang responsif dan berfungsi penuh, dilengkapi fitur custom: Regulatory Database, Visa Finder, Position Finder, serta Certificate Validity Checker.",
+   "finishDays": 14,
+   "owner": "Andi555",
+   "publishedDate": "01/12/2026",
+   "skills": [
+    "Programming",
+    "Cross Platform Programming",
+    "Database Programming",
+    "Web Programming",
+    "Wordpress",
+    "Wordpress Templates"
+   ],
+   "title": "WordPress Developer – Corporate Website & Custom Features",
+   "url": "https://projects.co.id/public/browse_projects/view/46691d/wordpress-developer-corporate-website-amp-custom-features"
+  },
+  {
+   "bidCount": 305,
+   "budgetHigh": 750000,
+   "budgetLow": 400000,
+   "budgetText": "Rp 400,000 - 750,000",
+   "city": "",
+   "description": "Saya mencari freelancer yang bisa membuat aplikasi berbasis web. MEMBER: login member (user ID dan password diterbitkan ADMIN), halaman utama berisi form & upload gambar, setelah itu langsung logout. ADMIN: login admin, halaman utama list data dan gambar yang diinput member, fitur pembuatan user ID dan password.",
+   "finishDays": 5,
+   "owner": "pakjo073",
+   "publishedDate": "29/11/2026",
+   "skills": [
+    "Web Programming",
+    "Web Design"
+   ],
+   "title": "Membuat Aplikasi sederhana Berbasis WEB",
+   "url": "https://projects.co.id/public/browse_projects/view/f5681d/membuat-aplikasi-sederhana-berbasis-web"
+  },
+  {
+   "bidCount": 10,
+   "budgetHigh": 250000,
+   "budgetLow": 200000,
+   "budgetText": "Rp 200,000 - 250,000",
+   "city": "",
+   "description": "Kami ingin membuktikan bahwa panduan menghubungkan server dengan agen dPanel berjalan lancar di perangkat rumahan: hubungkan Raspberry Pi milik Anda ke dPanel dengan satu perintah, lalu kelola lewat dashboard (terminal di browser dan file manager), dan laporkan kesulitan serta feedback dokumentasinya.",
+   "finishDays": 7,
+   "owner": "",
+   "publishedDate": "29/11/2026",
+   "skills": [
+    "Linux",
+    "Embedded Linux",
+    "Debian",
+    "Ubuntu",
+    "Linux Administration"
+   ],
+   "title": "Uji Dokumentasi dPanel: Hubungkan Raspberry Pi (Ubuntu/Debian) dengan Agen dPanel",
+   "url": "https://projects.co.id/public/browse_projects/view/e9681d/uji-dokumentasi-dpanel-hubungkan-raspberry-pi-ubuntudebian-dengan-agen-dpanel"
+  },
+  {
+   "bidCount": 19,
+   "budgetHigh": 200000,
+   "budgetLow": 150000,
+   "budgetText": "Rp 150,000 - 200,000",
+   "city": "",
+   "description": "Membuat video tutorial (diposting di Threads) tentang cara membuat aplikasi PPOB di HP menggunakan AI, mengikuti panduan resmi penyelenggara, termasuk demo sandbox dan segmen MCP sekitar 1 menit.",
+   "finishDays": 0,
+   "owner": "",
+   "publishedDate": "",
+   "skills": [
+    "Video Tutorial",
+    "AI"
+   ],
+   "title": "Video Tutorial Threads: Bikin Aplikasi PPOB di HP Pakai AI",
+   "url": "https://projects.co.id/public/browse_projects/view/8c681d/video-tutorial-threads-bikin-aplikasi-ppob-di-hp-pakai-ai-35-menit"
+  },
+  {
+   "bidCount": 1,
+   "budgetHigh": 25000000,
+   "budgetLow": 2500000,
+   "budgetText": "Rp 2,500,000 - 25,000,000",
+   "city": "",
+   "description": "Saya sedang mencari akun adsense yang sudah PO beserta blog dan domainnya. CMS blogger atau wordpress tidak apa2.",
+   "finishDays": 100,
+   "owner": "",
+   "publishedDate": "28/11/2026",
+   "skills": [
+    "Blog",
+    "Wordpress",
+    "Google Adsense"
+   ],
+   "title": "DI BELI AKUN ADSENSE 2024 KEBAWAH YANG SUDAH PIN PO PLUS BLOG/DOMAIN",
+   "url": "https://projects.co.id/public/browse_projects/view/000000/dibeli-akun-adsense-contoh-uji"
+  },
+  {
+   "title": "Build e-commerce website for my coffee sales business",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/e-commerce-cms-development/build-e-commerce-website-for-my-coffee-sales-business-4533401",
+   "description": "I'm looking for someone to help me with my vision of making a visually stunning but classy website to showcase my coffee and chocolate truffles. It must give me ability to change sales stock easily, email, and SEO ready. I have AI images and text ready to go. Timescale is up to April 2027 to go live.",
+   "skills": [
+    "E-commerce",
+    "Website Development",
+    "SEO"
+   ],
+   "budgetLow": 264,
+   "budgetHigh": 0,
+   "currency": "GBP",
+   "publishedDate": "2026-12-03",
+   "finishDays": 0,
+   "bidCount": 62,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
+  },
+  {
+   "title": "Build a WordPress website from a finished design",
+   "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/build-a-wordpress-website-from-a-finished-design-4533380",
+   "description": "I need a WordPress developer to build my firm's website from a completed design. All the copy, layout and images are done, and I'll provide the HTML file plus desktop and mobile screenshots. The job: 9 pages and 4 blog posts matching the design on desktop and mobile, clean URLs, a Services dropdown and mobile menu, Free Guides page with 18 PDF downloads behind a form, contact form, Yoast/Rank Math SEO set up, fast-loading images.",
+   "skills": [
+    "WordPress",
+    "Web Design",
+    "SEO"
+   ],
+   "budgetLow": 88,
+   "budgetHigh": 0,
+   "currency": "GBP",
+   "publishedDate": "2026-12-03",
+   "finishDays": 0,
+   "bidCount": 55,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
+  },
+  {
+   "title": "IT professional to perform platform migration",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/it-professional-to-perform-platform-migration-4533358",
+   "description": "We are a small company with multiple clients and we run multiple email addresses via Microsoft 365. One email is an IMAP account (viewed on Outlook) hosted with Siteground. We require a full migration of the website and emails (including history) from Siteground to Microsoft.",
+   "skills": [
+    "Microsoft 365",
+    "Migration",
+    "IT Support"
+   ],
+   "budgetLow": 35,
+   "budgetHigh": 0,
+   "currency": "GBP",
+   "budgetSuffix": "/hr",
+   "publishedDate": "2026-12-03",
+   "finishDays": 0,
+   "bidCount": 40,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
+  },
+  {
+   "title": "E-commerce website for retail sole trader + ongoing maintenance",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/e-commerce-website-for-retail-sole-trader-ongoing-maintena-4533333",
+   "description": "I need a developer to build a new e-commerce website for a small UK retail business. It should be mobile-friendly with product listings, a cart, secure checkout (Stripe/PayPal) and an easy admin area for managing products and stock. Happy to use Shopify, WooCommerce or whatever you recommend. I also need ongoing maintenance after launch.",
+   "skills": [
+    "E-commerce",
+    "Shopify",
+    "WooCommerce"
+   ],
+   "budgetLow": 1000,
+   "budgetHigh": 0,
+   "currency": "GBP",
+   "publishedDate": "2026-12-03",
+   "finishDays": 0,
+   "bidCount": 81,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
+  }
+ ]
+}

@@ -446,6 +446,7 @@ def fetch_projects_browser():
             loc = location_of(city)
         else:
             loc = "Remote"
+        source = (j.get("source") or "Projects.co.id").strip()
         job = {
             "title": title[:140],
             "company": (j.get("owner") or "").strip() or None,
@@ -453,21 +454,37 @@ def fetch_projects_browser():
             "category": categorize(title, desc + " " + skills),
             "url": url,
             "sourceUrl": url,
-            "source_name": "Projects.co.id",
-            "sourceName": "Projects.co.id",
+            "source_name": source,
+            "sourceName": source,
             "summary": desc[:280],
             "kind": "freelance",
             "work_type": "remote",
         }
+        # Budget multi-mata-uang: label tampil apa adanya; salary_min
+        # selalu Rupiah (konversi kurs tetap) agar filter gaji masuk akal.
+        # Proyek per-jam tidak diberi salary_min (tidak sebanding).
         low = j.get("budgetLow") or 0
         high = j.get("budgetHigh") or 0
-        if low and high and high > low:
-            job["salary"] = f"{_fmt_rp(low)} – {_fmt_rp(high)}"
-            job["salary_min"] = int(low)
-        elif low:
-            job["salary"] = _fmt_rp(low)
-            job["salary_min"] = int(low)
+        cur = (j.get("currency") or "IDR").upper()
+        suffix = (j.get("budgetSuffix") or "").strip()
+        if cur == "GBP":
+            sym, rate = "£", 20000
+            fmt = lambda n: sym + f"{int(n):,}"
+        elif cur == "USD":
+            sym, rate = "$", 16000
+            fmt = lambda n: sym + f"{int(n):,}"
         else:
+            rate = 1
+            fmt = _fmt_rp
+        if low and high and high > low:
+            job["salary"] = f"{fmt(low)} – {fmt(high)}{suffix}"
+            if not suffix:
+                job["salary_min"] = int(low * rate)
+        elif low:
+            job["salary"] = f"{fmt(low)}{suffix}"
+            if not suffix:
+                job["salary_min"] = int(low * rate)
+        elif cur == "IDR":
             sal_label, sal_min = parse_salary(j.get("budgetText") or "")
             if sal_label:
                 job["salary"] = sal_label
@@ -498,6 +515,8 @@ def rel_id(iso: str) -> str:
     """ISO datetime -> label relatif ala Jobstreet ('3 jam yang lalu')."""
     try:
         dt = datetime.fromisoformat((iso or "").replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
     except ValueError:
         return ""
     secs = max(0, int((datetime.now(timezone.utc) - dt).total_seconds()))
