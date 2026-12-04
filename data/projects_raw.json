@@ -207,6 +207,63 @@
    "owner": "",
    "city": "",
    "source": "PeoplePerHour"
+  },
+  {
+   "title": "Turn my python code into - desktop app",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/turn-my-python-code-into-desktop-app-4533185",
+   "description": "I have a finished Python code that I just need to make into an app that you can open on PC (not browser) like an .exe program. You can use AI to make it. Budget can increase during work.",
+   "skills": [
+    "Python",
+    "Desktop App",
+    "PyInstaller"
+   ],
+   "budgetLow": 50,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "publishedDate": "2026-12-02",
+   "finishDays": 0,
+   "bidCount": 47,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
+  },
+  {
+   "title": "C#/.NET Developer – Hyperliquid & Lighter",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/c-net-developer-hyperliquid-lighter-4533194",
+   "description": "We are looking for an experienced C#/.NET developer to modify and complete an existing desktop application designed to monitor positions on perpetual DEXs (Hyperliquid and Lighter). Main tasks: fix missing Hyperliquid positions and open orders (including HIP-3), fix spot asset balances, data column mappings, and USD valuations. Existing source code is available.",
+   "skills": [
+    "C#",
+    ".NET",
+    "API Integration"
+   ],
+   "budgetLow": 100,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "publishedDate": "2026-12-02",
+   "finishDays": 0,
+   "bidCount": 30,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
+  },
+  {
+   "title": "Zoho CRM to Monday.com CRM",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868",
+   "description": "We currently run Zoho CRM and are looking to change to Monday.com CRM. We are requesting pricing for all our data from Zoho to Monday.com to be migrated across once we have created our Monday.com account. Project is pre-funded.",
+   "skills": [
+    "CRM",
+    "Zoho",
+    "Data Migration"
+   ],
+   "budgetLow": 500,
+   "budgetHigh": 0,
+   "currency": "GBP",
+   "publishedDate": "2026-11-30",
+   "finishDays": 0,
+   "bidCount": 75,
+   "owner": "",
+   "city": "",
+   "source": "PeoplePerHour"
   }
  ]
 }
