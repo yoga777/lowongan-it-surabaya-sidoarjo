@@ -149,7 +149,7 @@ ROLE_KEYS = [
     "infrastructure", "teknologi", "technology", "informasi", "digital",
     "scrum", "technical", "php", "java", "python", "javascript", "laravel",
     "react", "node", "golang", "sql", "linux", "server", "hardware",
-    "telekomunikasi", "it", "ai", "ui", "ux",
+    "telekomunikasi", "it", "ai", "ui", "ux", "hris",
 ]
 STRONG_KEYS = [
     "software", "erp", "sap", "sistem informasi", "database", "server",
