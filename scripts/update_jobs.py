@@ -695,8 +695,13 @@ def desc_glints(url: str) -> str:
     return html_to_text(raw)
 
 def enrich_descriptions(final: list):
-    """Isi field 'description' untuk lowongan final terpilih."""
-    for job in final:
+    """Isi field 'description' untuk lowongan final terpilih.
+
+    Hanya 250 lowongan pertama yang diperkaya: sejak kuota daftar
+    dihapus (2026-12-04) jumlah final bisa ratusan, dan mengambil
+    halaman detail satu per satu untuk semuanya membuat run per jam
+    terlalu lama. Sisanya tampil dengan ringkasan (summary)."""
+    for job in final[:250]:
         try:
             src = job.get("source_name")
             if src == "Jobstreet":
@@ -923,25 +928,21 @@ def main() -> int:
                 job["salary"] = sal_label
                 job["salary_min"] = sal_min
             postings.append(job)
-    # Urutkan Jobstreet terbaru dulu; beri kuota agar pelengkap dari
-    # portal lain tetap dapat tempat. Batas per kota menjaga sebaran.
+    # Urutkan Jobstreet terbaru dulu. TANPA kuota (keputusan user
+    # 2026-12-04): semua lowongan yang lolos saringan diterbitkan —
+    # batas lama (Jobstreet 100, total 140/150, per kota 20/25) membuat
+    # lowongan yang lebih tua tersisih dari daftar.
     jobs.sort(key=lambda j: j.get("_date", ""), reverse=True)
-    per_loc, final = {}, []
+    final = []
 
-    def take(pool, loc_cap, total_cap):
+    def take(pool):
         for job in pool:
-            if len(final) >= total_cap:
-                break
-            n = per_loc.get(job["location"], 0)
-            if n >= loc_cap:
-                continue
-            per_loc[job["location"]] = n + 1
             job.pop("_date", None)
             final.append(job)
 
-    take(jobs, 20, 100)       # utama: individual Jobstreet
-    take(extra, 25, 140)      # kedua/ketiga: Dealls + Glints
-    take(postings, 25, 150)   # pelengkap: individual dari pencarian web
+    take(jobs)       # utama: individual Jobstreet
+    take(extra)      # kedua/ketiga: Dealls + Glints
+    take(postings)   # pelengkap: individual dari pencarian web
     if len(final) < 5:
         print(f"Hasil baru cuma {len(final)} (<5) — file lama dipertahankan.")
         return 0
@@ -967,20 +968,11 @@ def main() -> int:
     for job in final:
         job.setdefault("kind", "tetap")
     # 3) Tab freelance: proyek Projects.co.id dari fetcher browser PC.
-    #    Kuota terpisah (maks 50, maks 25 per lokasi) agar tidak memakan
-    #    jatah lowongan tetap; pengaman di atas hanya menilai pool tetap.
+    #    Tanpa kuota juga; pengaman di atas hanya menilai pool tetap.
     freelance = fetch_projects_browser()
-    per_loc_f, n_f = {}, 0
     for job in freelance:
-        if n_f >= 50:
-            break
-        n = per_loc_f.get(job["location"], 0)
-        if n >= 25:
-            continue
-        per_loc_f[job["location"]] = n + 1
         job.pop("_date", None)
         final.append(job)
-        n_f += 1
     data = {"fetchedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"), "jobs": final}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK: {len(final)} lowongan ditulis ke {OUT}")
