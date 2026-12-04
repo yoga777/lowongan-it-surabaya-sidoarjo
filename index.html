@@ -151,6 +151,12 @@ select{font:inherit;font-size:14.5px;color:var(--ink);background:var(--panel);bo
 .loc-note button{font:inherit;font-size:13.5px;font-weight:700;color:var(--brand);background:transparent;border:0;padding:4px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 
 /* ===== Toolbar hasil ===== */
+.tabs{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:18px;max-width:560px}
+.tabs .tab{flex:1;font:inherit;font-size:14.5px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.tabs .tab:hover{color:var(--ink)}
+.tabs .tab[aria-selected="true"]{background:var(--brand);color:var(--on-brand)}
+.tabs .tab .tn{font-size:12.5px;font-weight:800;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:1px 8px}
+.tabs .tab[aria-selected="true"] .tn{background:oklch(1 0 0 / .22);color:inherit}
 .toolbar{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}
 .toolbar h2{font-size:clamp(20px,2.6vw,26px);letter-spacing:-0.02em;margin:0;font-weight:800}
 .toolbar .count{color:var(--muted);font-size:14.5px}
@@ -387,8 +393,12 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
  </aside>
 
  <main id="daftar">
+  <div class="tabs" role="tablist" aria-label="Jenis pekerjaan">
+   <button type="button" class="tab" data-tab="tetap" role="tab" aria-selected="true">Lowongan Kerja <span class="tn" id="tabTetapN"></span></button>
+   <button type="button" class="tab" data-tab="freelance" role="tab" aria-selected="false">Freelance &amp; Proyek <span class="tn" id="tabFreelanceN"></span></button>
+  </div>
   <div class="toolbar">
-   <h2>Daftar Lowongan</h2>
+   <h2 id="listTitle">Daftar Lowongan</h2>
    <span class="count" id="resultCount" role="status"></span>
    <label class="sort">Urutkan
     <select id="sortSel" aria-label="Urutkan lowongan">
@@ -409,7 +419,7 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
 
 <footer class="site">
  <div class="wrap">
-  Data dikumpulkan dari portal lowongan publik (JobStreet, Indeed, Glints, Dealls, dan lainnya). Selalu verifikasi detail dan batas akhir lamaran di situs sumber sebelum melamar. Halaman ini diperbarui berkala.
+  Data dikumpulkan dari portal lowongan publik (JobStreet, Indeed, Glints, Dealls, dan lainnya) serta proyek freelance dari Projects.co.id. Selalu verifikasi detail dan batas akhir di situs sumber sebelum melamar atau mengajukan penawaran. Halaman ini diperbarui berkala.
  </div>
 </footer>
 
@@ -422,6 +432,7 @@ const $=id=>document.getElementById(id);
 const q=$('q'),catSel=$('catSel'),srcSel=$('srcSel'),wtSel=$('wtSel'),salSel=$('salSel'),sortSel=$('sortSel'),panel=$('jobPanel'),locList=$('locList'),savedBox=$('savedFilter');
 const WT_LABEL={remote:'Remote',hybrid:'Hybrid',onsite:'Onsite'};
 let JOBS=[],activeLoc='Semua',activeJobLoc='Semua',onlySaved=false;
+let activeTab='tetap';try{activeTab=localStorage.getItem('lokerit-tab')==='freelance'?'freelance':'tetap'}catch(e){}
 const PER_PAGE=10;let page=1,lastSig='';
 let SAVED=new Set();try{SAVED=new Set(JSON.parse(localStorage.getItem('lokerit-saved')||'[]'))}catch(e){}
 const AV_COLORS=['oklch(0.52 0.13 162)','oklch(0.55 0.14 255)','oklch(0.58 0.15 25)','oklch(0.55 0.13 305)','oklch(0.58 0.12 85)','oklch(0.55 0.14 200)','oklch(0.52 0.15 350)','oklch(0.56 0.12 130)'];
@@ -431,10 +442,14 @@ const icoClock='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stro
 const icoMoney='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg>';
 const icoBmk=f=>'<svg width="14" height="14" viewBox="0 0 24 24" fill="'+(f?'currentColor':'none')+'" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>';
 const icoShare='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
+const icoUsers='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>';
+const icoTarget='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>';
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function initials(name){const w=String(name||'?').replace(/^(PT|CV|UD)\.?\s+/i,'').trim().split(/\s+/);return ((w[0]||'?')[0]+((w[1]||'')[0]||'')).toUpperCase()}
 function avColor(name){let h=0;for(const c of String(name))h=(h*31+c.charCodeAt(0))>>>0;return AV_COLORS[h%AV_COLORS.length]}
 function jobKey(j){return j.url||(j.title+'|'+(j.company||''))}
+function pool(){return JOBS.filter(j=>j.kind===activeTab)}
+function tabNoun(){return activeTab==='freelance'?'proyek':'lowongan'}
 /* Deep link ke halaman sendiri: ?job=<hash pendek dari kunci lowongan> */
 let HASHMAP={};
 function jobHash(j){const s=jobKey(j);let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}return h.toString(36)}
@@ -444,7 +459,7 @@ function normalizeJob(j){
  const url=String(j.url||j.sourceUrl||j.link||'').trim();
  const source=String(j.source_name||j.sourceName||'').trim();
  const wt=['remote','hybrid','onsite'].includes(j.work_type)?j.work_type:'';
- const salMin=Number(j.salary_min);return {title:String(j.title||'Lowongan IT').trim(),company:String(j.company||'').trim(),location:String(j.location||'Surabaya').trim(),category:String(j.category||'Lainnya').trim(),url:/^https?:\/\//i.test(url)?url:'',source_name:source,posted:String(j.posted||'').trim(),summary:String(j.summary||'').trim(),work_type:wt,salary:String(j.salary||'').trim(),salary_min:Number.isFinite(salMin)&&salMin>0?salMin:0,description:String(j.description||'').trim()};
+ const salMin=Number(j.salary_min);return {title:String(j.title||'Lowongan IT').trim(),company:String(j.company||'').trim(),location:String(j.location||'Surabaya').trim(),category:String(j.category||'Lainnya').trim(),url:/^https?:\/\//i.test(url)?url:'',source_name:source,posted:String(j.posted||'').trim(),summary:String(j.summary||'').trim(),work_type:wt,salary:String(j.salary||'').trim(),salary_min:Number.isFinite(salMin)&&salMin>0?salMin:0,description:String(j.description||'').trim(),kind:j.kind==='freelance'?'freelance':'tetap',bids:Number(j.bids)||0,finish_days:Number(j.finish_days)||0};
 }
 function fmtDate(iso){if(!iso)return'';const d=new Date(iso);return d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})+', '+d.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})+' WIB'}
 
@@ -458,27 +473,47 @@ function locMatches(name){
  return hay.includes(locQuery);
 }
 function buildLoc(){
- const counts={};JOBS.forEach(j=>{counts[j.location]=(counts[j.location]||0)+1});
+ const counts={};pool().forEach(j=>{counts[j.location]=(counts[j.location]||0)+1});
  const locs=['Semua',...Object.keys(counts).sort((a,b)=>counts[b]-counts[a])];
  const shown=locs.filter(locMatches);
  const LIMIT=4,fold=!locExpanded&&!locQuery&&window.innerWidth>640;
- locList.innerHTML=shown.map((l,i)=>'<button type="button" class="fbtn'+(fold&&i>=LIMIT&&l!==activeJobLoc?' extra':'')+'" data-loc="'+esc(l)+'" aria-pressed="'+(l===activeJobLoc)+'"><span>'+esc(l)+'</span><span class="n">'+(l==='Semua'?JOBS.length:counts[l])+'</span></button>').join('');
+ locList.innerHTML=shown.map((l,i)=>'<button type="button" class="fbtn'+(fold&&i>=LIMIT&&l!==activeJobLoc?' extra':'')+'" data-loc="'+esc(l)+'" aria-pressed="'+(l===activeJobLoc)+'"><span>'+esc(l)+'</span><span class="n">'+(l==='Semua'?pool().length:counts[l])+'</span></button>').join('');
  const tg=$('locToggle');
  if(!locQuery&&shown.length>LIMIT&&window.innerWidth>640){tg.hidden=false;tg.classList.toggle('open',locExpanded);tg.setAttribute('aria-expanded',String(locExpanded));tg.innerHTML=(locExpanded?'Sembunyikan daftar kota':'Lihat semua '+shown.length+' kota')+icoChev}else{tg.hidden=true}
  $('locEmpty').hidden=shown.length>1||!locQuery;
  locList.querySelectorAll('button').forEach(b=>b.onclick=()=>{activeLoc=b.dataset.loc;activeJobLoc=b.dataset.loc;saveLocPref();hideLocNote();buildLoc();render()});
 }
 function buildSaved(){
- savedBox.innerHTML='<button type="button" class="fbtn" id="allBtn" aria-pressed="'+(!onlySaved)+'"><span>Semua lowongan</span><span class="n">'+JOBS.length+'</span></button>'
- +'<button type="button" class="fbtn" id="savedBtn" aria-pressed="'+(onlySaved)+'"><span>Tersimpan saja</span><span class="n">'+SAVED.size+'</span></button>';
+ const p=pool(),savedN=p.filter(j=>SAVED.has(jobKey(j))).length;
+ savedBox.innerHTML='<button type="button" class="fbtn" id="allBtn" aria-pressed="'+(!onlySaved)+'"><span>Semua '+tabNoun()+'</span><span class="n">'+p.length+'</span></button>'
+ +'<button type="button" class="fbtn" id="savedBtn" aria-pressed="'+(onlySaved)+'"><span>Tersimpan saja</span><span class="n">'+savedN+'</span></button>';
  $('allBtn').onclick=()=>{onlySaved=false;buildSaved();render()};
  $('savedBtn').onclick=()=>{onlySaved=true;buildSaved();render()};
 }
 function fillSelect(sel,vals,all){sel.innerHTML='<option value="">'+all+'</option>'+vals.map(v=>'<option>'+esc(v)+'</option>').join('')}
+function buildSelects(){
+ fillSelect(catSel,[...new Set(pool().map(j=>j.category))].sort(),'Semua kategori');
+ fillSelect(srcSel,[...new Set(pool().map(j=>j.source_name))].sort(),'Semua sumber');
+}
+function buildTabs(){
+ $('tabTetapN').textContent=JOBS.filter(j=>j.kind==='tetap').length;
+ $('tabFreelanceN').textContent=JOBS.filter(j=>j.kind==='freelance').length;
+ document.querySelectorAll('.tab').forEach(b=>{
+  b.setAttribute('aria-selected',String(b.dataset.tab===activeTab));
+  b.onclick=()=>setTab(b.dataset.tab);
+ });
+}
+function setTab(t){
+ if(t===activeTab)return;
+ activeTab=t;try{localStorage.setItem('lokerit-tab',t)}catch(e){}
+ $('listTitle').textContent=t==='freelance'?'Daftar Proyek Freelance':'Daftar Lowongan';
+ page=1;lastSig='';
+ buildTabs();buildLoc();buildSaved();buildSelects();render();
+}
 
 function render(){
  const query=q.value.trim().toLowerCase();
- let rows=JOBS.filter(j=>{
+ let rows=pool().filter(j=>{
   if(activeLoc!=='Semua'&&(!activeJobLoc||j.location!==activeJobLoc))return false;
   if(onlySaved&&!SAVED.has(jobKey(j)))return false;
   if(catSel.value&&j.category!==catSel.value)return false;
@@ -491,19 +526,19 @@ function render(){
  if(sortSel.value==='title')rows.sort((a,b)=>a.title.localeCompare(b.title,'id'));
  if(sortSel.value==='company')rows.sort((a,b)=>a.company.localeCompare(b.company,'id'));
  if(sortSel.value==='location')rows.sort((a,b)=>a.location.localeCompare(b.location,'id'));
- $('resultCount').textContent=rows.length+' dari '+JOBS.length+' lowongan';
+ $('resultCount').textContent=rows.length+' dari '+pool().length+' '+tabNoun();
  renderLocTag();
- const sig=[activeLoc,activeJobLoc,onlySaved,catSel.value,srcSel.value,wtSel.value,salSel.value,sortSel.value,query].join('|');
+ const sig=[activeTab,activeLoc,activeJobLoc,onlySaved,catSel.value,srcSel.value,wtSel.value,salSel.value,sortSel.value,query].join('|');
  if(sig!==lastSig){lastSig=sig;page=1}
  const totalPages=Math.max(1,Math.ceil(rows.length/PER_PAGE));
  if(page>totalPages)page=totalPages;
  if(!rows.length){$('pager').hidden=true;
   if(activeLoc!=='Semua'&&!activeJobLoc){
-   panel.innerHTML='<div class="empty"><strong>Belum ada lowongan untuk '+esc(activeLoc)+'</strong>Kota ini tetap terpilih dan tersimpan — begitu ada lowongan di kota ini, akan langsung muncul di sini. Sementara itu, kamu bisa melihat semua lokasi.<br><button type="button" id="emptyAll">Lihat semua lokasi</button></div>';
+   panel.innerHTML='<div class="empty"><strong>Belum ada '+tabNoun()+' untuk '+esc(activeLoc)+'</strong>Kota ini tetap terpilih dan tersimpan — begitu ada '+tabNoun()+' di kota ini, akan langsung muncul di sini. Sementara itu, kamu bisa melihat semua lokasi.<br><button type="button" id="emptyAll">Lihat semua lokasi</button></div>';
    $('emptyAll').onclick=()=>{activeLoc='Semua';activeJobLoc='Semua';saveLocPref();hideLocNote();buildLoc();render()};
    return;
   }
-  panel.innerHTML='<div class="empty"><strong>'+(onlySaved&&!SAVED.size?'Belum ada lowongan tersimpan':'Tidak ada lowongan yang cocok')+'</strong>'+(onlySaved&&!SAVED.size?'Tekan tombol Simpan pada lowongan yang menarik, lalu kembali ke sini.':'Coba longgarkan kata kunci atau atur ulang filter.')+'<br><button type="button" id="emptyReset">Atur ulang filter</button></div>';
+  panel.innerHTML='<div class="empty"><strong>'+(onlySaved&&!pool().some(j=>SAVED.has(jobKey(j)))?'Belum ada '+tabNoun()+' tersimpan':'Tidak ada '+tabNoun()+' yang cocok')+'</strong>'+(onlySaved&&!pool().some(j=>SAVED.has(jobKey(j)))?'Tekan tombol Simpan pada '+tabNoun()+' yang menarik, lalu kembali ke sini.':'Coba longgarkan kata kunci atau atur ulang filter.')+'<br><button type="button" id="emptyReset">Atur ulang filter</button></div>';
   $('emptyReset').onclick=resetAll;return;
  }
  const pageRows=rows.slice((page-1)*PER_PAGE,page*PER_PAGE);
@@ -511,12 +546,12 @@ function render(){
   const key=jobKey(j),saved=SAVED.has(key),cc=CAT_COLORS[j.category]||CAT_COLORS['Lainnya'];
   const company=j.company||(j.source_name?'Via '+j.source_name:'Perusahaan tidak dicantumkan');
   const titleHtml=esc(j.title);
-  const applyHtml=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">Lamar <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'<span class="apply disabled" aria-disabled="true">Link tidak tersedia</span>';
+  const applyHtml=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Bid Proyek':'Lamar')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'<span class="apply disabled" aria-disabled="true">Link tidak tersedia</span>';
   return '<article class="job" data-key="'+esc(key)+'" title="Klik untuk lihat detail">'
   +'<div class="job-row"><div class="avatar" style="background:'+avColor(j.company||j.title)+'" aria-hidden="true">'+esc(initials(j.company||j.title))+'</div>'
   +'<div class="job-main"><div class="job-top"><div><h3>'+titleHtml+'</h3>'
   +'<div class="company">'+esc(company)+'</div></div></div>'
-  +'<div class="meta"><span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(shortSalary(j.salary))+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'')+'</div>'
+  +'<div class="meta"><span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.kind==='freelance'?shortBudget(j.salary):shortSalary(j.salary))+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.bids?'<span>'+icoUsers+j.bids+' penawaran</span>':'')+(j.finish_days?'<span>'+icoTarget+'Target selesai '+j.finish_days+' hari</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'')+'</div>'
   +(j.summary?'<p class="summary">'+esc(j.summary)+'</p>':'')
   +'<div class="tags"><span class="tag tag-cat" style="--tc:'+cc[0]+';--tb:'+cc[1]+'">'+esc(j.category)+'</span>'+(j.work_type?'<span class="tag tag-wt">'+WT_LABEL[j.work_type]+'</span>':'')+'</div></div></div>'
   +'<div class="job-foot"><button type="button" class="save-btn" data-key="'+esc(key)+'" aria-pressed="'+saved+'" aria-label="'+(saved?'Hapus dari tersimpan: ':'Simpan lowongan: ')+esc(j.title)+'">'+icoBmk(saved)+(saved?'Tersimpan':'Simpan')+'</button>'
@@ -564,6 +599,15 @@ function handleShare(btn){
 }
 document.addEventListener('click',e=>{if(!e.target.closest('.share-wrap'))closeShareMenus(null)});
 
+function shortBudget(s){
+ const nums=[...s.matchAll(/Rp\s*([\d.,]+)/g)].map(m=>parseInt(m[1].replace(/[.,]/g,''),10)).filter(n=>n>0);
+ if(!nums.length)return s;
+ const jt=n=>{const v=n/1e6;return (Number.isInteger(v)?String(v):v.toFixed(1).replace('.',',').replace(/,0$/,''))+' jt'};
+ const rb=n=>{const v=n/1e3;return (Number.isInteger(v)?String(v):v.toFixed(0))+' rb'};
+ const f=n=>n>=1e6?jt(n):n>=1e3?rb(n):String(n);
+ if(nums.length>1&&nums[0]!==nums[1])return 'Rp '+f(nums[0])+'–'+f(nums[1]);
+ return 'Rp '+f(nums[0]);
+}
 function shortSalary(s){
  const nums=[...s.matchAll(/Rp\s*([\d.,]+)/g)].map(m=>parseInt(m[1].replace(/[.,]/g,''),10)).filter(n=>n>0);
  if(!nums.length)return s;
@@ -579,14 +623,14 @@ function openDetail(key){
  $('dTitle').textContent=j.title;
  $('dCompany').textContent=j.company||(j.source_name?'Via '+j.source_name:'Perusahaan tidak dicantumkan');
  const av=$('dAvatar');av.textContent=initials(j.company||j.title);av.style.background=avColor(j.company||j.title);
- $('dMeta').innerHTML='<span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.salary)+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'');
+ $('dMeta').innerHTML='<span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.salary)+(j.kind==='freelance'?' (budget proyek)':'')+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.bids?'<span>'+icoUsers+j.bids+' penawaran masuk</span>':'')+(j.finish_days?'<span>'+icoTarget+'Target selesai '+j.finish_days+' hari</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'');
  const cc=CAT_COLORS[j.category]||CAT_COLORS['Lainnya'];
  $('dTags').innerHTML='<span class="tag tag-cat" style="--tc:'+cc[0]+';--tb:'+cc[1]+'">'+esc(j.category)+'</span>'+(j.work_type?'<span class="tag tag-wt">'+WT_LABEL[j.work_type]+'</span>':'');
  const d=$('dDesc');
  if(j.description){d.textContent=j.description;d.classList.remove('ddesc-empty')}
  else if(j.summary){d.textContent=j.summary;d.classList.remove('ddesc-empty')}
- else{d.textContent='Deskripsi lengkap belum tersedia untuk lowongan ini. Tekan Lamar untuk melihat detailnya di situs sumber.';d.classList.add('ddesc-empty')}
- $('dApply').innerHTML=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">Lamar Sekarang <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'';
+ else{d.textContent='Deskripsi lengkap belum tersedia untuk '+tabNoun()+' ini. Tekan tombol di bawah untuk melihat detailnya di situs sumber.';d.classList.add('ddesc-empty')}
+ $('dApply').innerHTML=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Lihat & Bid Proyek':'Lamar Sekarang')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'';
  const dsb=$('dShareBtn');if(dsb){dsb.dataset.text=j.title+' di '+(j.company||'')+' ('+j.location+')';dsb.dataset.url=jobLink(j)}
  const m=$('detailModal');m.hidden=false;m.classList.add('open');document.body.style.overflow='hidden';$('dClose').focus();
 }
@@ -612,7 +656,7 @@ function renderPager(total,totalPages){
   let prev=0;
   [...keep].filter(n=>n>=1&&n<=totalPages).sort((a,b)=>a-b).forEach(n=>{if(prev&&n-prev>1)nums.push('…');nums.push(n);prev=n});
  }
- pg.innerHTML='<span class="pinfo">Menampilkan '+from+'–'+to+' dari '+total+' lowongan · Halaman '+page+' dari '+totalPages+'</span>'
+ pg.innerHTML='<span class="pinfo">Menampilkan '+from+'–'+to+' dari '+total+' '+tabNoun()+' · Halaman '+page+' dari '+totalPages+'</span>'
   +'<button type="button" data-pg="prev" '+(page<=1?'disabled':'')+'>← Sebelumnya</button>'
   +nums.map(n=>n==='…'?'<span class="dots" aria-hidden="true">…</span>':'<button type="button" data-pg="'+n+'" '+(n===page?'aria-current="page"':'')+'>'+n+'</button>').join('')
   +'<button type="button" data-pg="next" '+(page>=totalPages?'disabled':'')+'>Berikutnya →</button>';
@@ -631,7 +675,7 @@ const CITY_COORDS={'Jakarta':[-6.2088,106.8456],'Tangerang':[-6.1702,106.6403],'
 function saveLocPref(){try{localStorage.setItem('lokerit-loc',activeLoc)}catch(e){}}
 /* ===== Kota/kabupaten dari API publik wilayah Indonesia (emsifa) ===== */
 const METRO_MAP={'Sleman':'Yogyakarta','Bantul':'Yogyakarta','Badung':'Denpasar'};
-function jobLocSet(){return new Set(JOBS.map(j=>j.location))}
+function jobLocSet(){return new Set(pool().map(j=>j.location))}
 function mapToJobLoc(name){
  const set=jobLocSet();
  if(set.has(name))return name;
@@ -679,8 +723,8 @@ function renderLocTag(){
  const tag=$('locTag');
  if(activeLoc==='Semua'){tag.hidden=true;tag.innerHTML='';return}
  let hint='';
- if(activeJobLoc&&activeJobLoc!==activeLoc)hint='Menampilkan lowongan '+esc(activeJobLoc)+' (area terdekat yang tersedia).';
- else if(!activeJobLoc)hint='Belum ada lowongan untuk kota ini.';
+ if(activeJobLoc&&activeJobLoc!==activeLoc)hint='Menampilkan '+tabNoun()+' '+esc(activeJobLoc)+' (area terdekat yang tersedia).';
+ else if(!activeJobLoc)hint='Belum ada '+tabNoun()+' untuk kota ini.';
  tag.innerHTML='<span class="pill">'+icoPin+esc(activeLoc)+'<button type="button" id="locTagX" aria-label="Hapus pilihan kota">×</button></span>'+(hint?'<span class="hint">'+hint+'</span>':'');
  tag.hidden=false;
  $('locTagX').onclick=()=>{activeLoc='Semua';activeJobLoc='Semua';saveLocPref();hideLocNote();buildLoc();render()};
@@ -694,16 +738,16 @@ function selectCity(name){
 function havKm(a,b,c,d){const R=6371,r=Math.PI/180;const x=(c-a)*r,y=(d-b)*r;const h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 function nearestJobLoc(lat,lon){
  let best=null,bestKm=1e9;
- [...new Set(JOBS.map(j=>j.location))].forEach(loc=>{const cc=CITY_COORDS[loc];if(!cc)return;const km=havKm(lat,lon,cc[0],cc[1]);if(km<bestKm){bestKm=km;best=loc}});
+ [...new Set(pool().map(j=>j.location))].forEach(loc=>{const cc=CITY_COORDS[loc];if(!cc)return;const km=havKm(lat,lon,cc[0],cc[1]);if(km<bestKm){bestKm=km;best=loc}});
  return best&&bestKm<=150?{loc:best,km:Math.round(bestKm)}:null;
 }
 function showLocNote(html){const n=$('locNote');n.innerHTML=html+' <button type="button" id="locAllBtn">Lihat semua lokasi</button>';n.hidden=false;$('locAllBtn').onclick=()=>{activeLoc='Semua';activeJobLoc='Semua';saveLocPref();hideLocNote();buildLoc();render()}}
 function hideLocNote(){$('locNote').hidden=true}
 function applyUserLatLon(lat,lon,asal){
  const near=nearestJobLoc(lat,lon);
- if(!near){activeLoc='Semua';activeJobLoc='Semua';buildLoc();render();showLocNote('Lokasi kamu ('+esc(asal)+') belum punya lowongan di daftar ini — menampilkan semua lokasi.');return false}
+ if(!near){activeLoc='Semua';activeJobLoc='Semua';buildLoc();render();showLocNote('Lokasi kamu ('+esc(asal)+') belum punya '+tabNoun()+' di daftar ini — menampilkan semua lokasi.');return false}
  activeLoc=near.loc;activeJobLoc=near.loc;buildLoc();render();
- showLocNote('Lokasi kamu di sekitar <strong>'+esc(asal)+'</strong> — menampilkan lowongan <strong>'+esc(near.loc)+'</strong> (±'+near.km+' km).');
+ showLocNote('Lokasi kamu di sekitar <strong>'+esc(asal)+'</strong> — menampilkan '+tabNoun()+' <strong>'+esc(near.loc)+'</strong> (±'+near.km+' km).');
  return true;
 }
 function detectLocByIP(){
@@ -729,9 +773,8 @@ fetch('data/jobs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HT
  buildHashMap();
  let savedLoc=null;try{savedLoc=localStorage.getItem('lokerit-loc')}catch(e){}
  if(savedLoc){activeLoc=savedLoc;activeJobLoc=savedLoc==='Semua'?'Semua':mapToJobLoc(savedLoc)}
- buildLoc();buildSaved();
- fillSelect(catSel,[...new Set(JOBS.map(j=>j.category))].sort(),'Semua kategori');
- fillSelect(srcSel,[...new Set(JOBS.map(j=>j.source_name))].sort(),'Semua sumber');
+ if(activeTab==='freelance')$('listTitle').textContent='Daftar Proyek Freelance';
+ buildTabs();buildLoc();buildSaved();buildSelects();
  const pops=['PHP','Laravel','Fullstack','QA','IT Support','Data','React','Teknisi'];
  $('quickChips').innerHTML='<span>Pencarian populer:</span>'+pops.map(p=>'<button type="button" data-q="'+p+'">'+p+'</button>').join('');
  $('quickChips').querySelectorAll('button').forEach(b=>b.onclick=()=>{q.value=b.dataset.q;render();document.getElementById('daftar').scrollIntoView({behavior:'smooth'})});

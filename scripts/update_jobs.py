@@ -176,13 +176,24 @@ SALES_IT_KEYS = [
 def _word_in(text: str, word: str) -> bool:
     return re.search(r"\b" + re.escape(word) + r"\b", text) is not None
 
+def _strong_hit(s: str) -> bool:
+    """STRONG_KEYS di ringkasan: kunci pendek (erp/sap) wajib kata utuh —
+    pencocokan substring membuat 'berpengalaman'/'expert' lolos via 'erp'."""
+    for k in STRONG_KEYS:
+        if len(k) <= 3:
+            if _word_in(s, k):
+                return True
+        elif k in s:
+            return True
+    return False
+
 def it_role_gate(title: str, teaser: str = "") -> bool:
     t = title.lower()
     s = (teaser or "").lower()
     if "teknisi" in t:
         if any(w in t for w in TEKNISI_IT_KEYS) or _word_in(t, "it") or _word_in(t, "pc"):
             pass  # konteks IT jelas di judul — lanjut ke gerbang biasa
-        elif any(k in s for k in STRONG_KEYS):
+        elif _strong_hit(s):
             return True
         else:
             return False
@@ -195,7 +206,7 @@ def it_role_gate(title: str, teaser: str = "") -> bool:
                 return True
         elif _word_in(t, k):
             return True
-    return any(k in s for k in STRONG_KEYS)
+    return _strong_hit(s)
 
 # ===== Sumber utama: API Jobstreet (SEEK), klasifikasi IT 6281 =====
 SEEK_CITIES = [
@@ -362,6 +373,125 @@ def fetch_jobstreet_browser():
         job["_date"] = _rel_to_iso(j.get("posted") or "")
         out.append(job)
     print(f"Jobstreet (browser PC): {len(out)} lowongan dari jobstreet_raw.json")
+    return out
+
+# Judul proyek ditulis orang awam ("Buatkan Website Toko Online"), jadi
+# gerbang lowongan biasa kurang cukup: tambah kosakata awam khas proyek IT
+# di judul + sinyal dari daftar skill yang diminta buyer.
+PROJECT_LAY_KEYS = [
+    "website", "aplikasi", "script", "skrip", "scraping", "scraper",
+    "landing page", "toko online", "wordpress", "dashboard", "chatbot",
+    "otomatisasi", "macro excel", "vba",
+]
+
+# Postingan jual-beli akun (AdSense, Play Console, LinkedIn, dst.) bukan
+# pekerjaan — skill-nya sering berbau IT sehingga lolos gerbang biasa.
+PROJECT_REJECT_KEYS = [
+    "dicari akun", "dibeli akun", "cari akun", "beli akun", "jual akun",
+    "akun adsense", "akun playconsole", "godev", "wtb",
+]
+
+def _project_gate(title: str, desc: str, skills: list) -> bool:
+    t0 = title.lower()
+    if any(k in t0 for k in PROJECT_REJECT_KEYS):
+        return False
+    if it_role_gate(title, desc):
+        return True
+    t = title.lower()
+    if any(k in t for k in PROJECT_LAY_KEYS) or _word_in(t, "bot") or _word_in(t, "api"):
+        return True
+    sk = " ".join(skills or []).lower()
+    for k in ROLE_KEYS:
+        if len(k) >= 4:
+            if k in sk:
+                return True
+        elif _word_in(sk, k):
+            return True
+    return False
+
+def _fmt_rp(n) -> str:
+    return "Rp " + f"{int(n):,}".replace(",", ".")
+
+def fetch_projects_browser():
+    """Proyek freelance Projects.co.id dari fetcher browser di PC user
+    (data/projects_raw.json).
+
+    Situsnya memblokir klien script (403 + tantangan Cloudflare untuk
+    Chrome headless), jadi sumbernya hasil render Chrome asli dari PC
+    user — pola yang sama dengan Jobstreet. Hasil dipetakan sebagai
+    kind='freelance' untuk tab terpisah di situs."""
+    raw_path = ROOT / "data" / "projects_raw.json"
+    if not raw_path.exists():
+        return []
+    try:
+        data = json.loads(raw_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"WARN: projects_raw.json tidak terbaca: {e}", file=sys.stderr)
+        return []
+    out, seen_urls = [], set()
+    for j in data.get("jobs", []):
+        url = (j.get("url") or "").strip()
+        title = (j.get("title") or "").strip()
+        if not url or not title or url in seen_urls:
+            continue
+        seen_urls.add(url)
+        if "(closed)" in title.lower() or "(ditutup)" in title.lower():
+            continue
+        desc = (j.get("description") or "").strip()
+        skills = " ".join(j.get("skills") or [])
+        if not _project_gate(title, desc, j.get("skills") or []):
+            continue
+        city = (j.get("city") or "").strip()
+        if city and any(l.lower() in city.lower() for l in LOCATIONS):
+            loc = location_of(city)
+        else:
+            loc = "Remote"
+        job = {
+            "title": title[:140],
+            "company": (j.get("owner") or "").strip() or None,
+            "location": loc,
+            "category": categorize(title, desc + " " + skills),
+            "url": url,
+            "sourceUrl": url,
+            "source_name": "Projects.co.id",
+            "sourceName": "Projects.co.id",
+            "summary": desc[:280],
+            "kind": "freelance",
+            "work_type": "remote",
+        }
+        low = j.get("budgetLow") or 0
+        high = j.get("budgetHigh") or 0
+        if low and high and high > low:
+            job["salary"] = f"{_fmt_rp(low)} – {_fmt_rp(high)}"
+            job["salary_min"] = int(low)
+        elif low:
+            job["salary"] = _fmt_rp(low)
+            job["salary_min"] = int(low)
+        else:
+            sal_label, sal_min = parse_salary(j.get("budgetText") or "")
+            if sal_label:
+                job["salary"] = sal_label
+                job["salary_min"] = sal_min
+        iso = ""
+        pd = (j.get("publishedDate") or "").strip()
+        m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})$", pd)
+        if m:
+            try:
+                iso = datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)),
+                               tzinfo=timezone.utc).isoformat().replace("+00:00", "Z")
+            except ValueError:
+                iso = ""
+        elif pd:
+            iso = pd
+        job["_date"] = iso
+        job["posted"] = rel_id(iso) if iso else ""
+        if j.get("bidCount") is not None:
+            job["bids"] = j.get("bidCount")
+        if j.get("finishDays"):
+            job["finish_days"] = j.get("finishDays")
+        out.append(job)
+    out.sort(key=lambda j: j.get("_date", ""), reverse=True)
+    print(f"Projects.co.id (browser PC): {len(out)} proyek freelance dari projects_raw.json")
     return out
 
 def rel_id(iso: str) -> str:
@@ -815,6 +945,23 @@ def main() -> int:
                   file=sys.stderr)
             return 1
     enrich_descriptions(final)
+    for job in final:
+        job.setdefault("kind", "tetap")
+    # 3) Tab freelance: proyek Projects.co.id dari fetcher browser PC.
+    #    Kuota terpisah (maks 50, maks 25 per lokasi) agar tidak memakan
+    #    jatah lowongan tetap; pengaman di atas hanya menilai pool tetap.
+    freelance = fetch_projects_browser()
+    per_loc_f, n_f = {}, 0
+    for job in freelance:
+        if n_f >= 50:
+            break
+        n = per_loc_f.get(job["location"], 0)
+        if n >= 25:
+            continue
+        per_loc_f[job["location"]] = n + 1
+        job.pop("_date", None)
+        final.append(job)
+        n_f += 1
     data = {"fetchedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"), "jobs": final}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK: {len(final)} lowongan ditulis ke {OUT}")
