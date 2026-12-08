@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T11:12:51.681882Z",
+ "fetchedAt": "2026-12-08T01:36:13.790932Z",
  "jobs": [
   {
    "title": "IT Support",
@@ -2384,7 +2384,7 @@
    "sourceName": "Jobstreet",
    "summary": "Memberikan dukungan teknis kepada user sistem HRIS\nMenyediakan data dan informasi dari sistem HRIS sesuai kebutuhan departemen terkait\nJob...",
    "posted": "5 hari yang lalu",
-   "description": "• Melakukan development and improvement terhadap HR system sesuai kebutuhan perusahaan\n• Melakukan testing dan UAT (User Acceptance Test) terhadap HR system baru\n• Melakukan update master data & maintenance HR system\n• Memberikan dukungan teknis kepada user sistem HRIS\n• Menyediakan data dan informasi dari sistem HRIS sesuai kebutuhan departemen terkait\n Job Specification \n• Minimal pendidikan D4/S1 Teknik Informatika / Sistem Informasi / Teknologi Informasi / jurusan relevan lain\n• Memiliki pengalaman minimal 2 tahun di bidang Full Stack Developer, spesifik di bidang HR Program / System akan menjadi poin plus\n• Pernah melakukan implementasi sistem / program secara end-to-end\n• Menguasai PHP Language (Framework CodeIgniter 4), RestAPI, Template UX (Bootstrap), struktur database (MySQL, PostgreSQL, MariaDB, MongoDB), Mobile Framework (Flutter), serta pengolahan data menggunakan Excel\n• Penguasaan AI sebagai penunjang pekerjaan akan menjadi poin plus\n• Bersedia ditempatkan di Head Office Wismilak (Surabaya)\n Tahapan Seleksi: \n Seleksi Administratif\n Shortlist\n Psikotest\n Interview HR\n Technical Test\n Interview User\n Tes Kesehatan\n Offering\n Hired\n Tahapan seleksi dan urutan ini dapat berubah dan disesuaikan sesuai dengan kebijakan dan kebutuhan proses seleksi.\n Bagikan:\n Lihat peluang & kecocokan kamu\n Tingkat respons lamaran Kesesuaian gaji Jumlah pelamar \n Masuk Daftar \n Profil perusahaan\n Wismilak\n 4.2 · 53 ulasan \n FMCG Manufacturing 5,001-10,000 employees \n Wismilak merupakan perusahaan rokok Indonesia yang berdiri pada tahun 1962 di Surabaya. Perjalanan ini bermula dari pendirian PT Gelora Djaja di sebuah rumah sederhana di Jalan Petemon Barat, Surabaya, dengan jumlah karyawan awal sebanyak 10 orang.\n Seiring pertumbuhan usaha, Wismilak mendirikan PT Gawih Jaya pada 1983 sebagai lini distribusi, lalu memasuki babak baru melalui IPO di Bursa Efek Indonesia pada 2012, dan terus berkembang hingga kini.\n Wismilak merupakan perusahaan rokok Indonesia",
+   "description": "",
    "kind": "tetap"
   },
   {
@@ -3890,22 +3890,6 @@
    "kind": "tetap"
   },
   {
-   "title": "PROCESS AND CONTINUOUS IMPROVEMENT ENGINEER - BANDUNG",
-   "company": "PSSSIMGROUP",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://glints.com/id/opportunities/jobs/process-and-continuous-improvement-engineer-bandung/0e5e7bdd-18b6-4fe4-b1a3-74fb054aaf30",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/process-and-continuous-improvement-engineer-bandung/0e5e7bdd-18b6-4fe4-b1a3-74fb054aaf30",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "20 hari yang lalu",
-   "work_type": "onsite",
-   "salary": "Rp 4.500.000 – Rp 5.100.000 per month",
-   "salary_min": 4500000,
-   "kind": "tetap"
-  },
-  {
    "title": "Center of Excellence (CoE) - Data Migration Intern",
    "company": "Sinar Mas Agribusiness and Food",
    "location": "Jakarta",
@@ -3915,7 +3899,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "2 jam yang lalu",
+   "posted": "16 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -3929,7 +3913,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "3 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -3975,7 +3959,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "8 jam yang lalu",
+   "posted": "23 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -4219,7 +4203,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "4 hari yang lalu",
+   "posted": "5 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -4380,20 +4364,6 @@
    "sourceName": "Glints",
    "summary": "",
    "posted": "11 bulan yang lalu",
-   "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Data Collectors - Embodied AI",
-   "company": "Robometrics AI",
-   "location": "Jakarta",
-   "category": "Lainnya",
-   "url": "https://dealls.com/loker/data-collectors-embodied-ai~robometrics-ai",
-   "sourceUrl": "https://dealls.com/loker/data-collectors-embodied-ai~robometrics-ai",
-   "source_name": "Dealls",
-   "sourceName": "Dealls",
-   "summary": "",
-   "posted": "10 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -4707,7 +4677,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "17 hari yang lalu",
+   "posted": "18 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -5182,20 +5152,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Operations Analyst (Data & Automation)",
-   "company": "Y Ventures Group Ltd.",
-   "location": "Jakarta",
-   "category": "Lainnya",
-   "url": "https://dealls.com/loker/operations-analyst-data-and-automation~y-ventures-group-ltd",
-   "sourceUrl": "https://dealls.com/loker/operations-analyst-data-and-automation~y-ventures-group-ltd",
-   "source_name": "Dealls",
-   "sourceName": "Dealls",
-   "summary": "",
-   "posted": "2 bulan yang lalu",
-   "work_type": "hybrid",
-   "kind": "tetap"
-  },
-  {
    "title": "Software Engineer Fullstack (Order Management)",
    "company": "PT Esensi Solusi Buana (ESB)",
    "location": "Tangerang",
@@ -5356,20 +5312,6 @@
    "category": "Data",
    "url": "https://dealls.com/loker/data-analyst-senior~pt-metrodata-electronics-tbk",
    "sourceUrl": "https://dealls.com/loker/data-analyst-senior~pt-metrodata-electronics-tbk",
-   "source_name": "Dealls",
-   "sourceName": "Dealls",
-   "summary": "",
-   "posted": "3 bulan yang lalu",
-   "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "IT infrastructure Administrator",
-   "company": "PT Infokes Indonesia",
-   "location": "Bandung",
-   "category": "DevOps & Network",
-   "url": "https://dealls.com/loker/it-infrastructure-administrator~pt-infokes-indonesia",
-   "sourceUrl": "https://dealls.com/loker/it-infrastructure-administrator~pt-infokes-indonesia",
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
@@ -5700,6 +5642,20 @@
    "kind": "tetap"
   },
   {
+   "title": "Senior IT Governance",
+   "company": "Akulaku Group",
+   "location": "Jakarta",
+   "category": "Lainnya",
+   "url": "https://dealls.com/loker/it-governance-risk-and-compliance~akulaku-group",
+   "sourceUrl": "https://dealls.com/loker/it-governance-risk-and-compliance~akulaku-group",
+   "source_name": "Dealls",
+   "sourceName": "Dealls",
+   "summary": "",
+   "posted": "39 bulan yang lalu",
+   "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
    "title": "Script Check ID Game",
    "company": "ChannX",
    "location": "Bogor",
@@ -5713,7 +5669,7 @@
    "work_type": "remote",
    "salary": "Rp 200.000 – Rp 300.000",
    "salary_min": 200000,
-   "posted": "3 hari yang lalu",
+   "posted": "4 hari yang lalu",
    "bids": 9,
    "finish_days": 3
   },
@@ -5731,7 +5687,7 @@
    "work_type": "remote",
    "salary": "£264",
    "salary_min": 5280000,
-   "posted": "4 hari yang lalu",
+   "posted": "5 hari yang lalu",
    "bids": 62
   },
   {
@@ -5748,7 +5704,7 @@
    "work_type": "remote",
    "salary": "£88",
    "salary_min": 1760000,
-   "posted": "4 hari yang lalu",
+   "posted": "5 hari yang lalu",
    "bids": 55
   },
   {
@@ -5764,7 +5720,7 @@
    "kind": "freelance",
    "work_type": "remote",
    "salary": "£35/hr",
-   "posted": "4 hari yang lalu",
+   "posted": "5 hari yang lalu",
    "bids": 40
   },
   {
@@ -5781,7 +5737,7 @@
    "work_type": "remote",
    "salary": "£1,000",
    "salary_min": 20000000,
-   "posted": "4 hari yang lalu",
+   "posted": "5 hari yang lalu",
    "bids": 81
   },
   {
@@ -5798,7 +5754,7 @@
    "work_type": "remote",
    "salary": "Rp 5.000.000 – Rp 10.000.000",
    "salary_min": 5000000,
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "bids": 96,
    "finish_days": 21
   },
@@ -5816,7 +5772,7 @@
    "work_type": "remote",
    "salary": "$50",
    "salary_min": 800000,
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "bids": 47
   },
   {
@@ -5833,7 +5789,7 @@
    "work_type": "remote",
    "salary": "$100",
    "salary_min": 1600000,
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "bids": 30
   },
   {
@@ -5850,7 +5806,7 @@
    "work_type": "remote",
    "salary": "Rp 5.000.000 – Rp 7.000.000",
    "salary_min": 5000000,
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "bids": 100,
    "finish_days": 14
   },
@@ -5868,7 +5824,7 @@
    "work_type": "remote",
    "salary": "£500",
    "salary_min": 10000000,
-   "posted": "7 hari yang lalu",
+   "posted": "8 hari yang lalu",
    "bids": 75
   },
   {
@@ -5885,7 +5841,7 @@
    "work_type": "remote",
    "salary": "Rp 400.000 – Rp 750.000",
    "salary_min": 400000,
-   "posted": "8 hari yang lalu",
+   "posted": "9 hari yang lalu",
    "bids": 305,
    "finish_days": 5
   },
@@ -5903,7 +5859,7 @@
    "work_type": "remote",
    "salary": "Rp 200.000 – Rp 250.000",
    "salary_min": 200000,
-   "posted": "8 hari yang lalu",
+   "posted": "9 hari yang lalu",
    "bids": 10,
    "finish_days": 7
   },
