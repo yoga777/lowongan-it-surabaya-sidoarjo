@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T23:17:06.610857Z",
+ "fetchedAt": "2026-12-09T23:56:20.885195Z",
  "jobs": [
   {
    "title": "IT WEB DEVELOPER & PROGRAMMER",
@@ -6563,7 +6563,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "12 jam yang lalu",
+   "posted": "13 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -6591,7 +6591,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "13 jam yang lalu",
+   "posted": "14 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -6635,7 +6635,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "16 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -6665,7 +6665,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "20 jam yang lalu",
+   "posted": "21 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.500.000 – Rp 4.500.000 per month",
    "salary_min": 3500000,
@@ -6791,22 +6791,6 @@
    "work_type": "onsite",
    "salary": "Rp 5.300.000 – Rp 5.700.000 per month",
    "salary_min": 5300000,
-   "kind": "tetap"
-  },
-  {
-   "title": "SECURITY DENPASAR",
-   "company": "PT. Cakrawala Servis Resolusindo",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://glints.com/id/opportunities/jobs/security-denpasar/5075eb7e-9a96-48f5-afa4-1222ef9ece21",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/security-denpasar/5075eb7e-9a96-48f5-afa4-1222ef9ece21",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "1 hari yang lalu",
-   "work_type": "onsite",
-   "salary": "Rp 3.000.000 – Rp 3.500.000 per month",
-   "salary_min": 3000000,
    "kind": "tetap"
   },
   {
@@ -6992,19 +6976,17 @@
    "kind": "tetap"
   },
   {
-   "title": "Mechanical Engineer",
-   "company": "PT WSGS Global Sentosa",
-   "location": "Tangerang",
-   "category": "Lainnya",
-   "url": "https://glints.com/id/opportunities/jobs/mechanical-engineer/a5ba97af-0bc2-4f87-aa72-6227f33961f8",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/mechanical-engineer/a5ba97af-0bc2-4f87-aa72-6227f33961f8",
+   "title": "DevOps Engineer",
+   "company": "SoftwareSeni",
+   "location": "Yogyakarta",
+   "category": "DevOps & Network",
+   "url": "https://glints.com/id/opportunities/jobs/devops-engineer/c4f3fc72-7d96-4074-b045-d1daac92481a",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/devops-engineer/c4f3fc72-7d96-4074-b045-d1daac92481a",
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
    "posted": "6 hari yang lalu",
    "work_type": "onsite",
-   "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
-   "salary_min": 5000000,
    "kind": "tetap"
   },
   {
@@ -8353,30 +8335,6 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan Staff IT Programmer di Delifru Flavour Expert, Gresik | Glints",
-   "company": null,
-   "location": "Gresik",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "Lowongan kerja Staff IT Programmer di Delifru Flavour Expert. Pengalaman 1 - 3 tahun. Contract, penempatan di Gresik .",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan IT Web Developer di Samingun Clean, Jakarta Selatan | Glints",
-   "company": null,
-   "location": "Jakarta",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "Lowongan kerja IT Web Developer di Samingun Clean. Pengalaman 3 - 5 tahun. Full time, penempatan di Jakarta Selatan.",
    "kind": "tetap"
   }
  ]
