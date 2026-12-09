@@ -639,7 +639,9 @@ function openDetail(key){
  else{d.textContent='Deskripsi lengkap belum tersedia untuk '+tabNoun()+' ini. Tekan tombol di bawah untuk melihat detailnya di situs sumber.';d.classList.add('ddesc-empty')}
  $('dApply').innerHTML=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Lihat & Bid Proyek':'Lamar Sekarang')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'';
  const dsb=$('dShareBtn');if(dsb){dsb.dataset.text=j.title+' di '+(j.company||'')+' ('+j.location+')';dsb.dataset.url=jobLink(j)}
- const m=$('detailModal');m.hidden=false;m.classList.add('open');document.body.style.overflow='hidden';$('dClose').focus();
+ const m=$('detailModal');m.hidden=false;m.classList.add('open');document.body.style.overflow='hidden';
+ const db=m.querySelector('.dbody');if(db)db.scrollTop=0;
+ $('dClose').focus();
 }
 function closeDetail(){const m=$('detailModal');m.classList.remove('open');m.hidden=true;document.body.style.overflow=''}
 document.addEventListener('DOMContentLoaded',()=>{
