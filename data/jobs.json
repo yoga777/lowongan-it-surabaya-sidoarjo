@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T19:23:46.347782Z",
+ "fetchedAt": "2026-12-13T20:24:41.495740Z",
  "jobs": [
   {
    "title": "IT Developer",
@@ -172,20 +172,6 @@
    "sourceName": "Jobstreet",
    "summary": "To lead the administration and continuous improvement of HR systems, digital solutions, and employee data management processes that support...",
    "posted": "5 jam yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "Technical Support ISP (Yogyakarta)",
-   "company": "PT Qwords Company International",
-   "location": "Yogyakarta",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96445892",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96445892",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Berpengalaman bekerja di ISP. Menguasai routing jaringan, Fiber Optik, Wireless, FTTH. Memahami dasar-dasar routing seperti static routing, dynamic...",
-   "posted": "6 jam yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -422,6 +408,20 @@
    "posted": "8 jam yang lalu",
    "salary": "Rp 6.500.000 – Rp 8.500.000 per month",
    "salary_min": 6500000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Technical Support ISP (Yogyakarta)",
+   "company": "PT Qwords Company International",
+   "location": "Yogyakarta",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96445892",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96445892",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Berpengalaman bekerja di ISP. Menguasai routing jaringan, Fiber Optik, Wireless, FTTH. Memahami dasa",
+   "posted": "9 jam yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -1782,31 +1782,17 @@
    "kind": "tetap"
   },
   {
-   "title": "Business Development",
-   "company": "PT. SURYA GROUP YOGYAKARTA",
-   "location": "Yogyakarta",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96419826",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96419826",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Kesempatan mengembangkan karier di industri teknologi dan produk digital. Peluang meningkatkan kemampuan negosiasi, penjualan, serta jaringan profesional. Bertanggungjawab mengembangkan bisnis & penjualan produk digital melalui akuisisi klien B2B,pengelolaan prospek,penawaran sol",
-   "posted": "2 hari yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
    "title": "AI Data Collectors - Embodied AI (Yogyakarta)",
    "company": "Talory AI",
    "location": "Yogyakarta",
-   "category": "Fullstack",
+   "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96421197",
    "sourceUrl": "https://id.jobstreet.com/id/job/96421197",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kumpulkan data AI di berbagai lokasi Yogyakarta dan dukung pengembangan teknologi AI dengan menjaga kualitas data.",
+   "summary": "Kumpulkan data AI di berbagai lokasi Yogyakarta dan dukung pengembangan teknologi AI dengan menjaga",
    "posted": "2 hari yang lalu",
-   "salary": "Rp 2.378.000 – Rp 2.972.000 per month",
+   "salary": "Rp2.378.000 – Rp2.972.000 per month",
    "salary_min": 2378000,
    "description": "",
    "kind": "tetap"
@@ -1820,7 +1806,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95903674",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Design Report (Kode : DSR.PML B) Pendidikan Min. D3/S1 Jurusan Teknik Informatika/Manajemen Informatika/Sistem Informasi/Komputerisasi...",
+   "summary": "Design Report (Kode : DSR.PML B) Pendidikan Min. D3/S1 Jurusan Teknik Informatika/Manajemen Informat",
    "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1834,7 +1820,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95903765",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Memiliki pengalaman sebagai web developer Memiliki pengalaman sebagai IT Support Passionate sebagai web developer",
+   "summary": "Memiliki pengalaman sebagai web developer Memiliki pengalaman sebagai IT Support Passionate sebagai",
    "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1848,7 +1834,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95903691",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Participate in the entire application life cycle, focusing on coding and debugging Write clean code to develop responsive web design Troubleshoot...",
+   "summary": "Participate in the entire application life cycle, focusing on coding and debugging Write clean code",
    "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1876,7 +1862,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95903991",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Memiliki kemampuan UI/UX dan graphic design yang berhubungan dengan web Memiliki pengalaman kerja di bidang terkait menjadi nilai tambah Kemampuan...",
+   "summary": "Memiliki kemampuan UI/UX dan graphic design yang berhubungan dengan web Memiliki pengalaman kerja di",
    "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1892,7 +1878,7 @@
    "sourceName": "Jobstreet",
    "summary": "Your Next Big Career Move Starts Here.",
    "posted": "2 hari yang lalu",
-   "salary": "Rp 2.700.000 – Rp 3.400.000 per month",
+   "salary": "Rp2.700.000 – Rp3.400.000 per month",
    "salary_min": 2700000,
    "description": "",
    "kind": "tetap"
@@ -1940,7 +1926,7 @@
    "sourceName": "Jobstreet",
    "summary": "Gaji Pokok, BPJS Kesehatan, BPJS Ketenagakerjaan, THR, Makan siang",
    "posted": "2 hari yang lalu",
-   "salary": "Rp 3.500.000 – Rp 4.000.000 per month",
+   "salary": "Rp3.500.000 – Rp4.000.000 per month",
    "salary_min": 3500000,
    "description": "",
    "kind": "tetap"
@@ -1954,7 +1940,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96426742",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Drive chassis engineering, issue resolution, validation, and continuous improvement across automotive vehicle programmes.",
+   "summary": "Drive chassis engineering, issue resolution, validation, and continuous improvement across automotive programs.",
    "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1968,21 +1954,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96427962",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kami sedang mencari Staff IT yang bertanggung jawab dalam memastikan sistem, perangkat, jaringan, dan kebutuhan teknologi informasi perusahaan.",
-   "posted": "2 hari yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior System Engineer (Managed Service Level 1 - Senior)",
-   "company": "PT Indo Online Mitra Usaha (Vox Asia)",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96428869",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96428869",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Global Company (Base in Belgium) Private Insurance Collaborative Work Culture This position will work daily with European Team, and to assist European client. Find us more: www.voxteneo.com",
+   "summary": "Kami sedang mencari Staff IT yang bertanggung jawab dalam memastikan sistem, perangkat, jaringan, dan aplikasi perusahaan berjalan dengan baik dan...",
    "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1998,8 +1970,22 @@
    "sourceName": "Jobstreet",
    "summary": "We are hiring Facility Engineer for our client in Data Center industry",
    "posted": "2 hari yang lalu",
-   "salary": "Rp 15.000.000 – Rp 20.000.000 per month",
+   "salary": "Rp15.000.000 – Rp20.000.000 per month",
    "salary_min": 15000000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior System Engineer (Managed Service Level 1 - Senior)",
+   "company": "PT Indo Online Mitra Usaha (Vox Asia)",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96428869",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96428869",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "This position will work daily with European Team, and to assist European client. Find us more: www.voxteneo.com",
+   "posted": "2 hari yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -2924,7 +2910,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96405306",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Sustain & Growing Company Career Growth & Challenge Good opportunity to expand your professional network Menganalisis transaksi pengadaan dan operasional, memperkuat internal control, serta mendorong efisiensi proses bisnis.",
+   "summary": "Sustain & Growing Company Career Growth & Challenge Good opportunity to expand your professional network Menganalisis transaksi pengadaan dan operasional, memperkuat internal control, serta mendorong efisiensi proses bisnis melalui pengembangan sistem.",
    "posted": "3 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -2977,22 +2963,6 @@
    "kind": "tetap"
   },
   {
-   "title": "HR Personalia & General Affair",
-   "company": "Pendidikan",
-   "location": "Yogyakarta",
-   "category": "Data",
-   "url": "https://id.jobstreet.com/id/job/96406725",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96406725",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Administrasi karyawan, database, dokumen kepegawaian, dan benefit.",
-   "posted": "3 hari yang lalu",
-   "salary": "Rp 2.400.000 – Rp 2.600.000 per month",
-   "salary_min": 2400000,
-   "description": "",
-   "kind": "tetap"
-  },
-  {
    "title": "Senior Odoo Developer",
    "company": "Widya Analytic",
    "location": "Yogyakarta",
@@ -3003,23 +2973,23 @@
    "sourceName": "Jobstreet",
    "summary": "Senior Odoo Developer bertanggung jawab merancang, mengembangkan, dan memelihara solusi ERP berbasis Odoo.",
    "posted": "3 hari yang lalu",
-   "salary": "Rp 8.000.000 – Rp 9.000.000 per month",
+   "salary": "Rp8.000.000 – Rp9.000.000 per month",
    "salary_min": 8000000,
    "description": "",
    "kind": "tetap"
   },
   {
    "title": "(Project) Support Mitra",
-   "company": "BUDI UTAMA",
+   "company": "Budi Utama",
    "location": "Yogyakarta",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96396877",
    "sourceUrl": "https://id.jobstreet.com/id/job/96396877",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Melakukan pelatihan, pendampingan, dan bantuan teknis untuk mitra distribution channel online dan offline agar kinerjanya optimal.",
+   "summary": "Melakukan pelatihan, pendampingan, dan bantuan teknis untuk mitra distribution channel online dan offline agar dapat mencapai target penjualan.",
    "posted": "3 hari yang lalu",
-   "salary": "Rp 2.624.386 – Rp 2.624.387 per month",
+   "salary": "Rp2.624.386 – Rp2.624.387 per month",
    "salary_min": 2624386,
    "description": "",
    "kind": "tetap"
@@ -3033,21 +3003,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96397051",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bridge client goals and technical reality as a Senior Business Analyst driving clear, effective software solutions.",
-   "posted": "3 hari yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "staff IT",
-   "company": "RS Sedayu General Hospital",
-   "location": "Yogyakarta",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96398582",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96398582",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Tanggung jawab ketelitian disiplin Mengelola jaringan, perangkat komputer, SIMRS, serta menangani kendala teknis dan dukungan IT rumah sakit.",
+   "summary": "Bridge client goals and technical reality as a Senior Business Analyst driving clear, effective soft",
    "posted": "3 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -3091,7 +3047,7 @@
    "sourceName": "Jobstreet",
    "summary": "Gaji kompetitif, BPJS Kesehatan & BPJS Ketenagakerjaan, Lingkungan kerja profesional dan suportif",
    "posted": "3 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
+   "salary": "Rp4.000.000 – Rp4.500.000 per month",
    "salary_min": 4000000,
    "description": "",
    "kind": "tetap"
@@ -3105,9 +3061,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96405055",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Menangani issue dan request user, mendukung solusi teknis, serta memastikan komunikasi dan dokumentasi berjalan baik.",
+   "summary": "Menangani issue dan request user, mendukung solusi teknis, serta memastikan komunikasi dan dokumenta",
    "posted": "3 hari yang lalu",
-   "salary": "Rp 2.700.000 – Rp 3.000.000 per month",
+   "salary": "Rp2.700.000 – Rp3.000.000 per month",
    "salary_min": 2700000,
    "description": "",
    "kind": "tetap"
@@ -3121,7 +3077,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96408128",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Lead SAP workshops, design solution architecture, and implement best-practice SAP solutions to achieve business objectives.",
+   "summary": "Lead SAP workshops, design solution architecture, and implement best-practice SAP solutions to achie",
    "posted": "3 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -3135,9 +3091,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96408418",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Jobdesc : - Melakukan aktivitas instalasi dan aktivasi kepada pelanggan. (Pemasangan Baru) - Perbaikan Troubleshooting / Kendala Jaringan",
+   "summary": "Jobdesc : - Melakukan aktivitas instalasi dan aktivasi kepada pelanggan. (Pemasangan Baru) - Perbaik",
    "posted": "3 hari yang lalu",
-   "salary": "Rp 2.900.000 – Rp 3.100.000 per month",
+   "salary": "Rp2.900.000 – Rp3.100.000 per month",
    "salary_min": 2900000,
    "description": "",
    "kind": "tetap"
@@ -3151,8 +3107,38 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96408692",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "- Minimal S1 Teknik Arsitektur, Teknik Sipil, atau bidang terkait. - Pengalaman min. 1 tahun. - Menguasai AutoCAD untuk membuat gambar 2D dan...",
+   "summary": "- Minimal S1 Teknik Arsitektur, Teknik Sipil, atau bidang terkait. - Pengalaman min. 1 tahun. - Meng",
    "posted": "3 hari yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "staff IT",
+   "company": "RS Sedayu General Hospital",
+   "location": "Yogyakarta",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96398582",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96398582",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Mengelola jaringan, perangkat komputer, SIMRS, serta menangani kendala teknis dan dukungan IT rumah sakit.",
+   "posted": "3 hari yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "HR Personalia & General Affair",
+   "company": "Pendidikan",
+   "location": "Yogyakarta",
+   "category": "Data",
+   "url": "https://id.jobstreet.com/id/job/96406725",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96406725",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Administrasi karyawan, database, dokumen kepegawaian, dan benefit.",
+   "posted": "3 hari yang lalu",
+   "salary": "Rp2.400.000 – Rp2.600.000 per month",
+   "salary_min": 2400000,
    "description": "",
    "kind": "tetap"
   },
@@ -3209,7 +3195,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96406957",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "We are looking for an experienced Team Lead Developer with strong expertise in Adobe Experience Manager (AEM) to lead a team of developers in...",
+   "summary": "We are looking for an experienced Team Lead Developer with strong expertise in Adobe Experience Manager (AEM) to lead our development team.",
    "posted": "3 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -3223,7 +3209,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96408597",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bertanggung jawab atas perbaikan, pemeliharaan, preventive maintenance, instalasi, serta peningkatan peralatan Conveyor di Drop Point.",
+   "summary": "Bertanggung jawab atas perbaikan, pemeliharaan, preventive maintenance, instalasi, serta peningkatan jaringan dan sistem IT perusahaan.",
    "posted": "3 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -3609,9 +3595,8 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96373775",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Content Strategist (IT/Tech) di Volantis Technology: menulis konten B2B, riset industri, dan kelola LinkedIn. WFO Sleman, fresh graduate welcome.",
+   "summary": "Content Strategist (IT/Tech) di Volantis Technology: menulis konten B2B, riset industri, dan kelola editorial.",
    "posted": "4 hari yang lalu",
-   "work_type": "onsite",
    "description": "",
    "kind": "tetap"
   },
@@ -3638,7 +3623,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96425210",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Membuat, mengembangkan, dan melakukan maintenance website serta mengunggah konten sesuai kebutuhan perusahaan. Menguasai tools yang dibutuhkan...",
+   "summary": "Membuat, mengembangkan, dan melakukan maintenance website serta mengunggah konten sesuai kebutuhan perusahaan.",
    "posted": "4 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -3652,7 +3637,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96396951",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Minimum 3 years of experience in software development using C# and .NET 5+. Strong hands-on experience with .NET Core, .NET 6+, ASP.NET Core, and...",
+   "summary": "Minimum 3 years of experience in software development using C# and .NET 5+. Strong hands-on experience with .NET Core, ASP.NET Core, Web API, RESTful services, and SQL Server....",
    "posted": "4 hari yang lalu",
    "description": "",
    "kind": "tetap"
@@ -3698,21 +3683,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96379310",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Disiplin tinggi, bertanggung jawab, berintegritas, dan memiliki kepedulian tinggi terhadap standar keselamatan operasional medis.",
+   "summary": "Disiplin tinggi, bertanggung jawab, berintegritas, dan memiliki kepedulian tinggi terhadap standar kualitas serta keselamatan pasien.",
    "posted": "4 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Industrial Engineering",
-   "company": "PT.AIMA ELECTRIC VEHICLES INDONESIA",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96371968",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96371968",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "-",
-   "posted": "4 hari yang lalu",
+   "description": "",
    "kind": "tetap"
   },
   {
@@ -3729,6 +3702,21 @@
    "kind": "tetap"
   },
   {
+   "title": "Dosen Teknik Infomatika",
+   "company": "STMIK \"AMIKBANDUNG\"",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96381796",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96381796",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Mengampu perkuliahan, riset terapan, dan membimbing proyek mahasiswa di bidang Cyber Security serta bidang keilmuan terkait lainnya.",
+   "posted": "4 hari yang lalu",
+   "salary": "Rp5.000.000 – Rp7.000.000 per month",
+   "salary_min": 5000000,
+   "kind": "tetap"
+  },
+  {
    "title": "IT Support",
    "company": "Pengiklan Anonim",
    "location": "Cimahi",
@@ -3739,8 +3727,21 @@
    "sourceName": "Jobstreet",
    "summary": "IT Support",
    "posted": "4 hari yang lalu",
-   "salary": "Rp 4.500.000 – Rp 5.500.000 per month",
+   "salary": "Rp4.500.000 – Rp5.500.000 per month",
    "salary_min": 4500000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Industrial Engineering",
+   "company": "PT.AIMA ELECTRIC VEHICLES INDONESIA",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96371968",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96371968",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "-",
+   "posted": "4 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -4086,7 +4087,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96353516",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Hands-on Engineering & PLC Automation; Kesempatan Modifikasi dan Improvement Mesin; erusahaan Manufaktur Berpengalaman 50+ Tahun; Tangani dan kembangkan mesin produksi melalui troubleshooting, automation, preventive maintenance, dan improvement untuk meningkatkan keandalan mesin.",
+   "summary": "Hands-on Engineering & PLC Automation; Kesempatan Modifikasi dan Improvement Mesin; erusahaan Manufaktur Berpengalaman 50+ Tahun; Tangani dan kembangkan mesin produksi melalui troubleshooting, automation, preventive maintenance, dan improvement",
    "posted": "5 hari yang lalu",
    "salary": "Rp 4.000.000 – Rp 5.000.000 per month",
    "salary_min": 4000000,
@@ -4134,6 +4135,19 @@
    "kind": "tetap"
   },
   {
+   "title": "IT Fullstack Developer Senior Staff",
+   "company": "PT INTAN PARIWARA",
+   "location": "Yogyakarta",
+   "category": "Fullstack",
+   "url": "https://id.jobstreet.com/id/job/96358655",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96358655",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Pimpin transformasi digital dengan teknologi terkini. Kompensasi kompetitif, pengembangan karir jelas, dan lingkungan kerja kolaboratif.",
+   "posted": "5 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Admin Data",
    "company": "PT BERKAH BAROKAH BERSAMA IBU",
    "location": "Yogyakarta",
@@ -4144,21 +4158,8 @@
    "sourceName": "Jobstreet",
    "summary": "Mengolah dan menganalisis data besar secara akurat hingga menjadi laporan real time.",
    "posted": "5 hari yang lalu",
-   "salary": "Rp 2.500.000 – Rp 2.800.000 per month",
+   "salary": "Rp2.500.000 – Rp2.800.000 per month",
    "salary_min": 2500000,
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Fullstack Developer Senior Staff",
-   "company": "PT INTAN PARIWARA",
-   "location": "Yogyakarta",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96358655",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96358655",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Peluang Pengembangan Karier Lingkungan Kerja yang Suportif dan Kolaboratif Kompensasi dan Benefit yang Kompetitif Pimpin transformasi digital dengan teknologi terkini. Kompensasi kompetitif, pengembangan karir jelas, dan tim berbakat menanti Anda.",
-   "posted": "5 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -4198,7 +4199,7 @@
    "sourceName": "Jobstreet",
    "summary": "EMS",
    "posted": "5 hari yang lalu",
-   "salary": "Rp 4.800.000 – Rp 5.000.000 per month",
+   "salary": "Rp4.800.000 – Rp5.000.000 per month",
    "salary_min": 4800000,
    "kind": "tetap"
   },
@@ -4213,7 +4214,7 @@
    "sourceName": "Jobstreet",
    "summary": "Teknisi jaringan fiber optik penempatan area Purwakarta",
    "posted": "5 hari yang lalu",
-   "salary": "Rp 5.000.000 – Rp 5.300.000 per month",
+   "salary": "Rp5.000.000 – Rp5.300.000 per month",
    "salary_min": 5000000,
    "kind": "tetap"
   },
@@ -4228,7 +4229,7 @@
    "sourceName": "Jobstreet",
    "summary": "Teknisi jaringan fiber optik penempatan area Bandung",
    "posted": "5 hari yang lalu",
-   "salary": "Rp 4.700.000 – Rp 5.000.000 per month",
+   "salary": "Rp4.700.000 – Rp5.000.000 per month",
    "salary_min": 4700000,
    "kind": "tetap"
   },
@@ -4446,7 +4447,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96330783",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Build and improve web applications through end-to-end development, problem-solving, and collaboration in a growing team.",
+   "summary": "Build and improve web applications through end-to-end development, problem-solving, and collaboration.",
    "posted": "6 hari yang lalu",
    "salary": "Rp 4.500.000 – Rp 6.000.000 per month",
    "salary_min": 4500000,
@@ -4468,21 +4469,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Management System Associate (ISO Consultant)",
-   "company": "PT Mitra Berdaya Optima",
-   "location": "Yogyakarta",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96324374",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96324374",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Guide clients toward ISO compliance through consulting, training, documentation, and audit support.",
-   "posted": "6 hari yang lalu",
-   "salary": "Rp 3.300.000 – Rp 4.950.000 per month",
-   "salary_min": 3300000,
-   "kind": "tetap"
-  },
-  {
    "title": "Helpdesk Application Support - Mandarin (Immediate Joiners)",
    "company": "Teleperformance",
    "location": "Yogyakarta",
@@ -4491,9 +4477,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96324880",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Fast Career Growth Work and Life Balance International working environment We are looking for an Application Support - Mandarin speaker to maintain, monitor, and troubleshoot business applications to ensure smooth",
+   "summary": "We are looking for an Application Support - Mandarin speaker to maintain, monitor, and troubleshoot applications while supporting users.",
    "posted": "6 hari yang lalu",
-   "salary": "Rp 8.000.000 – Rp 11.000.000 per month",
+   "salary": "Rp8.000.000 – Rp11.000.000 per month",
    "salary_min": 8000000,
    "kind": "tetap"
   },
@@ -4509,7 +4495,7 @@
    "summary": "B2B Business Development for ERP & AI Solutions in Yogyakarta, Indonesia.",
    "posted": "6 hari yang lalu",
    "work_type": "remote",
-   "salary": "Rp 15.000.000 – Rp 20.000.000 per month",
+   "salary": "Rp15.000.000 – Rp20.000.000 per month",
    "salary_min": 15000000,
    "kind": "tetap"
   },
@@ -4522,21 +4508,36 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96336998",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Lead SOC tech operations. Mentor talented analysts. Drive innovation in cybersecurity. Competitive package & growth.",
+   "summary": "Lead SOC tech operations. Mentor talented analysts. Drive innovation in cybersecurity. Competitive pay & dynamic team.",
    "posted": "6 hari yang lalu",
    "kind": "tetap"
   },
   {
    "title": "IT Infrastructure Staff",
-   "company": "PHINTRACO GROUP",
+   "company": "Phintraco Group",
    "location": "Yogyakarta",
    "category": "DevOps & Network",
    "url": "https://id.jobstreet.com/id/job/96338196",
    "sourceUrl": "https://id.jobstreet.com/id/job/96338196",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "IT Infrastructure staff bekerja secara shifting 24/7 dan memastikan operational contact center berjalan lancar",
+   "summary": "IT Infrastructure staff bekerja secara shifting 24/7 dan memastikan operational contact center berjalan dengan lancar",
    "posted": "6 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Management System Associate (ISO Consultant)",
+   "company": "PT Mitra Berdaya Optima",
+   "location": "Yogyakarta",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96324374",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96324374",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Guide clients toward ISO compliance through consulting, training, documentation, and audit support.",
+   "posted": "6 hari yang lalu",
+   "salary": "Rp3.300.000 – Rp4.950.000 per month",
+   "salary_min": 3300000,
    "kind": "tetap"
   },
   {
@@ -4647,7 +4648,7 @@
    "sourceName": "Jobstreet",
    "summary": "Join Robometrics.ai and help power the next generation of AI!",
    "posted": "8 hari yang lalu",
-   "salary": "Rp 15.000.000 – Rp 20.000.000 per month",
+   "salary": "Rp15.000.000 – Rp20.000.000 per month",
    "salary_min": 15000000,
    "kind": "tetap"
   },
@@ -4662,7 +4663,7 @@
    "sourceName": "Jobstreet",
    "summary": "Kembangkan solusi digital pendidikan melalui pengalaman nyata sebagai Fullstack Developer Intern.",
    "posted": "8 hari yang lalu",
-   "salary": "Rp 800.000 – Rp 900.000 per month",
+   "salary": "Rp800.000 – Rp900.000 per month",
    "salary_min": 800000,
    "kind": "tetap"
   },
@@ -4823,27 +4824,14 @@
   },
   {
    "title": "Staff IT",
-   "company": "PT Cerestar Indonesia Tbk",
+   "company": "PT CERESTAR INDONESIA TBK",
    "location": "Medan",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96302631",
    "sourceUrl": "https://id.jobstreet.com/id/job/96302631",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Melakukan dukungan IT, pemeliharaan jaringan dan perangkat, troubleshooting, instalasi software, serta memastikan operasional berjalan lancar.",
-   "posted": "9 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Contractual basis - Procurement Operations Administrator",
-   "company": "Cargill",
-   "location": "Malang",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96310114",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96310114",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Support procurement transactions ensuring the purchase order process completion in alignment with strategic sourcing strategies and...",
+   "summary": "Melakukan dukungan IT, pemeliharaan jaringan dan perangkat, troubleshooting, instalasi software, serta pengelolaan aset IT perusahaan.",
    "posted": "9 hari yang lalu",
    "kind": "tetap"
   },
@@ -4862,15 +4850,15 @@
    "kind": "tetap"
   },
   {
-   "title": "QRIS Acquisition",
-   "company": "PT. Prima Fajar Cahaya Surya",
-   "location": "Solo",
+   "title": "Contractual basis - Procurement Operations Administrator",
+   "company": "Cargill",
+   "location": "Malang",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96313841",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96313841",
+   "url": "https://id.jobstreet.com/id/job/96310114",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96310114",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Memberikan edukasi terkait manfaat dan cara penggunaan aplikasi kepada merchant. - Mencapai target penjualan yang telah ditetapkan...",
+   "summary": "Support procurement transactions ensuring the purchase order process completion in alignment with strategic sourcing strategies and...",
    "posted": "9 hari yang lalu",
    "kind": "tetap"
   },
@@ -4888,18 +4876,16 @@
    "kind": "tetap"
   },
   {
-   "title": "Data Entry",
-   "company": "PT Sinar Jernih Suksesindo",
-   "location": "Yogyakarta",
+   "title": "QRIS Acquisition",
+   "company": "PT. Prima Fajar Cahaya Surya",
+   "location": "Solo",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96305323",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96305323",
+   "url": "https://id.jobstreet.com/id/job/96313841",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96313841",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Perform administrative tasks related to partner accounts, such as credit top-ups, updating partner information, and addressing inquiries.",
+   "summary": "Memberikan edukasi terkait manfaat dan cara penggunaan aplikasi kepada merchant. - Mencapai target penjualan yang telah ditetapkan...",
    "posted": "9 hari yang lalu",
-   "salary": "Rp 3.015.487 – Rp 3.500.000 per month",
-   "salary_min": 3015487,
    "kind": "tetap"
   },
   {
@@ -4913,7 +4899,7 @@
    "sourceName": "Jobstreet",
    "summary": "Bangun karier di perusahaan telekomunikasi terkemuka. Tawaran kompetitif, asuransi kesehatan, dan lingkungan kerja dinamis.",
    "posted": "9 hari yang lalu",
-   "salary": "Rp 2.700.000 – Rp 4.000.000 per month",
+   "salary": "Rp2.700.000 – Rp4.000.000 per month",
    "salary_min": 2700000,
    "kind": "tetap"
   },
@@ -4928,7 +4914,7 @@
    "sourceName": "Jobstreet",
    "summary": "Mengumpulkan data AI secara akurat di berbagai lokasi Yogyakarta untuk mendukung pengembangan teknologi AI.",
    "posted": "9 hari yang lalu",
-   "salary": "Rp 2.827.593 – Rp 2.900.000 per hour",
+   "salary": "Rp2.827.593 – Rp2.900.000 per hour",
    "salary_min": 452414880,
    "kind": "tetap"
   },
@@ -4959,18 +4945,18 @@
    "kind": "tetap"
   },
   {
-   "title": "Sales Software",
-   "company": "Yescom Indonesia",
-   "location": "Semarang",
+   "title": "Data Entry",
+   "company": "PT Sinar Jernih Suksesindo",
+   "location": "Yogyakarta",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96294191",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96294191",
+   "url": "https://id.jobstreet.com/id/job/96305323",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96305323",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "mengembangkan peluang bisnis dan meningkatkan penjualan produk software dengan mencari customer baru serta memahami kebutuhan bisnis customer",
+   "summary": "Perform administrative tasks related to partner accounts, such as credit top-ups, updating partner information, and other account-related activities.",
    "posted": "9 hari yang lalu",
-   "salary": "Rp 3.500.000 – Rp 4.300.000 per month",
-   "salary_min": 3500000,
+   "salary": "Rp3.015.487 – Rp3.500.000 per month",
+   "salary_min": 3015487,
    "kind": "tetap"
   },
   {
@@ -4986,6 +4972,21 @@
    "posted": "9 hari yang lalu",
    "salary": "Rp 5.000.000 – Rp 6.500.000 per month",
    "salary_min": 5000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Sales Software",
+   "company": "Yescom Indonesia",
+   "location": "Semarang",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96294191",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96294191",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "mengembangkan peluang bisnis dan meningkatkan penjualan produk software dengan mencari customer baru serta memahami kebutuhan bisnis customer",
+   "posted": "9 hari yang lalu",
+   "salary": "Rp 3.500.000 – Rp 4.300.000 per month",
+   "salary_min": 3500000,
    "kind": "tetap"
   },
   {
@@ -5190,7 +5191,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96266308",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kandidat yang terpilih akan terlibat langsung dalam pengembangan sistem, data dan otomasi untuk mendukung operasional perusahaan.",
+   "summary": "Kandidat yang terpilih akan terlibat langsung dalam pengembangan sistem, data dan otomasi untuk mendukung pertumbuhan & efisiensi perusahaan",
    "posted": "10 hari yang lalu",
    "kind": "tetap"
   },
@@ -5205,7 +5206,7 @@
    "sourceName": "Jobstreet",
    "summary": "Melakukan instalasi, konfigurasi, dan perawatan komputer, printer, serta perangkat IT lainnya.",
    "posted": "10 hari yang lalu",
-   "salary": "Rp3.320.770 – Rp3.320.800 per month",
+   "salary": "Rp 3.320.770 – Rp 3.320.800 per month",
    "salary_min": 3320770,
    "kind": "tetap"
   },
@@ -5218,7 +5219,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96268767",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mengelola dan memelihara sistem ERP, database, IoT serta mengembangkan otomasi untuk mengembangkan kelancaran operasional pabrik.",
+   "summary": "Mengelola dan memelihara sistem ERP, database, IoT serta mengembangkan otomasi untuk mendukung kelancaran operasional pabrik.",
    "posted": "10 hari yang lalu",
    "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
    "salary_min": 4000000,
@@ -5408,7 +5409,7 @@
    "sourceName": "Jobstreet",
    "summary": "Teknisi wifi fiber optik penempatan kota Palembang",
    "posted": "11 hari yang lalu",
-   "salary": "Rp4.100.000 – Rp4.500.000 per month",
+   "salary": "Rp 4.100.000 – Rp 4.500.000 per month",
    "salary_min": 4100000,
    "kind": "tetap"
   },
@@ -5421,7 +5422,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96245096",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "D3/S1 IT graduate or junior candidate interested in DMS/SFA implementation, with basic testing, troubleshooting, and communication skills.",
+   "summary": "D3/S1 IT graduate or junior candidate interested in DMS/SFA implementation, with basic testing, troubleshooting, and data management skills.",
    "posted": "11 hari yang lalu",
    "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
    "salary_min": 4000000,
@@ -5465,7 +5466,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Menerima customer yang datang dan mengantar customer ketempat duduk - Mencatat orderan customer dan menginfokan orderan ke kitchen untuk di proses...",
-   "posted": "11 hari yang lalu • Segera ditutup",
+   "posted": "11 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -5662,7 +5663,7 @@
    "title": "Staff IT",
    "company": "PT.OTANI",
    "location": "Medan",
-   "category": "Lainnya",
+   "category": "Data",
    "url": "https://id.jobstreet.com/id/job/96224533",
    "sourceUrl": "https://id.jobstreet.com/id/job/96224533",
    "source_name": "Jobstreet",
@@ -5747,7 +5748,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96195138",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Sustain & Growth Company; Good Salary & Benefit Package; Permanent Employee. Architect our ERP system from scratch by fixing operational root causes and bridging end-to-end business workflows with internal developers.",
+   "summary": "Sustain & Growth Company Good Salary & Benefit Package Permanent Employee Architect our ERP system from scratch by fixing operational root causes and bridging end-to-end business workflows with internal developers.",
    "posted": "13 hari yang lalu",
    "kind": "tetap"
   },
@@ -5888,21 +5889,6 @@
    "kind": "tetap"
   },
   {
-   "title": "ISO Management System Staff",
-   "company": "PT. MAHKOTA SUKSES MAKMUR",
-   "location": "Malang",
-   "category": "QA",
-   "url": "https://id.jobstreet.com/id/job/96185985",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96185985",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "We are growing company; We offer challenging career development; We offer a comfortable and family environment; Membantu HRD & QA/QC untuk membuat kebijakan dan prosedur tertentu di perusahaan dan mengimplementasikan Quality Management System di semua lini.",
-   "posted": "14 hari yang lalu",
-   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
-   "salary_min": 5000000,
-   "kind": "tetap"
-  },
-  {
    "title": "Embedded System Programmer",
    "company": "cv.global solusindo",
    "location": "Malang",
@@ -5915,6 +5901,21 @@
    "posted": "14 hari yang lalu",
    "salary": "Rp 1.800.000 – Rp 2.500.000 per month",
    "salary_min": 1800000,
+   "kind": "tetap"
+  },
+  {
+   "title": "ISO Management System Staff",
+   "company": "PT. MAHKOTA SUKSES MAKMUR",
+   "location": "Malang",
+   "category": "QA",
+   "url": "https://id.jobstreet.com/id/job/96185985",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96185985",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "We are growing company We offer challenging career development We offer a comfortable and family environment Membantu HRD & QA/QC untuk membuat kebijakan dan prosedur tertentu di perusahaan dan mengimplementasikan Quality Management System di semua lini.",
+   "posted": "14 hari yang lalu",
+   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
+   "salary_min": 5000000,
    "kind": "tetap"
   },
   {
@@ -6119,19 +6120,6 @@
    "kind": "tetap"
   },
   {
-   "title": "HR Manager (Healthcare Provider) - East Java",
-   "company": "PT Adecco Personnel Indonesia",
-   "location": "Malang",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96133283",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96133283",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Shape healthcare HR strategy. Lead recruitment, compliance & client relationships in dynamic East Java role.",
-   "posted": "17 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Staff IT",
    "company": "PT. Mekabox International",
    "location": "Malang",
@@ -6141,6 +6129,19 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Bergabunglah sebagai IT Staff dan kembangkan kemampuan teknis Anda dalam menangani perangkat komputer, jaringan, dan sistem IT perusahaan.",
+   "posted": "17 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "HR Manager (Healthcare Provider) - East Java",
+   "company": "PT Adecco Personnel Indonesia",
+   "location": "Malang",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96133283",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96133283",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Shape healthcare HR strategy. Lead recruitment, compliance & client relationships in dynamic East Java role.",
    "posted": "17 hari yang lalu",
    "kind": "tetap"
   },
@@ -6265,7 +6266,7 @@
    "sourceName": "Jobstreet",
    "summary": "Mengelola project IT / Telekomunikasi",
    "posted": "18 hari yang lalu",
-   "salary": "Rp7.500.000 – Rp8.000.000 per month",
+   "salary": "Rp 7.500.000 – Rp 8.000.000 per month",
    "salary_min": 7500000,
    "kind": "tetap"
   },
@@ -6278,7 +6279,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96114211",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mengintegrasikan sensor industri dengan Android melalui perangkat keras, firmware, dan desain mekanik yang andal.",
+   "summary": "Mengintegrasikan sensor industri dengan Android melalui perangkat keras, firmware, dan desain mekanik.",
    "posted": "18 hari yang lalu",
    "kind": "tetap"
   },
@@ -6286,14 +6287,14 @@
    "title": "IT Software",
    "company": "Pengiklan Anonim",
    "location": "Medan",
-   "category": "Fullstack",
+   "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96119799",
    "sourceUrl": "https://id.jobstreet.com/id/job/96119799",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Bergabung dan berkembang di bidang IT dengan peran yang menuntut ketelitian, proaktif, dan komitmen.",
    "posted": "18 hari yang lalu",
-   "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
+   "salary": "Rp5.000.000 – Rp6.000.000 per month",
    "salary_min": 5000000,
    "kind": "tetap"
   },
@@ -6387,7 +6388,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96083167",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bertanggung jawab melakukan instalasi, konfigurasi, dan pemeliharaan perangkat CCTV, WiFi, serta sistem jaringan secara langsung di lapangan.",
+   "summary": "Bertanggung jawab melakukan instalasi, konfigurasi, dan pemeliharaan perangkat CCTV, WiFi, serta sistem jaringan di lokasi klien.",
    "posted": "19 hari yang lalu",
    "kind": "tetap"
   },
@@ -6454,7 +6455,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96054559",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Comfortable & Supportive Working Environment • Collaborative & Team-Oriented Culture • Mengelola sistem dan infrastruktur IT perusahaan, memastikan ERP dan IT Inventory berjalan optimal, serta memberikan dukungan dan pendampingan IT",
+   "summary": "Comfortable & Supportive Working Environment; Collaborative & Team-Oriented Culture. Mengelola sistem dan infrastruktur IT perusahaan, memastikan ERP dan IT Inventory berjalan optimal, serta memberikan dukungan dan pendampingan IT",
    "posted": "20 hari yang lalu",
    "kind": "tetap"
   },
@@ -6512,7 +6513,7 @@
    "sourceName": "Jobstreet",
    "summary": "Menjaga infrastruktur, keamanan, dukungan IT, dan sistem ERP untuk mendukung operasional perusahaan.",
    "posted": "22 hari yang lalu",
-   "salary": "Rp 6.000.000 – Rp 7.200.000 per month",
+   "salary": "Rp6.000.000 – Rp7.200.000 per month",
    "salary_min": 6000000,
    "kind": "tetap"
   },
@@ -6610,7 +6611,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Responsible for providing technical support to customers regarding fish feed products.",
-   "posted": "23 hari yang lalu • Segera ditutup",
+   "posted": "23 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -6679,7 +6680,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "-",
-   "posted": "25 hari yang lalu",
+   "posted": "25 hari yang lalu • Segera ditutup",
    "kind": "tetap"
   },
   {
@@ -6692,8 +6693,8 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Perform WiFi network installation and activation",
-   "posted": "25 hari yang lalu",
-   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
+   "posted": "25 hari yang lalu • Segera ditutup",
+   "salary": "Rp5.000.000 – Rp7.000.000 per month",
    "salary_min": 5000000,
    "kind": "tetap"
   },
@@ -6707,7 +6708,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Instalasi dan konfigurasi jaringan (Wireless, Fiber Optic, LAN, Router, Switch)",
-   "posted": "25 hari yang lalu • Segera ditutup",
+   "posted": "25 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -6735,7 +6736,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Melakukan instalasi dan maintenance perangkat GPS Tracker (IntelliTrac) beserta perangkat pendukung lainnya",
-   "posted": "26 hari yang lalu • Segera ditutup",
+   "posted": "26 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -6761,7 +6762,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Semua proses rekrutmen di PT. Inkasa Jaya Aluminium TANPA ADA PUNGUTAN APAPUN.",
-   "posted": "26 hari yang lalu • Segera ditutup",
+   "posted": "26 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -6814,8 +6815,8 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95917709",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Drive Modern Trade growth in East Java for a fast-growing FMCG brand. Win new retail accounts, close deals, and build lasting partnerships.",
-   "posted": "27 hari yang lalu • Segera ditutup",
+   "summary": "Drive Modern Trade growth in East Java for a fast-growing FMCG brand. Win new retail accounts, close deals, and expand distribution.",
+   "posted": "27 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -7007,7 +7008,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95472679",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process.",
+   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process. Please report to us immediately, if you are...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7020,8 +7021,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/94714329",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "We are looking for a capable resource to coordinate ranging from simple activities to more complex projects, to ensure smooth day-to-day operations.",
+   "summary": "We are looking for a capable resource to coordinate ranging from simple activities to more complex plans. This role will provide onsite/ on-call...",
    "posted": "30+ hari yang lalu",
+   "work_type": "onsite",
    "kind": "tetap"
   },
   {
@@ -7033,7 +7035,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/93583746",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Sebagai seorang Service Engineer, Anda akan menjalankan proses after sales service (mulai dari instalasi, training, service, hingga maintenance) di cabang.",
+   "summary": "Sebagai seorang Service Engineer, Anda akan menjalankan proses after sales service (mulai dari instalasi hingga maintenance) terhadap peralatan...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7046,7 +7048,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/93846783",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Is a technical who responsible do job on support in the technical side, such as survey, presentation, design solution, installation, training, and maintenance.",
+   "summary": "Is a technical who responsible do job on support in the technical side, such as survey, presentation, design, sizing, troubleshooting, project...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7059,7 +7061,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95622293",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process. Please report to us immediately, if you are...",
+   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process.",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7072,7 +7074,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96097616",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Sebagai IT Supervisor, Anda bertanggung jawab dalam merancang, mengembangkan, dan mengawasi pengelolaan sistem aplikasi internal perusahaan...",
+   "summary": "Sebagai IT Supervisor, Anda bertanggung jawab dalam merancang, mengembangkan, dan mengawasi pengelolaan sistem teknologi informasi perusahaan agar berjalan optimal.",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7085,7 +7087,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96126670",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Sedang menempuh pendidikan atau freshgraduate dari D4/S1 Teknik Informatika / Sistem Informasi / Teknologi Informasi. Memahami dasar-dasar...",
+   "summary": "Sedang menempuh pendidikan atau freshgraduate dari D4/S1 Teknik Informatika / Sistem Informasi / Teknik Komputer / Multimedia / Ilmu Komunikasi",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7098,7 +7100,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/93882948",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Find and managing customer / end user, selling IT hardware products and Solution for Project & Distribution division in Medan & Sumatera Area....",
+   "summary": "Find and managing customer / end user, selling IT hardware products and Solution for Project & Distribution",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -7177,7 +7179,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process. Please report to us immediately, if you are...",
-   "posted": "30+ hari yang lalu",
+   "posted": "30+ hari yang lalu • Segera ditutup",
    "kind": "tetap"
   },
   {
@@ -7658,7 +7660,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "16 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 8.000.000 – Rp 9.000.000 per month",
    "salary_min": 8000000,
@@ -9304,6 +9306,19 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan Software Developer di Microvac Indonesia, | Glints",
+   "company": null,
+   "location": "Jakarta",
+   "category": "Backend",
+   "url": "https://glints.com/id/opportunities/jobs/software-developer/c9d6526c-0211-49f6-9469-e2e6cbf373d1",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/software-developer/c9d6526c-0211-49f6-9469-e2e6cbf373d1",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "IT Programmer / Fullstack Developer (.NET + Angular) PT Microvac Indonesia Lokasi: Jakarta / Hybrid Tipe: Full-time Level: Mid-level Estimasi pengalaman: 2+ tahun Tentang Pekerjaan Kami mencari IT Programmer / Fullstack Developer untuk bergabung dalam pengembangan sistem perizina",
+   "work_type": "hybrid",
    "kind": "tetap"
   }
  ]
