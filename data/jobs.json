@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14T18:37:55.183436Z",
+ "fetchedAt": "2026-12-14T19:28:26.603497Z",
  "jobs": [
   {
    "title": "Lowongan Kerja Rmc Manager Mining Technology Autonomous Solutions Balikpapan",
@@ -659,6 +659,20 @@
    "posted": "3 jam yang lalu",
    "salary": "Rp4.000.000 – Rp6.000.000 per month",
    "salary_min": 4000000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Instrument Supervisor / DCS Engineer",
+   "company": "PT Tracon Industri",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96468772",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96468772",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Coordinate DCS modification activities, including instrument tagging, HMI configuration, and faceplate development. Supervise PRM and ISAE...",
+   "posted": "3 jam yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -3681,7 +3695,6 @@
    "posted": "2 hari yang lalu",
    "salary": "Rp 17.000.000 – Rp 20.000.000 per month",
    "salary_min": 17000000,
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -8902,7 +8915,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "8 jam yang lalu",
+   "posted": "9 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -8930,7 +8943,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "11 jam yang lalu",
+   "posted": "12 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 10.500.000 – Rp 11.500.000 per month",
    "salary_min": 10500000,
@@ -8962,7 +8975,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "13 jam yang lalu",
+   "posted": "14 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -8992,7 +9005,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "16 jam yang lalu",
+   "posted": "17 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.000.000 per month",
    "salary_min": 3000000,
@@ -10502,6 +10515,42 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan Staff IT Programmer di Delifru Flavour Expert, Gresik | Glints",
+   "company": null,
+   "location": "Gresik",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja Staff IT Programmer di Delifru Flavour Expert. Pengalaman 1 - 3 tahun. Contract, penempatan di Gresik .",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan IT Web Developer di Samingun Clean, Jakarta Selatan | Glints",
+   "company": null,
+   "location": "Jakarta",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja IT Web Developer di Samingun Clean. Pengalaman 3 - 5 tahun. Full time, penempatan di Jakarta Selatan.",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan IT Developer di Kinarya Alihdaya Mandiri - Branch Batam, Medan ...",
+   "company": null,
+   "location": "Batam",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/it-developer/c022725f-1f82-43c7-a3fe-5e1cbd711d23",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-developer/c022725f-1f82-43c7-a3fe-5e1cbd711d23",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja IT Developer di Kinarya Alihdaya Mandiri - Branch Batam . Pengalaman 1 - 3 tahun. Full time, penempatan di Medan .",
    "kind": "tetap"
   }
  ]
