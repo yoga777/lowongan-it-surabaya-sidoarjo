@@ -1,6 +1,22 @@
 {
- "fetchedAt": "2026-12-15T07:25:35.458240Z",
+ "fetchedAt": "2026-12-15T08:30:52.880548Z",
  "jobs": [
+  {
+   "title": "IT Support",
+   "company": "Pengiklan Anonim",
+   "location": "Denpasar",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96266766",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96266766",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Responsible for maintaining the company's computer systems and networks, resolving technical issues, and providing technical support.",
+   "posted": "2 menit yang lalu",
+   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
+   "salary_min": 4000000,
+   "description": "",
+   "kind": "tetap"
+  },
   {
    "title": "Relationship Manager - Central Java - WFO (ID: 713194)",
    "company": "PT PERSOL RECRUITMENT INDONESIA",
@@ -119,6 +135,22 @@
    "posted": "2 jam yang lalu",
    "salary": "Rp 3.200.000 – Rp 4.200.000 per month",
    "salary_min": 3200000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Manager",
+   "company": "PT. Paradigm Divitae Nusantara",
+   "location": "Denpasar",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96481900",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96481900",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Lead IT operations & digital transformation. Manage teams, strategy & infrastructure in growing tech company.",
+   "posted": "2 jam yang lalu",
+   "salary": "Rp 10.000.000 – Rp 11.000.000 per month",
+   "salary_min": 10000000,
    "description": "",
    "kind": "tetap"
   },
@@ -3237,6 +3269,20 @@
    "kind": "tetap"
   },
   {
+   "title": "Teknisi Handphone & Laptop",
+   "company": "Sitcomasia Group",
+   "location": "Denpasar",
+   "category": "Mobile",
+   "url": "https://id.jobstreet.com/id/job/96486547",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96486547",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "- Pengalaman minimal 1 tahun sebagai teknisi Handphone & Laptop (lebih disukai menguasai iOS) - Memahami kerusakan hardware & software - Mampu...",
+   "posted": "1 hari yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
    "title": "IT Programmer / Software Developer (Penempatan Batam)",
    "company": "PT Yafindo Global Investama",
    "location": "Batam",
@@ -3653,7 +3699,6 @@
    "sourceName": "Jobstreet",
    "summary": "This role supports EMT and laboratory projects through accurate sample collection, field data documentation, equipment handling.",
    "posted": "2 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3667,7 +3712,6 @@
    "sourceName": "Jobstreet",
    "summary": "Mengidentifikasi dan melaporkan aktivitas mencurigakan, pelanggaran, atau potensi ancaman keamanan",
    "posted": "2 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3681,7 +3725,6 @@
    "sourceName": "Jobstreet",
    "summary": "Performance Marketing skilled in paid media strategy, data analysis, and multi-platform campaign optimization.",
    "posted": "2 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -9142,6 +9185,20 @@
    "kind": "tetap"
   },
   {
+   "title": "Project Engineer",
+   "company": "PT Megaroyal IT Comindo",
+   "location": "Jakarta",
+   "category": "Lainnya",
+   "url": "https://glints.com/id/opportunities/jobs/project-engineer/271b9224-9164-4e73-a312-42d7a1258454",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/project-engineer/271b9224-9164-4e73-a312-42d7a1258454",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "",
+   "posted": "5 hari yang lalu",
+   "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
    "title": "Data Analyst Officer",
    "company": "Vidio",
    "location": "Jakarta",
@@ -9151,7 +9208,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "16 menit yang lalu",
+   "posted": "1 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -9181,7 +9238,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.000.000 – Rp 3.400.000 per month",
    "salary_min": 3000000,
@@ -9213,7 +9270,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "4 jam yang lalu",
+   "posted": "5 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -9241,7 +9298,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "21 jam yang lalu",
+   "posted": "22 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -9588,22 +9645,6 @@
    "kind": "tetap"
   },
   {
-   "title": "WELLNESSS PROGRAMMER (Front Office) PRIA - JAKARTA",
-   "company": "Gaya SPA Wellness",
-   "location": "Jakarta",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/wellnesss-programmer-front-office-pria-jakarta/cb36e0e1-156c-4dc5-aa9f-2c31fbae0ba0",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/wellnesss-programmer-front-office-pria-jakarta/cb36e0e1-156c-4dc5-aa9f-2c31fbae0ba0",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "6 hari yang lalu",
-   "work_type": "onsite",
-   "salary": "Rp 3.600.000 – Rp 5.400.000 per month",
-   "salary_min": 3600000,
-   "kind": "tetap"
-  },
-  {
    "title": "Data Scientist (Model Monitoring)",
    "company": "Akulaku Group",
    "location": "Jakarta",
@@ -9613,21 +9654,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "6 hari yang lalu",
-   "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Drafter Engineer",
-   "company": "CV Takino",
-   "location": "Jakarta",
-   "category": "Lainnya",
-   "url": "https://glints.com/id/opportunities/jobs/drafter-engineer/0dbfa7fd-aabd-4f2d-b502-10bd57ebaf6b",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/drafter-engineer/0dbfa7fd-aabd-4f2d-b502-10bd57ebaf6b",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "12 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -9717,7 +9744,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "7 hari yang lalu",
+   "posted": "8 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -9777,7 +9804,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "10 hari yang lalu",
+   "posted": "11 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 2.700.000 – Rp 3.015.000 per month",
    "salary_min": 2700000,
@@ -10087,7 +10114,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "19 hari yang lalu",
+   "posted": "20 hari yang lalu",
    "work_type": "hybrid",
    "salary": "Rp 2.000.000 – Rp 3.000.000 per month",
    "salary_min": 2000000,
@@ -10147,7 +10174,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -10855,30 +10882,6 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan IT Web Developer di Samingun Clean, Jakarta Selatan | Glints",
-   "company": null,
-   "location": "Jakarta",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "Lowongan kerja IT Web Developer di Samingun Clean. Pengalaman 3 - 5 tahun. Full time, penempatan di Jakarta Selatan.",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan IT Developer di Kinarya Alihdaya Mandiri - Branch Batam, Medan ...",
-   "company": null,
-   "location": "Batam",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/it-developer/c022725f-1f82-43c7-a3fe-5e1cbd711d23",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-developer/c022725f-1f82-43c7-a3fe-5e1cbd711d23",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "Lowongan kerja IT Developer di Kinarya Alihdaya Mandiri - Branch Batam . Pengalaman 1 - 3 tahun. Full time, penempatan di Medan .",
    "kind": "tetap"
   }
  ]
