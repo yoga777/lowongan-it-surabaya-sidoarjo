@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T13:09:06.183661Z",
+ "fetchedAt": "2026-12-15T13:55:23.824905Z",
  "jobs": [
   {
    "title": "IT Support",
@@ -28,6 +28,22 @@
    "sourceName": "Jobstreet",
    "summary": "Responsible to promote and drive Applicant Engineer for Surabaya/Jakarta and the other areas Indonesia.",
    "posted": "5 menit yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Coding & Robotics Teacher",
+   "company": "Educourse.id",
+   "location": "Pekanbaru",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96490803",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96490803",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Job Descriptions Mengajar sesuai kurikulum dan panduan pembelajaran dan Membimbing siswa dalam perakitan robot, pemrograman, dan penggunaan sensor",
+   "posted": "17 menit yang lalu",
+   "salary": "Rp 65.000 – Rp 85.000 per hour",
+   "salary_min": 10400000,
    "description": "",
    "kind": "tetap"
   },
@@ -72,6 +88,20 @@
    "sourceName": "Jobstreet",
    "summary": "Turn your Accounting knowledge into an ERP consulting career through structured training, mentorship, and hands-on project experience.",
    "posted": "52 menit yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "ASSISTANT TRACTION & INFRASTRUCTURE",
+   "company": "Pengiklan Anonim",
+   "location": "Manado",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96490419",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96490419",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Oversee fleet, infrastructure, and irrigation operations across plantation sites in North and Central Sulawesi.",
+   "posted": "1 jam yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -307,6 +337,20 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Bertanggung jawab memimpin & mengelola seluruh siklus proyek pengembangan properti, mulai dari persiapan lahan serah terima bangunan kepada konsumen.",
+   "posted": "3 jam yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Support (Batam Plant)",
+   "company": "PT. Cemindo Gemilang, Tbk",
+   "location": "Batam",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96489283",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96489283",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Able to configure and maintain office support devices",
    "posted": "3 jam yang lalu",
    "description": "",
    "kind": "tetap"
@@ -1535,6 +1579,20 @@
    "posted": "8 jam yang lalu",
    "salary": "Rp 6.500.000 – Rp 8.500.000 per month",
    "salary_min": 6500000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Specialist",
+   "company": "Techconnect.id",
+   "location": "Makassar",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96490877",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96490877",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Operate, monitor, and optimize IT infrastructure, networks, and applications supporting head office and operational activities.",
+   "posted": "9 jam yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -3577,6 +3635,20 @@
    "kind": "tetap"
   },
   {
+   "title": "Teknisi Handphone & Laptop",
+   "company": "Sitcomasia Group",
+   "location": "Denpasar",
+   "category": "Mobile",
+   "url": "https://id.jobstreet.com/id/job/96486547",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96486547",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "- Pengalaman minimal 1 tahun sebagai teknisi Handphone & Laptop (lebih disukai menguasai iOS) - Memahami kerusakan hardware & software - Mampu...",
+   "posted": "1 hari yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
    "title": "Freelance Teknisi EDC Area Klungkung - Bali",
    "company": "PT. Qualita Indonesia",
    "location": "Denpasar",
@@ -3629,21 +3701,6 @@
    "sourceName": "Jobstreet",
    "summary": "Sets up and runs the clinic system (HIS and RME), the network and user access, so the RME test passes before the clinic licence field verification.",
    "posted": "1 hari yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "Teknisi Handphone & Laptop",
-   "company": "Sitcomasia Group",
-   "location": "Denpasar",
-   "category": "Mobile",
-   "url": "https://id.jobstreet.com/id/job/96486547",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96486547",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "- Pengalaman minimal 1 tahun sebagai teknisi Handphone & Laptop (lebih disukai menguasai iOS) - Memahami kerusakan hardware & software - Mampu...",
-   "posted": "1 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3657,7 +3714,6 @@
    "sourceName": "Jobstreet",
    "summary": "Dampak Skala Nasional Eksplorasi Integrasi Sistem End-to-End Ownership Mengembangkan aplikasi, mengintegrasikan sistem, dan memberi dukungan teknis untuk operasional perusahaan.",
    "posted": "1 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3671,7 +3727,6 @@
    "sourceName": "Jobstreet",
    "summary": "You will work closely with business leaders, IT teams, and cross-functional departments to identify AI opportunities, develop and implement...",
    "posted": "1 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3685,7 +3740,6 @@
    "sourceName": "Jobstreet",
    "summary": "As an IT Staff – AI Development, you will play an important role in developing and maintaining internal applications, assisting with system...",
    "posted": "1 hari yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -7034,92 +7088,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Security (Domisili wajib Bali)",
-   "company": "The Keranjang",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96292445",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96292445",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Menjaga keamanan aset, fasilitas, dan personel. Melakukan patroli, memantau CCTV, memeriksa tamu, serta merespons cepat situasi darurat.",
-   "posted": "10 hari yang lalu",
-   "salary": "Rp 2.800.000 – Rp 3.100.000 per month",
-   "salary_min": 2800000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Marketing - Software HRIS (Freelance)",
-   "company": "PT Media Inovasi Indonesia",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96293761",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96293761",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Melakukan promosi, presentasi, dan penjualan software HRIS, membangun relasi klien baru dan existing serta mencapai target penjualan.",
-   "posted": "10 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Engineering & Maintenance Manager",
-   "company": "Yayasan Sungai Watch Indonesia",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96302652",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96302652",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Understanding technical challenges firsthand, and providing practical engineering solutions to support sustainable operations across Bali.",
-   "posted": "10 hari yang lalu",
-   "salary": "Rp16.000.000 – Rp22.000.000 per month",
-   "salary_min": 16000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Teknisi Jaringan Wifi (Network Engineer) - Area Bali",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Denpasar",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96305953",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96305953",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Memberikan solusi teknis dan dukungan layanan terbaik bagi pelanggan di seluruh area Bali.",
-   "posted": "10 hari yang lalu",
-   "salary": "Rp 3.200.000 – Rp 4.000.000 per month",
-   "salary_min": 3200000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan Kerja IT Support Intern",
-   "company": "PT Sentrya Teknologi Putrawan",
-   "location": "Denpasar",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96310053",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96310053",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja IT Support Intern Denpasar Desember 2026 di PT Sentrya Teknologi Putrawan. Selamat Sore untuk sobat yang sedang berburu...",
-   "posted": "10 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Technical Support",
-   "company": "CV. JAVA VISUAL",
-   "location": "Denpasar",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96312919",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96312919",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Menangani instalasi, perawatan, perbaikan, dan dukungan teknis perangkat komputer serta audio visual.",
-   "posted": "10 hari yang lalu",
-   "salary": "Rp 2.333.333 – Rp 3.000.000 per month",
-   "salary_min": 2333333,
-   "kind": "tetap"
-  },
-  {
    "title": "Operational Monitoring & Data Compliance Analyst",
    "company": "Pengiklan Anonim",
    "location": "Denpasar",
@@ -9571,15 +9539,15 @@
    "kind": "tetap"
   },
   {
-   "title": "Lowongan Kerja Technical Support",
-   "company": "PT Asuransi Bintang, Tbk",
+   "title": "IT Specialist",
+   "company": "PT Stars Global Resources Indonesia",
    "location": "Manado",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/95031180",
-   "sourceUrl": "https://id.jobstreet.com/id/job/95031180",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/93551552",
+   "sourceUrl": "https://id.jobstreet.com/id/job/93551552",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja Technical Support Manado Oktober 2026 di Asuransi Bintang. Salam Sejahtera untuk para pencari kerja. Ada informasi...",
+   "summary": "Melakukan perencanaan kebutuhan perangkat IT, pengelolaan inventaris aset, serta memastikan penggunaan aset secara optimal.",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -9607,7 +9575,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "5 jam yang lalu",
+   "posted": "6 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -9669,7 +9637,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "9 jam yang lalu",
+   "posted": "10 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11281,6 +11249,43 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan Staff IT Sidoarjo di Penerbit Erlangga Surabaya, | Glints",
+   "company": null,
+   "location": "Sidoarjo",
+   "category": "Lainnya",
+   "url": "https://glints.com/id/opportunities/jobs/staff-it-sidoarjo/df593c06-61c8-4c3f-9439-180bc825e3f3",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/staff-it-sidoarjo/df593c06-61c8-4c3f-9439-180bc825e3f3",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja Staff IT Sidoarjo di Penerbit Erlangga Surabaya . Pengalaman 1 - 3 tahun. Full time, penempatan di .",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan Full Stack Developer - OnSite Surabaya di Cranium.id ... - Glints",
+   "company": null,
+   "location": "Surabaya",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/full-stack-developer-onsite-surabaya/98382799-cf3f-41d6-9877-a2e4069bd297",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/full-stack-developer-onsite-surabaya/98382799-cf3f-41d6-9877-a2e4069bd297",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja Full Stack Developer - OnSite Surabaya di Cranium.id. Pengalaman 3 - 5 tahun. Full time, penempatan di .",
+   "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan IT Web Developer di Samingun Clean, Jakarta Selatan | Glints",
+   "company": null,
+   "location": "Jakarta",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja IT Web Developer di Samingun Clean. Pengalaman 3 - 5 tahun. Full time, penempatan di Jakarta Selatan.",
    "kind": "tetap"
   }
  ]
