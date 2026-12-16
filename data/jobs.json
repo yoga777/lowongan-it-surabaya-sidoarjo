@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T01:37:36.550108Z",
+ "fetchedAt": "2026-12-16T02:37:36.450461Z",
  "jobs": [
   {
    "title": "IT (Fulltime Jakarta)",
@@ -4213,22 +4213,6 @@
    "kind": "tetap"
   },
   {
-   "title": "(REMOTE) Digital Marketing Assistant",
-   "company": "COR Consultancy Indonesia",
-   "location": "Palembang",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96466170",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96466170",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "We are seeking a creative and results-driven Digital Marketing Executive to develop content that att",
-   "posted": "1 hari yang lalu",
-   "work_type": "remote",
-   "salary": "Rp4.000.000 – Rp5.000.000 per month",
-   "salary_min": 4000000,
-   "kind": "tetap"
-  },
-  {
    "title": "IT Head – AI Development",
    "company": "Thamrin Group",
    "location": "Palembang",
@@ -4578,6 +4562,34 @@
    "kind": "tetap"
   },
   {
+   "title": "Odoo Developer",
+   "company": "PT. CAVE SUMBER BERKAT 3",
+   "location": "Bandung",
+   "category": "Backend",
+   "url": "https://id.jobstreet.com/id/job/96461909",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96461909",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Take over & rapikan modul custom dari vendor lama - Develop modul baru, bug fixing, dan integrasi API - Optimasi performance & manage server Odoo",
+   "posted": "1 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Engineering Design",
+   "company": "PT. Coppal Utama Indomelt",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96466486",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96466486",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Mengembangkan desain teknis manufaktur, assembly, dan pengecoran logam untuk memastikan kelayakan produksi.",
+   "posted": "1 hari yang lalu",
+   "salary": "Rp 3.500.000 – Rp 5.000.000 per month",
+   "salary_min": 3500000,
+   "kind": "tetap"
+  },
+  {
    "title": "Senior Tech Lead",
    "company": "Pengiklan Anonim",
    "location": "Jakarta",
@@ -4685,34 +4697,6 @@
    "posted": "1 hari yang lalu",
    "salary": "Rp3.700.000 – Rp4.100.000 per month",
    "salary_min": 3700000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Odoo Developer",
-   "company": "PT. CAVE SUMBER BERKAT 3",
-   "location": "Bandung",
-   "category": "Backend",
-   "url": "https://id.jobstreet.com/id/job/96461909",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96461909",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Take over & rapikan modul custom dari vendor lama - Develop modul baru, bug fixing, dan integrasi API - Optimasi performance & manage server Odoo",
-   "posted": "1 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Engineering Design",
-   "company": "PT. Coppal Utama Indomelt",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96466486",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96466486",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Mengembangkan desain teknis manufaktur, assembly, dan pengecoran logam untuk memastikan kelayakan produksi.",
-   "posted": "1 hari yang lalu",
-   "salary": "Rp 3.500.000 – Rp 5.000.000 per month",
-   "salary_min": 3500000,
    "kind": "tetap"
   },
   {
@@ -5936,6 +5920,32 @@
    "kind": "tetap"
   },
   {
+   "title": "Lead Engineer (Chassis)",
+   "company": "PT Vinfast Automobile Indonesia",
+   "location": "Cimahi",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96426742",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96426742",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Drive chassis engineering, issue resolution, validation, and continuous improvement across automotive vehicle programmes.",
+   "posted": "4 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Staff IT",
+   "company": "CV. Maju Jaya",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96427962",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96427962",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Kami sedang mencari Staff IT yang bertanggung jawab dalam memastikan sistem, perangkat, jaringan, dan kebutuhan teknologi informasi perusahaan.",
+   "posted": "4 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Technical Engineer Kimia",
    "company": "PT Metindo Perkasa",
    "location": "Batam",
@@ -5992,6 +6002,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Senior System Engineer (Managed Service Level 1 - Senior)",
+   "company": "PT Indo Online Mitra Usaha (Vox Asia)",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96428869",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96428869",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Global Company (Base in Belgium) Private Insurance Collaborative Work Culture This position will work daily with European Team, and to assist European client. Find us more: www.voxteneo.com",
+   "posted": "4 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Staff Engineering",
    "company": "PT Mallesso Investama Abadi",
    "location": "Bandung",
@@ -6004,45 +6027,6 @@
    "posted": "4 hari yang lalu",
    "salary": "Rp 3.500.000 – Rp 4.000.000 per month",
    "salary_min": 3500000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Lead Engineer (Chassis)",
-   "company": "PT Vinfast Automobile Indonesia",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96426742",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96426742",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Drive chassis engineering, issue resolution, validation, and continuous improvement across automotive vehicle programmes.",
-   "posted": "4 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Staff IT",
-   "company": "CV. Maju Jaya",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96427962",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96427962",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Kami sedang mencari Staff IT yang bertanggung jawab dalam memastikan sistem, perangkat, jaringan, dan kebutuhan teknologi informasi perusahaan.",
-   "posted": "4 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior System Engineer (Managed Service Level 1 - Senior)",
-   "company": "PT Indo Online Mitra Usaha (Vox Asia)",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96428869",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96428869",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Global Company (Base in Belgium) Private Insurance Collaborative Work Culture This position will work daily with European Team, and to assist European client. Find us more: www.voxteneo.com",
-   "posted": "4 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -6551,21 +6535,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Head of Transformation PMO (PMO Lead)",
-   "company": "PT. Metrocomjaddi Technology",
-   "location": "Semarang",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96377254",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96377254",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Lead group-wide transformation across ERP, integration, data and infrastructure programs.",
-   "posted": "6 hari yang lalu",
-   "salary": "Rp 15.000.000 – Rp 20.000.000 per month",
-   "salary_min": 15000000,
-   "kind": "tetap"
-  },
-  {
    "title": "IT SUPPORT",
    "company": "PT PP London Sumatra Indonesia.Tbk",
    "location": "Samarinda",
@@ -7016,21 +6985,6 @@
    "posted": "6 hari yang lalu",
    "salary": "Rp 4.500.000 – Rp 5.500.000 per month",
    "salary_min": 4500000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Admin Data",
-   "company": "PT BERKAH BAROKAH BERSAMA IBU",
-   "location": "Yogyakarta",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96360937",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96360937",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Mengolah dan menganalisis data besar secara akurat hingga menjadi laporan real time.",
-   "posted": "7 hari yang lalu",
-   "salary": "Rp 2.500.000 – Rp 2.800.000 per month",
-   "salary_min": 2500000,
    "kind": "tetap"
   },
   {
@@ -8940,6 +8894,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Mechatronics Engineer",
+   "company": "Pengiklan Anonim",
+   "location": "Medan",
+   "category": "Mobile",
+   "url": "https://id.jobstreet.com/id/job/96114211",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96114211",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Mengintegrasikan sensor industri dengan Android melalui perangkat keras, firmware, dan desain mekani",
+   "posted": "20 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "IT Software",
    "company": "Pengiklan Anonim",
    "location": "Medan",
@@ -8952,19 +8919,6 @@
    "posted": "20 hari yang lalu",
    "salary": "Rp5.000.000 – Rp6.000.000 per month",
    "salary_min": 5000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Mechatronics Engineer",
-   "company": "Pengiklan Anonim",
-   "location": "Medan",
-   "category": "Mobile",
-   "url": "https://id.jobstreet.com/id/job/96114211",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96114211",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Mengintegrasikan sensor industri dengan Android melalui perangkat keras, firmware, dan desain mekani",
-   "posted": "20 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -9161,19 +9115,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Web & Android Developer",
-   "company": "Pengiklan Anonim",
-   "location": "Medan",
-   "category": "Data",
-   "url": "https://id.jobstreet.com/id/job/96033840",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96033840",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Build and scale web and Android products across frontend, backend, databases, and mobile experiences",
-   "posted": "24 hari yang lalu • Segera ditutup",
-   "kind": "tetap"
-  },
-  {
    "title": "Staff IT & ERP",
    "company": "PT Anugerah Langkat Makmur",
    "location": "Medan",
@@ -9186,6 +9127,19 @@
    "posted": "24 hari yang lalu • Segera ditutup",
    "salary": "Rp6.000.000 – Rp7.200.000 per month",
    "salary_min": 6000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Web & Android Developer",
+   "company": "Pengiklan Anonim",
+   "location": "Medan",
+   "category": "Data",
+   "url": "https://id.jobstreet.com/id/job/96033840",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96033840",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Build and scale web and Android products across frontend, backend, databases, and mobile experiences",
+   "posted": "24 hari yang lalu • Segera ditutup",
    "kind": "tetap"
   },
   {
@@ -9314,6 +9268,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Web Developer Casual",
+   "company": "PT Solusi Nusantara",
+   "location": "Medan",
+   "category": "Fullstack",
+   "url": "https://id.jobstreet.com/id/job/95963957",
+   "sourceUrl": "https://id.jobstreet.com/id/job/95963957",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "-",
+   "posted": "27 hari yang lalu • Segera ditutup",
+   "kind": "tetap"
+  },
+  {
    "title": "ACCESS ENGINEER",
    "company": "PT KITA BANTU INDONESIA",
    "location": "Medan",
@@ -9326,19 +9293,6 @@
    "posted": "27 hari yang lalu • Segera ditutup",
    "salary": "Rp5.000.000 – Rp7.000.000 per month",
    "salary_min": 5000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Web Developer Casual",
-   "company": "PT Solusi Nusantara",
-   "location": "Medan",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/95963957",
-   "sourceUrl": "https://id.jobstreet.com/id/job/95963957",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "-",
-   "posted": "27 hari yang lalu • Segera ditutup",
    "kind": "tetap"
   },
   {
@@ -9357,19 +9311,6 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Support Staff",
-   "company": "Thamrin Group",
-   "location": "Palembang",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96074613",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96074613",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Sebagai IT Support Staff, Anda akan berperan dalam mendukung kelancaran operasional teknologi inform",
-   "posted": "28 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "TEKNISI GPS (Area Palembang)",
    "company": "PT Intimap",
    "location": "Palembang",
@@ -9380,6 +9321,19 @@
    "sourceName": "Jobstreet",
    "summary": "Melakukan instalasi dan maintenance perangkat GPS Tracker (IntelliTrac) beserta perangkat pendukung",
    "posted": "28 hari yang lalu • Segera ditutup",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Support Staff",
+   "company": "Thamrin Group",
+   "location": "Palembang",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96074613",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96074613",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Sebagai IT Support Staff, Anda akan berperan dalam mendukung kelancaran operasional teknologi inform",
+   "posted": "28 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -9927,19 +9881,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Presales & Technical Consultant for Radio Trunking (HT) / Digital Mobile Radio",
-   "company": "PT Harrisma Informatika Jaya",
-   "location": "Kediri",
-   "category": "Mobile",
-   "url": "https://id.jobstreet.com/id/job/93846783",
-   "sourceUrl": "https://id.jobstreet.com/id/job/93846783",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Is a technical who responsible do job on support in the technical side, such as survey, presentation, design, sizing, troubleshooting, project...",
-   "posted": "30+ hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Lowongan Kerja IT Officer",
    "company": "PT Primahotel Manajemen Indonesia",
    "location": "Makassar",
@@ -10005,16 +9946,16 @@
    "kind": "tetap"
   },
   {
-   "title": "KKM Chief Engineer (ATT III - Management Level)",
-   "company": "PT Trans Logistik Perkasa",
+   "title": "IT Operational",
+   "company": "PT Jaya Wira Manggala",
    "location": "Palembang",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/95415798",
-   "sourceUrl": "https://id.jobstreet.com/id/job/95415798",
+   "url": "https://id.jobstreet.com/id/job/96096381",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96096381",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process.",
-   "posted": "30+ hari yang lalu • Segera ditutup",
+   "summary": "Kami membuka kesempatan bagi anda untuk turut bergabung bersama. Kami secara terus-menerus melakukan",
+   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -10031,16 +9972,16 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Operational",
-   "company": "PT Jaya Wira Manggala",
+   "title": "KKM Chief Engineer (ATT III - Management Level)",
+   "company": "PT Trans Logistik Perkasa",
    "location": "Palembang",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96096381",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96096381",
+   "url": "https://id.jobstreet.com/id/job/95415798",
+   "sourceUrl": "https://id.jobstreet.com/id/job/95415798",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kami membuka kesempatan bagi anda untuk turut bergabung bersama. Kami secara terus-menerus melakukan",
-   "posted": "30+ hari yang lalu",
+   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process.",
+   "posted": "30+ hari yang lalu • Segera ditutup",
    "kind": "tetap"
   },
   {
@@ -10158,7 +10099,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "18 jam yang lalu",
+   "posted": "19 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -10172,7 +10113,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.500.000 – Rp 4.500.000 per month",
    "salary_min": 3500000,
@@ -10188,7 +10129,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "19 jam yang lalu",
+   "posted": "20 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.000.000 – Rp 3.400.000 per month",
    "salary_min": 3000000,
@@ -10220,7 +10161,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "22 jam yang lalu",
+   "posted": "23 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -10329,22 +10270,6 @@
    "kind": "tetap"
   },
   {
-   "title": "DotNet Programmer",
-   "company": "PT Nextgen Inovasi Indonesia",
-   "location": "Jakarta",
-   "category": "Backend",
-   "url": "https://glints.com/id/opportunities/jobs/dotnet-programmer/11b02b88-da03-4078-a184-6614e90813f9",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/dotnet-programmer/11b02b88-da03-4078-a184-6614e90813f9",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "2 hari yang lalu",
-   "work_type": "onsite",
-   "salary": "Rp 8.000.000 – Rp 9.000.000 per month",
-   "salary_min": 8000000,
-   "kind": "tetap"
-  },
-  {
    "title": "MEP Engineer Freelance - Surabaya",
    "company": "Inspeksi Rumah Indonesia",
    "location": "Surabaya",
@@ -10430,7 +10355,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "4 hari yang lalu",
+   "posted": "5 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.000.000 – Rp 3.100.000 per month",
    "salary_min": 3000000,
@@ -10504,7 +10429,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -10518,7 +10443,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -10532,7 +10457,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -10800,7 +10725,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "11 hari yang lalu",
+   "posted": "12 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11110,7 +11035,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11182,7 +11107,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "25 hari yang lalu",
+   "posted": "26 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 5.000.000 – Rp 12.000.000 per month",
    "salary_min": 5000000,
@@ -11832,6 +11757,18 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan IT Developer di Kinarya Alihdaya Mandiri - Branch Batam, Medan ...",
+   "company": null,
+   "location": "Batam",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/it-developer/c022725f-1f82-43c7-a3fe-5e1cbd711d23",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-developer/c022725f-1f82-43c7-a3fe-5e1cbd711d23",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja IT Developer di Kinarya Alihdaya Mandiri - Branch Batam . Pengalaman 1 - 3 tahun. Full time, penempatan di Medan .",
    "kind": "tetap"
   }
  ]
