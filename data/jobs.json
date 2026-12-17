@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T03:01:17.751896Z",
+ "fetchedAt": "2026-12-17T04:00:23.167387Z",
  "jobs": [
   {
    "title": "HR Analyst",
@@ -102,6 +102,20 @@
    "posted": "31 menit yang lalu",
    "salary": "Rp 12.000.000 – Rp 16.000.000 per month",
    "salary_min": 12000000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Finance, Accounting & Tax Supervisor",
+   "company": "PT. Chari Makmur Indonesia",
+   "location": "Solo",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96523480",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96523480",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Step up into a strategic role! Manage closing, taxes, and ERP costing while mentoring FAT staff and shaping",
+   "posted": "34 menit yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -1865,20 +1879,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Quality Assurance (Staff)",
-   "company": "PT JFE Shoji Steel Indonesia",
-   "location": "Bandung",
-   "category": "QA",
-   "url": "https://id.jobstreet.com/id/job/96511380",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96511380",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "PPH 21 is paid by the company; Private health insurance; Family Gathering. Bentuk standar kualitas unggul bersama PT JFE Shoji Steel Indonesia! Bergabung sebagai staff QA dan raih karier gemilang.",
-   "posted": "13 jam yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
    "title": "Technical Consultant Analyst",
    "company": "PT. Metrodata Electronics, Tbk",
    "location": "Jakarta",
@@ -2720,20 +2720,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Staff Engineering Listrik",
-   "company": "PT Nishikawa Karya Indonesia",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96506490",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96506490",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Perusahaan PMA Jepang dengan 5 hari kerja Senin hingga Jumat; Berpeluang menjadi karyawan tetap berdasarkan prerformance yang ditunjukan. Menangani sistem kelistrikan dan PLC untuk menjaga kelancaran produksi.",
-   "posted": "16 jam yang lalu",
-   "description": "",
-   "kind": "tetap"
-  },
-  {
    "title": "Support Teknisi",
    "company": "PT Widya Robotics Indonesia",
    "location": "Yogyakarta",
@@ -3380,6 +3366,20 @@
    "kind": "tetap"
   },
   {
+   "title": "Quality Assurance (Staff)",
+   "company": "PT JFE Shoji Steel Indonesia",
+   "location": "Bandung",
+   "category": "QA",
+   "url": "https://id.jobstreet.com/id/job/96511380",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96511380",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "PPH 21 is paid by the company Private health insurance Family Gathering Bentuk standar kualitas unggul bersama PT JFE Shoji Steel Indonesia! Bergabung sebagai staff QA dan raih karier gemilang.",
+   "posted": "17 jam yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
    "title": "Senior Technical Product Manager, Accommodation",
    "company": "PT Trinusa Travelindo",
    "location": "Tangerang",
@@ -3900,21 +3900,6 @@
    "sourceName": "Jobstreet",
    "summary": "enterprise automations",
    "posted": "18 jam yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Assisten Manager Engineering",
-   "company": "PT Hana Master Jaya",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96503584",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96503584",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "electronics manufacturing service",
-   "posted": "18 jam yang lalu",
-   "salary": "Rp6.000.000 – Rp7.000.000 per month",
-   "salary_min": 6000000,
    "kind": "tetap"
   },
   {
@@ -4456,19 +4441,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Technical Education & Consultation",
-   "company": "PT Medion Ardhika Bhakti",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96502234",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96502234",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Develop poultry technical training curricula and materials, deliver technical training to prospective and existing customers.",
-   "posted": "19 jam yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "System Analyst",
    "company": "PT Dua Naga Kosmetindo",
    "location": "Solo",
@@ -4769,6 +4741,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Staff Engineering Listrik",
+   "company": "PT Nishikawa Karya Indonesia",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96506490",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96506490",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Perusahaan PMA Jepang dengan 5 hari kerja Senin hingga Jumat Berpeluang menjadi karyawan tetap berdasarkan prerformance yang ditunjukan. Menangani sistem kelistrikan dan PLC untuk menjaga kelancaran produksi.",
+   "posted": "20 jam yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "International ERP Implementation Consultant",
    "company": "PT Hashmicro Solusi Indonesia",
    "location": "Jakarta",
@@ -5052,6 +5037,21 @@
    "kind": "tetap"
   },
   {
+   "title": "Assisten Manager Engineering",
+   "company": "PT Hana Master Jaya",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96503584",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96503584",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "electronics manufacturing service",
+   "posted": "22 jam yang lalu",
+   "salary": "Rp 6.000.000 – Rp 7.000.000 per month",
+   "salary_min": 6000000,
+   "kind": "tetap"
+  },
+  {
    "title": "XDR Technical Engineer",
    "company": "PT Binajasa Sumber Sarana (BSS Recruitment)",
    "location": "Jakarta",
@@ -5080,6 +5080,19 @@
    "work_type": "remote",
    "salary": "Rp 6,000,000 – Rp 9,000,000 per month",
    "salary_min": 6000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Technical Education & Consultation",
+   "company": "Medion Ardhika Bhakti",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96502234",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96502234",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Develop poultry technical training curricula and materials, deliver technical training to prospective employees, and provide technical education...",
+   "posted": "23 jam yang lalu",
    "kind": "tetap"
   },
   {
@@ -5673,12 +5686,12 @@
    "title": "Senior Site Reliability Engineer (Bandung, Indonesia)",
    "company": "Dropmysite Pte Ltd",
    "location": "Bandung",
-   "category": "DevOps & Network",
+   "category": "Fullstack",
    "url": "https://id.jobstreet.com/id/job/96481794",
    "sourceUrl": "https://id.jobstreet.com/id/job/96481794",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "We're looking for a Senior Site Reliability Engineer to join our existing SRE team & build tools and infrastructure.",
+   "summary": "We're looking for a Senior Site Reliability Engineer to join our existing SRE team & build tools and automation that improve production reliability.",
    "posted": "1 hari yang lalu",
    "kind": "tetap"
   },
@@ -5749,6 +5762,19 @@
    "posted": "2 hari yang lalu",
    "salary": "Rp 2.000.000 – Rp 2.450.000 per month",
    "salary_min": 2000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Teknisi Internet",
+   "company": "VYBER.ID",
+   "location": "Yogyakarta",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96520838",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96520838",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process.",
+   "posted": "2 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -6959,19 +6985,6 @@
    "kind": "tetap"
   },
   {
-   "title": "HSE (Data Center)",
-   "company": "PT Yanghong Konstruksi Indonesia",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96449431",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96449431",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Accelerated growth & plenty of learning opportunities. Demanding & Supportive environment.",
-   "posted": "2 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Odoo Developer",
    "company": "PT. CAVE SUMBER BERKAT 3",
    "location": "Bandung",
@@ -6980,7 +6993,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96461909",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Take over & rapikan modul custom dari vendor lama - Develop modul baru, bug fixing, dan integrasi API",
+   "summary": "Take over & rapikan modul custom dari vendor lama - Develop modul baru, bug fixing, dan integrasi API - Optimasi performance & manage server Odoo",
    "posted": "2 hari yang lalu",
    "kind": "tetap"
   },
@@ -6993,9 +7006,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96466486",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mengembangkan desain teknis manufaktur, assembly, dan pengecoran logam untuk memastikan kelayakan produksi yang akurat dan efisien.",
+   "summary": "Mengembangkan desain teknis manufaktur, assembly, dan pengecoran logam untuk memastikan kelayakan produksi.",
    "posted": "2 hari yang lalu",
-   "salary": "Rp3.500.000 – Rp5.000.000 per month",
+   "salary": "Rp 3.500.000 – Rp 5.000.000 per month",
    "salary_min": 3500000,
    "kind": "tetap"
   },
@@ -7008,7 +7021,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96468772",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Coordinate DCS modification activities, including instrument tagging, HMI configuration, and faceplate implementation.",
+   "summary": "Coordinate DCS modification activities, including instrument tagging, HMI configuration, and faceplate development. Supervise PRM and ISAE...",
    "posted": "2 hari yang lalu",
    "kind": "tetap"
   },
@@ -7094,6 +7107,19 @@
    "posted": "3 hari yang lalu",
    "salary": "Rp 4.500.000 – Rp 5.500.000 per month",
    "salary_min": 4500000,
+   "kind": "tetap"
+  },
+  {
+   "title": "HSE (Data Center)",
+   "company": "PT Yanghong Konstruksi Indonesia",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96449431",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96449431",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Accelerated growth & plenty of learning opportunities. Demanding & Supportive environment.",
+   "posted": "3 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -7457,21 +7483,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Staff Engineering",
-   "company": "PT Mallesso Investama Abadi",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96418028",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96418028",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Gaji Pokok, BPJS Kesehatan, BPJS Ketenagakerjaan, THR, Makan siang",
-   "posted": "5 hari yang lalu",
-   "salary": "Rp3.500.000 – Rp4.000.000 per month",
-   "salary_min": 3500000,
-   "kind": "tetap"
-  },
-  {
    "title": "Lead Engineer (Chassis)",
    "company": "PT Vinfast Automobile Indonesia",
    "location": "Bandung",
@@ -7480,7 +7491,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96426742",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Drive chassis engineering, issue resolution, validation, and continuous improvement across automotive programs, ensuring quality, safety, and performance.",
+   "summary": "Drive chassis engineering, issue resolution, validation, and continuous improvement across automotive vehicle programmes.",
    "posted": "5 hari yang lalu",
    "kind": "tetap"
   },
@@ -7493,7 +7504,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96427962",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kami sedang mencari Staff IT yang bertanggung jawab dalam memastikan sistem, perangkat, jaringan, dan aplikasi perusahaan berjalan dengan baik.",
+   "summary": "Kami sedang mencari Staff IT yang bertanggung jawab dalam memastikan sistem, perangkat, jaringan, dan kebutuhan teknologi informasi perusahaan.",
    "posted": "5 hari yang lalu",
    "kind": "tetap"
   },
@@ -7506,7 +7517,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96428869",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Global Company (Base in Belgium); Private Insurance; Collaborative Work Culture. This position will work daily with European Team, and to assist European client. Find us more: www.voxasia.co.id",
+   "summary": "Global Company (Base in Belgium) Private Insurance Collaborative Work Culture This position will work daily with European Team, and to assist European client. Find us more: www.voxteneo.com",
    "posted": "5 hari yang lalu",
    "kind": "tetap"
   },
@@ -7988,6 +7999,21 @@
    "kind": "tetap"
   },
   {
+   "title": "Staff Engineering",
+   "company": "PT Mallesso Investama Abadi",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96418028",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96418028",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Gaji Pokok, BPJS Kesehatan, BPJS Ketenagakerjaan, THR, Makan siang",
+   "posted": "6 hari yang lalu",
+   "salary": "Rp 3.500.000 – Rp 4.000.000 per month",
+   "salary_min": 3500000,
+   "kind": "tetap"
+  },
+  {
    "title": "Content Strategiest (IT/Tech)",
    "company": "PT Tri Digital Perkasa (Volantis Technology)",
    "location": "Yogyakarta",
@@ -8397,19 +8423,6 @@
    "summary": "Lead on-site MEP engineering for major Data Center projects in Batam. Seeking a Lead/Senior Site Engineer (8+ yrs exp) to drive quality delivery.",
    "posted": "7 hari yang lalu",
    "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Industrial Engineering",
-   "company": "PT.AIMA ELECTRIC VEHICLES INDONESIA",
-   "location": "Bandung",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96371968",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96371968",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "-",
-   "posted": "7 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -8867,6 +8880,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Industrial Engineering",
+   "company": "PT.AIMA ELECTRIC VEHICLES INDONESIA",
+   "location": "Bandung",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96371968",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96371968",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "-",
+   "posted": "8 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Senior Business Analyst",
    "company": "PT Evron Cetiga Indonesia",
    "location": "Balikpapan",
@@ -8890,36 +8916,6 @@
    "sourceName": "Jobstreet",
    "summary": "As a Business Analyst, you will play a key role in analyzing business performance, customer behavior, and operational processes to support...",
    "posted": "8 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Management System Associate (ISO Consultant)",
-   "company": "PT Mitra Berdaya Optima",
-   "location": "Yogyakarta",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96324374",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96324374",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Guide clients toward ISO compliance through consulting, training, documentation, and audit support.",
-   "posted": "9 hari yang lalu",
-   "salary": "Rp3.300.000 – Rp4.950.000 per month",
-   "salary_min": 3300000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Helpdesk Application Support - Mandarin (Immediate Joiners)",
-   "company": "Teleperformance",
-   "location": "Yogyakarta",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96324880",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96324880",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Fast Career Growth; Work and Life Balance; International working environment; We are looking for an Application Support - Mandarin speaker to maintain, monitor, and troubleshoot systems.",
-   "posted": "9 hari yang lalu",
-   "salary": "Rp8.000.000 – Rp11.000.000 per month",
-   "salary_min": 8000000,
    "kind": "tetap"
   },
   {
@@ -9129,21 +9125,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Full Stack Developer",
-   "company": "CV Eduvia Academy Indonesia",
-   "location": "Yogyakarta",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96315646",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96315646",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Kembangkan solusi digital pendidikan melalui pengalaman nyata sebagai Fullstack Developer Intern.",
-   "posted": "11 hari yang lalu",
-   "salary": "Rp800.000 – Rp900.000 per month",
-   "salary_min": 800000,
-   "kind": "tetap"
-  },
-  {
    "title": "IT Support",
    "company": "Pengiklan Anonim",
    "location": "Malang",
@@ -9332,7 +9313,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96301372",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "IDR 30–45M Gross/Month | Permanent Employment (PKWTT); Lead PHP-to-Go Migration and AI-Powered Engineering; Lead an Engineering Team Serving Customers in 20+ Countries; Lead Reusely's engineering team, drive PHP-to-Go migration and AI-powered development.",
+   "summary": "IDR 30–45M Gross/Month   Permanent Employment (PKWTT) Lead PHP-to-Go Migration and AI-Powered Engineering Lead an Engineering Team Serving Customers in 20+ Countries",
    "posted": "12 hari yang lalu",
    "salary": "Rp 30.000.000 – Rp 45.000.000 per month",
    "salary_min": 30000000,
@@ -9377,6 +9358,19 @@
    "posted": "13 hari yang lalu",
    "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
    "salary_min": 4000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "HVAC Engineer - Semarang",
+   "company": "PT. Gree Electric Appliances Indonesia",
+   "location": "Semarang",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96278158",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96278158",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Desain sistem HVAC inovatif. Gaji kompetitif. Pengembangan karir jelas. Teknologi terkini. Lingkunga",
+   "posted": "13 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -11147,6 +11141,20 @@
    "kind": "tetap"
   },
   {
+   "title": "IT Operations Staff - BINUS SCHOOL Surabaya",
+   "company": "BINUS Group",
+   "location": "Surabaya",
+   "category": "Lainnya",
+   "url": "https://dealls.com/loker/it-operations-staff-binus-school~binus-group",
+   "sourceUrl": "https://dealls.com/loker/it-operations-staff-binus-school~binus-group",
+   "source_name": "Dealls",
+   "sourceName": "Dealls",
+   "summary": "",
+   "posted": "30 menit yang lalu",
+   "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
    "title": "RPA Developer",
    "company": "PT Metrodata Electronics Tbk",
    "location": "Jakarta",
@@ -11156,7 +11164,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "46 menit yang lalu",
+   "posted": "1 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11170,7 +11178,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "12 jam yang lalu",
+   "posted": "13 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 6.000.000 – Rp 15.000.000 per month",
    "salary_min": 6000000,
@@ -11186,7 +11194,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "17 jam yang lalu",
+   "posted": "18 jam yang lalu",
    "work_type": "hybrid",
    "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
    "salary_min": 5000000,
@@ -11218,7 +11226,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "17 jam yang lalu",
+   "posted": "18 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11232,7 +11240,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "19 jam yang lalu",
+   "posted": "20 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11246,7 +11254,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "21 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11304,7 +11312,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "1 hari yang lalu",
+   "posted": "2 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11542,7 +11550,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "6 hari yang lalu",
+   "posted": "7 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -11850,7 +11858,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "13 hari yang lalu",
+   "posted": "14 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 5.500.000 – Rp 6.000.000 per month",
    "salary_min": 5500000,
@@ -12024,7 +12032,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "20 hari yang lalu",
+   "posted": "21 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -12070,7 +12078,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "21 hari yang lalu",
+   "posted": "22 hari yang lalu",
    "work_type": "hybrid",
    "kind": "tetap"
   },
@@ -12283,20 +12291,6 @@
    "category": "Lainnya",
    "url": "https://dealls.com/loker/it-technical-writer-2~pt-lawencon-internasional",
    "sourceUrl": "https://dealls.com/loker/it-technical-writer-2~pt-lawencon-internasional",
-   "source_name": "Dealls",
-   "sourceName": "Dealls",
-   "summary": "",
-   "posted": "1 bulan yang lalu",
-   "work_type": "hybrid",
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior Security Engineer (AppSec / DevSecOps)",
-   "company": "Jubelio",
-   "location": "Jakarta",
-   "category": "Lainnya",
-   "url": "https://dealls.com/loker/senior-security-engineer-appsec-devsecops~jubelio",
-   "sourceUrl": "https://dealls.com/loker/senior-security-engineer-appsec-devsecops~jubelio",
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
@@ -12641,6 +12635,20 @@
    "kind": "tetap"
   },
   {
+   "title": "UI/UX Engineer (IT)",
+   "company": "Dexa Group",
+   "location": "Tangerang",
+   "category": "Frontend",
+   "url": "https://dealls.com/loker/uiux-engineer-it-1~dexa-group",
+   "sourceUrl": "https://dealls.com/loker/uiux-engineer-it-1~dexa-group",
+   "source_name": "Dealls",
+   "sourceName": "Dealls",
+   "summary": "",
+   "posted": "11 bulan yang lalu",
+   "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
    "title": "Frontend Engineer",
    "company": "Dealls (YC W22)",
    "location": "Yogyakarta",
@@ -12778,31 +12786,6 @@
    "summary": "",
    "posted": "39 bulan yang lalu",
    "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan Full Stack Developer - OnSite Surabaya di Cranium.id ... - Glints",
-   "company": null,
-   "location": "Surabaya",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/full-stack-developer-onsite-surabaya/98382799-cf3f-41d6-9877-a2e4069bd297",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/full-stack-developer-onsite-surabaya/98382799-cf3f-41d6-9877-a2e4069bd297",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "Lowongan kerja Full Stack Developer - OnSite Surabaya di Cranium.id. Pengalaman 3 - 5 tahun. Full time, penempatan di .",
-   "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan IT Web Developer di Samingun Clean, Jakarta Selatan ... - Glints",
-   "company": null,
-   "location": "Jakarta",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-web-developer/b26f025c-0306-47ff-ab49-afd9a894d304",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "Lowongan kerja IT Web Developer di Samingun Clean. Pengalaman 3 - 5 tahun. Full time, penempatan di Jakarta Selatan.",
    "kind": "tetap"
   }
  ]
