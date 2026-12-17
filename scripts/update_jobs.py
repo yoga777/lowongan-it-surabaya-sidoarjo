@@ -87,10 +87,13 @@ TITLE_KEYS = [
     "programer", "web", "mobile", "android", "flutter",
 ]
 CATEGORY_RULES = [
+    ("UI/UX", ["ui/ux", "ui ux", "ux designer", "ui designer",
+               "product designer", "interaction designer", "ux researcher",
+               "user experience", "user interface"]),
     ("QA", ["qa", "quality assurance", "tester", "sdet"]),
     ("Data", ["data engineer", "data analyst", "database", "data quality"]),
     ("Mobile", ["mobile", "android", "ios", "flutter"]),
-    ("Frontend", ["front end", "front-end", "frontend", "ui/ux", "ui ux"]),
+    ("Frontend", ["front end", "front-end", "frontend"]),
     ("IT Support", ["it support", "helpdesk", "help desk", "it officer", "technical support"]),
     ("DevOps & Network", ["devops", "network", "infrastructure", "sysadmin", "system administrator"]),
     ("Backend", ["backend", "back end", "php", "odoo", ".net", "mainframe", "java developer"]),
@@ -159,18 +162,37 @@ STRONG_KEYS = [
 ]
 
 # Kata "teknisi" terlalu umum: teknisi AC/listrik/las/laundry ikut lolos.
-# Teknisi hanya lolos bila judulnya menyebut konteks IT, atau ringkasannya
-# mengandung frasa teknis kuat (mis. teknisi jaringan di perusahaan ISP).
+# Teknisi hanya lolos bila JUDULNYA menyebut konteks IT — ringkasan tidak
+# lagi menyelamatkan judul teknisi generik (perintah user 17 Des 2026:
+# teknisi AC dsb. tidak relevan; "Teknisi (Servisin Kuy)" sempat lolos
+# lewat ringkasan hardware/software).
 TEKNISI_IT_KEYS = [
     "komputer", "laptop", "jaringan", "server", "fiber", "optik",
     "optic", "gps", "edc", "cctv", "printer", "network", "internet",
-    "wifi", "telekom", "software", "sistem", "elektronik",
+    "wifi", "telekomunikasi", "software", "noc", "handphone", "hp",
 ]
-# Sales/promotor hanya lolos bila yang dijual jelas produk/solusi IT;
-# sales engineer industri (valve, sensor, otomasi pabrik) tersaring.
-SALES_IT_KEYS = [
-    "software", "saas", "cloud", "erp", "solution", "solusi",
-    "teknologi", "technology", "network", "sistem", "digital",
+# Judul peran non-IT yang ditolak walau ringkasannya berbau IT (user
+# 17 Des 2026: satpam/security, sales, HR tidak relevan di LokerIT).
+# "Security" polos = satpam; keamanan siber tetap lolos lewat konteks IT.
+SECURITY_IT_KEYS = [
+    "cyber", "siber", "soc", "pentest", "information security",
+    "application security", "network security", "cloud security",
+    "security engineer", "security analyst", "security operation",
+    "security architect", "security consultant", "security specialist",
+    "security administrator", "security officer", "security tester",
+]
+# HR murni ditolak; konsultan/spesialis sistem HR (HRIS) tetap lolos.
+HR_SYSTEM_KEYS = ["hris", "system", "sistem", "solution", "konsultan",
+                  "consultant", "digital", "data analyst", "subject matter"]
+# Disiplin engineering non-IT yang ikut lolos lewat kata "engineer".
+NON_IT_ENGINEER_KEYS = [
+    "mechanical", "mekanik", "electrical", "elektrik", "civil", "sipil",
+    "industrial engineer", "chemical", "kimia", "mining", "pertambangan",
+    "instrument", "dcs", "hse", "qhse", "hseq", "safety engineer",
+    "maintenance engineer", "utility", "air handling", "drafter",
+    "design engineer", "field engineer (sampling", "teknik elektro",
+    "engineering staff", "staff engineering", "manager engineering",
+    "engineering manager",
 ]
 
 def _word_in(text: str, word: str) -> bool:
@@ -190,16 +212,58 @@ def _strong_hit(s: str) -> bool:
 def it_role_gate(title: str, teaser: str = "") -> bool:
     t = title.lower()
     s = (teaser or "").lower()
+    # --- Penolakan peran non-IT (judul adalah penentu, ringkasan tidak
+    # menyelamatkan) ---
+    if any(w in t for w in ("satpam", "petugas keamanan", "security guard")):
+        return False
+    if "security" in t and not (
+            _word_in(t, "it") or any(w in t for w in SECURITY_IT_KEYS)):
+        return False
+    # Sales/promotor ditolak semua (termasuk sales produk IT); presales &
+    # post-sales engineer adalah peran teknis, tetap lolos.
+    if ("sales" in t or "promotor" in t) and not (
+            "presales" in t or "pre-sales" in t or "post-sales" in t
+            or "post sales" in t):
+        return False
+    if re.search(r"\bhr\b|\bhrd\b|\bhrga\b|human resource|personalia|"
+                 r"recruit|talent acquisition|general affair", t):
+        if "generalist" in t or "personalia" in t or "legal" in t:
+            return False
+        if not (any(w in t for w in HR_SYSTEM_KEYS) or _word_in(t, "it")):
+            return False
     if "teknisi" in t:
-        if any(w in t for w in TEKNISI_IT_KEYS) or _word_in(t, "it") or _word_in(t, "pc"):
-            pass  # konteks IT jelas di judul — lanjut ke gerbang biasa
-        elif _strong_hit(s):
-            return True
-        else:
+        if not (any(w in t for w in TEKNISI_IT_KEYS)
+                or _word_in(t, "it") or _word_in(t, "pc")):
             return False
-    if "sales" in t or "promotor" in t:
-        if not (_word_in(t, "it") or any(w in t for w in SALES_IT_KEYS)):
+    if any(w in t for w in NON_IT_ENGINEER_KEYS) and not (
+            _word_in(t, "it") or "data center" in t or "automation" in t
+            or "software" in t or "network" in t):
+        return False
+    # Akunting/keuangan/admin/logistik murni; yang bersistem (ERP, software,
+    # database, IT) tetap lolos.
+    if re.search(r"accounting|akunting|finance|keuangan|logistic|logistik|"
+                 r"procurement|purchasing|warehouse|gudang", t):
+        if not any(w in t for w in ("erp", "software", "sistem", "system",
+                                    "digital", "data", "trainer",
+                                    "product owner", "product manager")):
             return False
+    if "graphic designer" in t or "desainer grafis" in t:
+        if "ui" not in t and "ux" not in t:
+            return False
+    if "customer service" in t and not (
+            _word_in(t, "it") or "hris" in t or "aplikasi" in t):
+        return False
+    if "home cleaning" in t or "cleaning service" in t or "office boy" in t:
+        return False
+    # UI/UX & product designer adalah peran IT yang ditampilkan (user
+    # 17 Des 2026) walau judulnya tidak mengandung kata peran lain.
+    if "product designer" in t and any(w in t for w in (
+            "textile", "tekstil", "bags", "tas", "packaging", "kemasan",
+            "apparel", "fashion", "furniture", "garment")):
+        return False  # desainer produk fisik, bukan UI/UX digital
+    if re.search(r"ui\s*/?\s*ux|\bux designer\b|\bui designer\b|"
+                 r"product designer|interaction designer|ux researcher", t):
+        return True
     for k in ROLE_KEYS:
         if len(k) >= 4:
             if k in t:
@@ -671,7 +735,8 @@ def rp(n) -> str:
 
 # ===== Sumber kedua: Dealls (API publik api.sejutacita.id) =====
 DEALLS_SEARCHES = ["developer", "software", "engineer", "data", "qa",
-                   "IT support", "programmer", "IT", "devops", "frontend"]
+                   "IT support", "programmer", "IT", "devops", "frontend",
+                   "UI/UX", "product designer"]
 
 def fetch_dealls(keyword: str):
     qs = urllib.parse.urlencode({"search": keyword, "page": 1, "limit": 30})
@@ -720,7 +785,7 @@ def fetch_dealls(keyword: str):
 # ===== Sumber ketiga: Glints (data terstruktur di halaman find-jobs) =====
 GLINTS_CITIES = ["surabaya", "jakarta", "bandung", "semarang", "yogyakarta",
                  "tangerang", "denpasar", "medan", "malang"]
-GLINTS_KEYWORDS = ["programmer", "developer"]
+GLINTS_KEYWORDS = ["programmer", "developer", "ui-ux-designer"]
 
 def _slugify(text: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", text.lower())).strip("-")
@@ -894,10 +959,15 @@ def denied(host: str) -> bool:
     return any(host == d or host.endswith("." + d) for d in DENY_HOSTS)
 
 def categorize(title: str, summary: str) -> str:
-    text = (title + " " + summary).lower()
-    for cat, keys in CATEGORY_RULES:
-        if any(k in text for k in keys):
-            return cat
+    # Judul menentukan kategori lebih dulu; ringkasan hanya cadangan —
+    # ringkasan yang menyebut UI/UX tidak boleh mengubah Business Analyst
+    # atau Frontend Developer menjadi kategori UI/UX.
+    for i, text in enumerate((title.lower(), (summary or "").lower())):
+        for cat, keys in CATEGORY_RULES:
+            if i and cat == "UI/UX":
+                continue  # kategori UI/UX hanya dari judul
+            if any(k in text for k in keys):
+                return cat
     return "Lainnya"
 
 def work_type_of(title: str, summary: str):
