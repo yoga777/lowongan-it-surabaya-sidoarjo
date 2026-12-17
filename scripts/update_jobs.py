@@ -587,10 +587,42 @@ def fetch_cpns_bumn():
             continue
         key = (kind, jabatan, instansi, lokasi, jenis_raw)
         if key in seen:
+            # Baris API identik terpisah (formasi sama, kebutuhan beda):
+            # gabungkan kebutuhannya, jangan dibuang.
+            for prev in out:
+                if prev.get("_key") == key:
+                    prev["kebutuhan"] += kebutuhan
+                    break
             continue
         seen.add(key)
         url = "https://sscasn.bkn.go.id/daftar-formasi/"
+        gaji_min = int(j.get("gajiMin") or 0)
+        gaji_max = int(j.get("gajiMax") or 0)
+        salary = ""
+        if gaji_min and gaji_max:
+            salary = (f"Rp{gaji_min:,}".replace(",", ".") + " - "
+                      + f"Rp{gaji_max:,}".replace(",", "."))
+        desc = [
+            f"Formasi {jabatan} di {instansi}, penempatan {lokasi}. "
+            f"Jenis formasi {jenis}, kebutuhan {kebutuhan} orang.",
+        ]
+        if (j.get("jobdesc") or "").strip():
+            desc.append("Deskripsi jabatan: " + j["jobdesc"].strip())
+        if (j.get("pendidikan") or "").strip():
+            desc.append("Kualifikasi pendidikan: "
+                        + j["pendidikan"].strip().replace(" | ", ", "))
+        if salary:
+            desc.append(f"Penghasilan: {salary} per bulan.")
+        if j.get("usiaMin") and j.get("usiaMax"):
+            desc.append(f"Usia pelamar {j['usiaMin']}-{j['usiaMax']} tahun.")
+        if j.get("berkas"):
+            desc.append("Berkas yang diunggah: "
+                        + "; ".join(j["berkas"]) + ".")
+        desc.append(
+            "Pendaftaran CPNS 2026 melalui portal SSCASN BKN"
+            + (f", ditutup {deadline}." if deadline else "."))
         out.append({
+            "_key": key,
             "title": jabatan,
             "company": instansi,
             "location": _short_lokasi(instansi, lokasi),
@@ -600,14 +632,8 @@ def fetch_cpns_bumn():
             "source_name": "SSCASN (BKN)",
             "sourceName": "SSCASN (BKN)",
             "summary": f"Penempatan: {lokasi}",
-            "description": (
-                f"Formasi {jabatan} di {instansi}, penempatan {lokasi}. "
-                f"Jenis formasi {jenis}, kebutuhan {kebutuhan} orang. "
-                "Pendaftaran CPNS 2026 melalui portal SSCASN BKN"
-                + (f", ditutup {deadline}." if deadline else ".")
-                + " Kualifikasi pendidikan, gaji, dan deskripsi jabatan "
-                "dapat dilihat pada detail formasi di SSCASN."
-            ),
+            "description": "\n\n".join(desc),
+            "salary": salary,
             "kind": "cpns",
             "work_type": "",
             "kebutuhan": kebutuhan,
@@ -615,6 +641,8 @@ def fetch_cpns_bumn():
             "deadline": deadline,
             "posted": "",
         })
+    for j in out:
+        j.pop("_key", None)
     out.sort(key=lambda j: (-j["kebutuhan"], j["title"], j["company"] or ""))
     n_cpns = sum(1 for j in out if j["kind"] == "cpns")
     print(f"CPNS/BUMN (snapshot SSCASN): {n_cpns} formasi CPNS, "
