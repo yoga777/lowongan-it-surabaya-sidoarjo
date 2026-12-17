@@ -511,6 +511,116 @@ def fetch_projects_browser():
     print(f"Projects.co.id (browser PC): {len(out)} proyek freelance dari projects_raw.json")
     return out
 
+_JENIS_LABEL = {
+    "UMUM": "Umum",
+    "PENYANDANG DISABILITAS": "Penyandang Disabilitas",
+    "LULUSAN TERBAIK": "Lulusan Terbaik",
+    "PUTRA/PUTRI PAPUA": "Putra/Putri Papua",
+}
+
+def _short_lokasi(instansi: str, lokasi: str) -> str:
+    """Lokasi penempatan SSCASN panjang (jalur unit kerja). Untuk kartu,
+    buang awalan nama instansi yang berulang; teks penuh tetap ada di
+    summary/description."""
+    loc = lokasi.strip().rstrip(";").strip()
+    for prefix in ("KEPOLISIAN NEGARA REPUBLIK INDONESIA | ",
+                   instansi.strip() + " | "):
+        if loc.lower().startswith(prefix.lower()):
+            loc = loc[len(prefix):].strip()
+            break
+    return loc or lokasi.strip()
+
+def fetch_cpns_bumn():
+    """Formasi CPNS (SSCASN BKN) + lowongan BUMN dari snapshot panen
+    browser Muse (data/cpns_bumn_raw.json), pola sama seperti
+    projects_raw.json. kind='cpns'/'bumn' untuk tab CPNS & BUMN.
+    File tidak ada/rusak -> [] (tab kosong, pipeline tetap jalan)."""
+    raw_path = ROOT / "data" / "cpns_bumn_raw.json"
+    if not raw_path.exists():
+        return []
+    try:
+        data = json.loads(raw_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"WARN: cpns_bumn_raw.json tidak terbaca: {e}", file=sys.stderr)
+        return []
+    deadline = (data.get("deadline") or "").strip()
+    out, seen = [], set()
+    for j in data.get("jobs", []):
+        kind = (j.get("kind") or "cpns").strip().lower()
+        if kind == "bumn":
+            title = (j.get("title") or "").strip()
+            company = (j.get("company") or "").strip()
+            lokasi = (j.get("location") or "").strip()
+            url = (j.get("url") or "").strip()
+            if not title or not url:
+                continue
+            key = (kind, title, company, lokasi)
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append({
+                "title": title[:140],
+                "company": company or None,
+                "location": lokasi or "Indonesia",
+                "category": (j.get("category") or "BUMN").strip(),
+                "url": url,
+                "sourceUrl": url,
+                "source_name": (j.get("source") or "BUMN").strip(),
+                "sourceName": (j.get("source") or "BUMN").strip(),
+                "summary": (j.get("summary") or "").strip()[:280],
+                "description": (j.get("description") or "").strip(),
+                "kind": "bumn",
+                "work_type": "",
+                "kebutuhan": int(j.get("kebutuhan") or 0),
+                "jenis_formasi": "",
+                "deadline": (j.get("deadline") or deadline).strip(),
+                "posted": "",
+            })
+            continue
+        jabatan = (j.get("jabatan") or "").strip()
+        instansi = (j.get("instansi") or "").strip()
+        lokasi = (j.get("lokasi") or "").strip()
+        jenis_raw = (j.get("jenisFormasi") or "UMUM").strip().upper()
+        jenis = _JENIS_LABEL.get(jenis_raw, jenis_raw.title())
+        kebutuhan = int(j.get("kebutuhan") or 0)
+        if not jabatan or not instansi:
+            continue
+        key = (kind, jabatan, instansi, lokasi, jenis_raw)
+        if key in seen:
+            continue
+        seen.add(key)
+        url = "https://sscasn.bkn.go.id/daftar-formasi/"
+        out.append({
+            "title": jabatan,
+            "company": instansi,
+            "location": _short_lokasi(instansi, lokasi),
+            "category": jenis,
+            "url": url,
+            "sourceUrl": url,
+            "source_name": "SSCASN (BKN)",
+            "sourceName": "SSCASN (BKN)",
+            "summary": f"Penempatan: {lokasi}",
+            "description": (
+                f"Formasi {jabatan} di {instansi}, penempatan {lokasi}. "
+                f"Jenis formasi {jenis}, kebutuhan {kebutuhan} orang. "
+                "Pendaftaran CPNS 2026 melalui portal SSCASN BKN"
+                + (f", ditutup {deadline}." if deadline else ".")
+                + " Kualifikasi pendidikan, gaji, dan deskripsi jabatan "
+                "dapat dilihat pada detail formasi di SSCASN."
+            ),
+            "kind": "cpns",
+            "work_type": "",
+            "kebutuhan": kebutuhan,
+            "jenis_formasi": jenis,
+            "deadline": deadline,
+            "posted": "",
+        })
+    out.sort(key=lambda j: (-j["kebutuhan"], j["title"], j["company"] or ""))
+    n_cpns = sum(1 for j in out if j["kind"] == "cpns")
+    print(f"CPNS/BUMN (snapshot SSCASN): {n_cpns} formasi CPNS, "
+          f"{len(out) - n_cpns} lowongan BUMN dari cpns_bumn_raw.json")
+    return out
+
 def rel_id(iso: str) -> str:
     """ISO datetime -> label relatif ala Jobstreet ('3 jam yang lalu')."""
     try:
@@ -973,6 +1083,8 @@ def main() -> int:
     for job in freelance:
         job.pop("_date", None)
         final.append(job)
+    # 4) Tab CPNS & BUMN: snapshot formasi SSCASN + lowongan BUMN.
+    final.extend(fetch_cpns_bumn())
     data = {"fetchedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"), "jobs": final}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK: {len(final)} lowongan ditulis ke {OUT}")

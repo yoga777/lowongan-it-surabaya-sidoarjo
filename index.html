@@ -151,7 +151,7 @@ select{font:inherit;font-size:14.5px;color:var(--ink);background:var(--panel);bo
 .loc-note button{font:inherit;font-size:13.5px;font-weight:700;color:var(--brand);background:transparent;border:0;padding:4px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 
 /* ===== Toolbar hasil ===== */
-.tabs{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:18px;max-width:560px}
+.tabs{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:18px;max-width:660px}
 .tabs .tab{flex:1;min-width:0;font:inherit;font-size:14.5px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
 .tabs .tab:hover{color:var(--ink)}
 .tabs .tab[aria-selected="true"]{background:var(--brand);color:var(--on-brand)}
@@ -401,8 +401,9 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
 
  <main id="daftar">
   <div class="tabs" role="tablist" aria-label="Jenis pekerjaan">
-   <button type="button" class="tab" data-tab="tetap" role="tab" aria-selected="true">Lowongan Kerja <span class="tn" id="tabTetapN"></span></button>
+   <button type="button" class="tab" data-tab="tetap" role="tab" aria-selected="true">Lowongan<span class="tab-extra"> Kerja</span> <span class="tn" id="tabTetapN"></span></button>
    <button type="button" class="tab" data-tab="freelance" role="tab" aria-selected="false">Freelance<span class="tab-extra"> &amp; Proyek</span> <span class="tn" id="tabFreelanceN"></span></button>
+   <button type="button" class="tab" data-tab="cpns" role="tab" aria-selected="false">CPNS<span class="tab-extra"> &amp; BUMN</span> <span class="tn" id="tabCpnsN"></span></button>
   </div>
   <div class="toolbar">
    <h2 id="listTitle">Daftar Lowongan</h2>
@@ -416,6 +417,7 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
     </select>
    </label>
   </div>
+  <p class="loc-note" id="cpnsBanner" hidden></p>
   <p class="loc-note" id="locNote" hidden></p>
   <p class="loc-tag" id="locTag" hidden></p>
   <div class="panel" id="jobPanel"></div>
@@ -426,7 +428,7 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
 
 <footer class="site">
  <div class="wrap">
-  Data dikumpulkan dari portal lowongan publik (JobStreet, Indeed, Glints, Dealls, dan lainnya) serta proyek freelance dari Projects.co.id dan PeoplePerHour. Selalu verifikasi detail dan batas akhir di situs sumber sebelum melamar atau mengajukan penawaran. Halaman ini diperbarui berkala.
+  Data dikumpulkan dari portal lowongan publik (JobStreet, Indeed, Glints, Dealls, dan lainnya) proyek freelance dari Projects.co.id dan PeoplePerHour, serta formasi CPNS dari portal SSCASN BKN. Selalu verifikasi detail dan batas akhir di situs sumber sebelum melamar atau mengajukan penawaran. Halaman ini diperbarui berkala.
  </div>
 </footer>
 
@@ -439,7 +441,7 @@ const $=id=>document.getElementById(id);
 const q=$('q'),catSel=$('catSel'),srcSel=$('srcSel'),wtSel=$('wtSel'),salSel=$('salSel'),sortSel=$('sortSel'),panel=$('jobPanel'),locList=$('locList'),savedBox=$('savedFilter');
 const WT_LABEL={remote:'Remote',hybrid:'Hybrid',onsite:'Onsite'};
 let JOBS=[],activeLoc='Semua',activeJobLoc='Semua',onlySaved=false;
-let activeTab='tetap';try{activeTab=localStorage.getItem('lokerit-tab')==='freelance'?'freelance':'tetap'}catch(e){}
+let activeTab='tetap';try{const _t=localStorage.getItem('lokerit-tab');activeTab=['freelance','cpns'].includes(_t)?_t:'tetap'}catch(e){}
 const PER_PAGE=10;let page=1,lastSig='';
 let SAVED=new Set();try{SAVED=new Set(JSON.parse(localStorage.getItem('lokerit-saved')||'[]'))}catch(e){}
 const AV_COLORS=['oklch(0.52 0.13 162)','oklch(0.55 0.14 255)','oklch(0.58 0.15 25)','oklch(0.55 0.13 305)','oklch(0.58 0.12 85)','oklch(0.55 0.14 200)','oklch(0.52 0.15 350)','oklch(0.56 0.12 130)'];
@@ -454,9 +456,9 @@ const icoTarget='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" str
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function initials(name){const w=String(name||'?').replace(/^(PT|CV|UD)\.?\s+/i,'').trim().split(/\s+/);return ((w[0]||'?')[0]+((w[1]||'')[0]||'')).toUpperCase()}
 function avColor(name){let h=0;for(const c of String(name))h=(h*31+c.charCodeAt(0))>>>0;return AV_COLORS[h%AV_COLORS.length]}
-function jobKey(j){return j.url||(j.title+'|'+(j.company||''))}
-function pool(){return JOBS.filter(j=>j.kind===activeTab)}
-function tabNoun(){return activeTab==='freelance'?'proyek':'lowongan'}
+function jobKey(j){if(j.kind==='cpns'||j.kind==='bumn')return j.kind+'|'+j.title+'|'+(j.company||'')+'|'+j.location+'|'+(j.jenis_formasi||'');return j.url||(j.title+'|'+(j.company||''))}
+function pool(){return activeTab==='cpns'?JOBS.filter(j=>j.kind==='cpns'||j.kind==='bumn'):JOBS.filter(j=>j.kind===activeTab)}
+function tabNoun(){return activeTab==='freelance'?'proyek':activeTab==='cpns'?'formasi':'lowongan'}
 /* Deep link ke halaman sendiri: ?job=<hash pendek dari kunci lowongan> */
 let HASHMAP={};
 function jobHash(j){const s=jobKey(j);let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}return h.toString(36)}
@@ -466,7 +468,7 @@ function normalizeJob(j){
  const url=String(j.url||j.sourceUrl||j.link||'').trim();
  const source=String(j.source_name||j.sourceName||'').trim();
  const wt=['remote','hybrid','onsite'].includes(j.work_type)?j.work_type:'';
- const salMin=Number(j.salary_min);return {title:String(j.title||'Lowongan IT').trim(),company:String(j.company||'').trim(),location:String(j.location||'Surabaya').trim(),category:String(j.category||'Lainnya').trim(),url:/^https?:\/\//i.test(url)?url:'',source_name:source,posted:String(j.posted||'').trim(),summary:String(j.summary||'').trim(),work_type:wt,salary:String(j.salary||'').trim(),salary_min:Number.isFinite(salMin)&&salMin>0?salMin:0,description:String(j.description||'').trim(),kind:j.kind==='freelance'?'freelance':'tetap',bids:Number(j.bids)||0,finish_days:Number(j.finish_days)||0};
+ const salMin=Number(j.salary_min);return {title:String(j.title||'Lowongan IT').trim(),company:String(j.company||'').trim(),location:String(j.location||'Surabaya').trim(),category:String(j.category||'Lainnya').trim(),url:/^https?:\/\//i.test(url)?url:'',source_name:source,posted:String(j.posted||'').trim(),summary:String(j.summary||'').trim(),work_type:wt,salary:String(j.salary||'').trim(),salary_min:Number.isFinite(salMin)&&salMin>0?salMin:0,description:String(j.description||'').trim(),kind:['freelance','cpns','bumn'].includes(j.kind)?j.kind:'tetap',bids:Number(j.bids)||0,finish_days:Number(j.finish_days)||0,kebutuhan:Number(j.kebutuhan)||0,jenis_formasi:String(j.jenis_formasi||'').trim(),deadline:String(j.deadline||'').trim()};
 }
 function fmtDate(iso){if(!iso)return'';const d=new Date(iso);return d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})+', '+d.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})+' WIB'}
 
@@ -480,6 +482,7 @@ function locMatches(name){
  return hay.includes(locQuery);
 }
 function buildLoc(){
+ if(activeTab==='cpns'){locList.innerHTML='<button type="button" class="fbtn" aria-pressed="true"><span>Semua lokasi penempatan</span><span class="n">'+pool().length+'</span></button>';$('locToggle').hidden=true;$('locEmpty').hidden=true;return}
  const counts={};pool().forEach(j=>{counts[j.location]=(counts[j.location]||0)+1});
  const locs=['Semua',...Object.keys(counts).sort((a,b)=>counts[b]-counts[a])];
  const shown=locs.filter(locMatches);
@@ -505,23 +508,39 @@ function buildSelects(){
 function buildTabs(){
  $('tabTetapN').textContent=JOBS.filter(j=>j.kind==='tetap').length;
  $('tabFreelanceN').textContent=JOBS.filter(j=>j.kind==='freelance').length;
+ $('tabCpnsN').textContent=JOBS.filter(j=>j.kind==='cpns'||j.kind==='bumn').length;
  document.querySelectorAll('.tab').forEach(b=>{
   b.setAttribute('aria-selected',String(b.dataset.tab===activeTab));
   b.onclick=()=>setTab(b.dataset.tab);
  });
 }
+function cpnsDeadline(){const j=JOBS.find(x=>x.kind==='cpns'&&x.deadline);return j?j.deadline:''}
+function fmtTgl(iso){const bln=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso||'');return m?parseInt(m[3],10)+' '+bln[parseInt(m[2],10)-1]+' '+m[1]:''}
+function updateCpnsBanner(){
+ const b=$('cpnsBanner');
+ if(activeTab!=='cpns'){b.hidden=true;return}
+ const dl=cpnsDeadline(),tgl=fmtTgl(dl);
+ const today=new Date();const todayStr=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+ const adaBumn=JOBS.some(j=>j.kind==='bumn');
+ let txt='';
+ if(dl&&todayStr>dl)txt='Pendaftaran CPNS 2026 sudah ditutup '+tgl+'. Formasi di bawah adalah arsip seleksi tersebut.';
+ else if(dl)txt='Pendaftaran CPNS 2026 ditutup '+tgl+' — daftar hanya lewat portal resmi sscasn.bkn.go.id.';
+ if(!adaBumn)txt+=(txt?' ':'')+'Rekrutmen Bersama BUMN 2026 belum dibuka; lowongan BUMN akan muncul di tab ini begitu resmi dibuka.';
+ b.textContent=txt;b.hidden=!txt;
+}
 function setTab(t){
  if(t===activeTab)return;
  activeTab=t;try{localStorage.setItem('lokerit-tab',t)}catch(e){}
- $('listTitle').textContent=t==='freelance'?'Daftar Proyek Freelance':'Daftar Lowongan';
+ $('listTitle').textContent=t==='freelance'?'Daftar Proyek Freelance':t==='cpns'?'Formasi CPNS & BUMN':'Daftar Lowongan';
+ if(t==='cpns'){wtSel.value='';salSel.value=''}
  page=1;lastSig='';
- buildTabs();buildLoc();buildSaved();buildSelects();render();
+ buildTabs();buildLoc();buildSaved();buildSelects();updateCpnsBanner();render();
 }
 
 function render(){
  const query=q.value.trim().toLowerCase();
  let rows=pool().filter(j=>{
-  if(activeLoc!=='Semua'&&(!activeJobLoc||j.location!==activeJobLoc))return false;
+  if(activeTab!=='cpns'&&activeLoc!=='Semua'&&(!activeJobLoc||j.location!==activeJobLoc))return false;
   if(onlySaved&&!SAVED.has(jobKey(j)))return false;
   if(catSel.value&&j.category!==catSel.value)return false;
   if(srcSel.value&&j.source_name!==srcSel.value)return false;
@@ -530,6 +549,7 @@ function render(){
   if(query&&!(j.title+' '+j.company+' '+j.location+' '+j.category+' '+j.source_name+' '+j.summary).toLowerCase().includes(query))return false;
   return true;
  });
+ if(sortSel.value==='default'&&activeTab==='cpns')rows.sort((a,b)=>(b.kebutuhan-a.kebutuhan)||a.title.localeCompare(b.title,'id'));
  if(sortSel.value==='title')rows.sort((a,b)=>a.title.localeCompare(b.title,'id'));
  if(sortSel.value==='company')rows.sort((a,b)=>a.company.localeCompare(b.company,'id'));
  if(sortSel.value==='location')rows.sort((a,b)=>a.location.localeCompare(b.location,'id'));
@@ -537,7 +557,8 @@ function render(){
  renderLocTag();
  const sig=[activeTab,activeLoc,activeJobLoc,onlySaved,catSel.value,srcSel.value,wtSel.value,salSel.value,sortSel.value,query].join('|');
  if(sig!==lastSig){lastSig=sig;page=1}
- const totalPages=Math.max(1,Math.ceil(rows.length/PER_PAGE));
+ const perPage=activeTab==='cpns'?20:PER_PAGE;
+ const totalPages=Math.max(1,Math.ceil(rows.length/perPage));
  if(page>totalPages)page=totalPages;
  if(!rows.length){$('pager').hidden=true;
   if(activeLoc!=='Semua'&&!activeJobLoc){
@@ -548,17 +569,17 @@ function render(){
   panel.innerHTML='<div class="empty"><strong>'+(onlySaved&&!pool().some(j=>SAVED.has(jobKey(j)))?'Belum ada '+tabNoun()+' tersimpan':'Tidak ada '+tabNoun()+' yang cocok')+'</strong>'+(onlySaved&&!pool().some(j=>SAVED.has(jobKey(j)))?'Tekan tombol Simpan pada '+tabNoun()+' yang menarik, lalu kembali ke sini.':'Coba longgarkan kata kunci atau atur ulang filter.')+'<br><button type="button" id="emptyReset">Atur ulang filter</button></div>';
   $('emptyReset').onclick=resetAll;return;
  }
- const pageRows=rows.slice((page-1)*PER_PAGE,page*PER_PAGE);
+ const pageRows=rows.slice((page-1)*perPage,page*perPage);
  panel.innerHTML=pageRows.map(j=>{
   const key=jobKey(j),saved=SAVED.has(key),cc=CAT_COLORS[j.category]||CAT_COLORS['Lainnya'];
   const company=j.company||(j.source_name?'Via '+j.source_name:'Perusahaan tidak dicantumkan');
   const titleHtml=esc(j.title);
-  const applyHtml=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Bid Proyek':'Lamar')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'<span class="apply disabled" aria-disabled="true">Link tidak tersedia</span>';
+  const applyHtml=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Bid Proyek':j.kind==='cpns'?'Daftar di SSCASN':j.kind==='bumn'?'Lamar di BUMN':'Lamar')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'<span class="apply disabled" aria-disabled="true">Link tidak tersedia</span>';
   return '<article class="job" data-key="'+esc(key)+'" title="Klik untuk lihat detail">'
   +'<div class="job-row"><div class="avatar" style="background:'+avColor(j.company||j.title)+'" aria-hidden="true">'+esc(initials(j.company||j.title))+'</div>'
   +'<div class="job-main"><div class="job-top"><div><h3>'+titleHtml+'</h3>'
   +'<div class="company">'+esc(company)+'</div></div></div>'
-  +'<div class="meta"><span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.kind==='freelance'?shortBudget(j.salary):shortSalary(j.salary))+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.bids?'<span>'+icoUsers+j.bids+' penawaran</span>':'')+(j.finish_days?'<span>'+icoTarget+'Target selesai '+j.finish_days+' hari</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'')+'</div>'
+  +'<div class="meta"><span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.kind==='freelance'?shortBudget(j.salary):shortSalary(j.salary))+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.bids?'<span>'+icoUsers+j.bids+' penawaran</span>':'')+(j.kebutuhan?'<span>'+icoUsers+j.kebutuhan+' kebutuhan</span>':'')+(j.deadline?'<span>'+icoClock+'Tutup '+esc(fmtTgl(j.deadline))+'</span>':'')+(j.finish_days?'<span>'+icoTarget+'Target selesai '+j.finish_days+' hari</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'')+'</div>'
   +(j.summary?'<p class="summary">'+esc(j.summary)+'</p>':'')
   +'<div class="tags"><span class="tag tag-cat" style="--tc:'+cc[0]+';--tb:'+cc[1]+'">'+esc(j.category)+'</span>'+(j.work_type?'<span class="tag tag-wt">'+WT_LABEL[j.work_type]+'</span>':'')+'</div></div></div>'
   +'<div class="job-foot"><button type="button" class="save-btn" data-key="'+esc(key)+'" aria-pressed="'+saved+'" aria-label="'+(saved?'Hapus dari tersimpan: ':'Simpan lowongan: ')+esc(j.title)+'">'+icoBmk(saved)+(saved?'Tersimpan':'Simpan')+'</button>'
@@ -630,14 +651,14 @@ function openDetail(key){
  $('dTitle').textContent=j.title;
  $('dCompany').textContent=j.company||(j.source_name?'Via '+j.source_name:'Perusahaan tidak dicantumkan');
  const av=$('dAvatar');av.textContent=initials(j.company||j.title);av.style.background=avColor(j.company||j.title);
- $('dMeta').innerHTML='<span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.salary)+(j.kind==='freelance'?' (budget proyek)':'')+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.bids?'<span>'+icoUsers+j.bids+' penawaran masuk</span>':'')+(j.finish_days?'<span>'+icoTarget+'Target selesai '+j.finish_days+' hari</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'');
+ $('dMeta').innerHTML='<span>'+icoPin+esc(j.location)+'</span>'+(j.salary?'<span>'+icoMoney+esc(j.salary)+(j.kind==='freelance'?' (budget proyek)':'')+'</span>':'')+(j.posted?'<span>'+icoClock+'Diposting '+esc(j.posted)+'</span>':'')+(j.bids?'<span>'+icoUsers+j.bids+' penawaran masuk</span>':'')+(j.kebutuhan?'<span>'+icoUsers+j.kebutuhan+' kebutuhan</span>':'')+(j.deadline?'<span>'+icoClock+'Pendaftaran tutup '+esc(fmtTgl(j.deadline))+'</span>':'')+(j.finish_days?'<span>'+icoTarget+'Target selesai '+j.finish_days+' hari</span>':'')+(j.source_name?'<span>Sumber: '+esc(j.source_name)+'</span>':'');
  const cc=CAT_COLORS[j.category]||CAT_COLORS['Lainnya'];
  $('dTags').innerHTML='<span class="tag tag-cat" style="--tc:'+cc[0]+';--tb:'+cc[1]+'">'+esc(j.category)+'</span>'+(j.work_type?'<span class="tag tag-wt">'+WT_LABEL[j.work_type]+'</span>':'');
  const d=$('dDesc');
  if(j.description){d.textContent=j.description;d.classList.remove('ddesc-empty')}
  else if(j.summary){d.textContent=j.summary;d.classList.remove('ddesc-empty')}
  else{d.textContent='Deskripsi lengkap belum tersedia untuk '+tabNoun()+' ini. Tekan tombol di bawah untuk melihat detailnya di situs sumber.';d.classList.add('ddesc-empty')}
- $('dApply').innerHTML=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Lihat & Bid Proyek':'Lamar Sekarang')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'';
+ $('dApply').innerHTML=j.url?'<a class="apply" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+(j.kind==='freelance'?'Lihat & Bid Proyek':j.kind==='cpns'?'Daftar di SSCASN':j.kind==='bumn'?'Lamar di BUMN':'Lamar Sekarang')+' <svg class="arr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>':'';
  const dsb=$('dShareBtn');if(dsb){dsb.dataset.text=j.title+' di '+(j.company||'')+' ('+j.location+')';dsb.dataset.url=jobLink(j)}
  const m=$('detailModal');m.hidden=false;m.classList.add('open');document.body.style.overflow='hidden';
  const db=m.querySelector('.dbody');if(db)db.scrollTop=0;
@@ -657,7 +678,8 @@ document.addEventListener('DOMContentLoaded',()=>{
 function renderPager(total,totalPages){
  const pg=$('pager');
  if(totalPages<=1){pg.hidden=true;pg.innerHTML='';return}
- const from=(page-1)*PER_PAGE+1,to=Math.min(total,page*PER_PAGE);
+ const perPage=activeTab==='cpns'?20:PER_PAGE;
+ const from=(page-1)*perPage+1,to=Math.min(total,page*perPage);
  let nums=[];
  if(totalPages<=7){nums=Array.from({length:totalPages},(_,i)=>i+1)}
  else{
@@ -783,7 +805,8 @@ fetch('data/jobs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HT
  let savedLoc=null;try{savedLoc=localStorage.getItem('lokerit-loc')}catch(e){}
  if(savedLoc){activeLoc=savedLoc;activeJobLoc=savedLoc==='Semua'?'Semua':mapToJobLoc(savedLoc)}
  if(activeTab==='freelance')$('listTitle').textContent='Daftar Proyek Freelance';
- buildTabs();buildLoc();buildSaved();buildSelects();
+ if(activeTab==='cpns')$('listTitle').textContent='Formasi CPNS & BUMN';
+ buildTabs();buildLoc();buildSaved();buildSelects();updateCpnsBanner();
  const pops=['PHP','Laravel','Fullstack','QA','IT Support','Data','React','Teknisi'];
  $('quickChips').innerHTML='<span>Pencarian populer:</span>'+pops.map(p=>'<button type="button" data-q="'+p+'">'+p+'</button>').join('');
  $('quickChips').querySelectorAll('button').forEach(b=>b.onclick=()=>{q.value=b.dataset.q;render();document.getElementById('daftar').scrollIntoView({behavior:'smooth'})});

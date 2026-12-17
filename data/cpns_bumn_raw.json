@@ -1,0 +1,4312 @@
+{
+ "fetchedAt": "2026-12-17T07:50:00.000Z",
+ "deadline": "2026-12-21",
+ "source": "SSCASN BKN daftar-formasi, panen browser Muse 17 Des 2026",
+ "jobs": [
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Gizi Nasional",
+   "lokasi": "Badan Gizi Nasional | Pusat Data dan Sistem Informasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 18
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Gizi Nasional",
+   "lokasi": "Badan Gizi Nasional | Sekretariat Utama | Biro Manajemen Kinerja",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Gizi Nasional",
+   "lokasi": "Badan Gizi Nasional | Sekretariat Utama | Biro Sumber Daya Manusia dan Organisasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pemeriksa Keuangan",
+   "lokasi": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pemeriksa Keuangan",
+   "lokasi": "Regional Jawa",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Tengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sumatera Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 16
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sumatera Selatan",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jawa Timur",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Tengah",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "BPS Pusat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 20
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Nusa Tenggara Barat",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Riau",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Timur",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sumatera Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 8
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Utara",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Aceh",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 11
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Nusa Tenggara Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Timur",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jambi",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi DKI Jakarta",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kepulauan Riau",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Nusa Tenggara Timur",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Papua",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi DI Yogyakarta",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Barat",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Gorontalo",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sumatera Utara",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sumatera Barat",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Papua Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Tenggara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Utara",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Maluku Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jawa Timur",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 18
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jawa Tengah",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kepulauan Bangka Belitung",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jawa Barat",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jawa Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 13
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kepulauan Riau",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Maluku Utara",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Papua",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Maluku",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jawa Tengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 17
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Banten",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Tenggara",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 7
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Papua",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Barat",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Papua Barat",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Nusa Tenggara Timur",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 7
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Bali",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Selatan",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Papua Barat",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Selatan",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Lampung",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 7
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi DI Yogyakarta",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kalimantan Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi DKI Jakarta",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Kepulauan Bangka Belitung",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Jambi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sumatera Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 9
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Bengkulu",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Tengah",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Lampung",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Gorontalo",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Aceh",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Riau",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Tengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Bengkulu",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Banten",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Maluku",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Bali",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Badan Pusat Statistik",
+   "lokasi": "Provinsi Sulawesi Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 11
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Hak Asasi Manusia",
+   "lokasi": "Kementerian Hak Asasi Manusia",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Hukum",
+   "lokasi": "Kementerian Hukum - Unit Utama",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 106
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Hukum",
+   "lokasi": "Kementerian Hukum - Unit Utama",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 6
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Hukum",
+   "lokasi": "Kementerian Hukum - Unit Utama",
+   "jenisFormasi": "LULUSAN TERBAIK",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Hukum",
+   "lokasi": "Kementerian Hukum - Kantor Wilayah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 80
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Hukum",
+   "lokasi": "Kementerian Hukum - Kantor Wilayah",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+   "lokasi": "Unit Pusat 1",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 9
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan | Subbagian Tata Usaha",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Inspektorat Jenderal | Sekretariat Inspektorat Jenderal | Subbagian Tata Usaha",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Hutan Lestari | Sekretariat Direktorat Jenderal Pengelolaan Hutan Lestari | Subbagian Tata Usaha",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Sekretariat Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Subbagian Tata Usaha",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Badan Penyuluhan dan Pengembangan Sumber Daya Manusia | Sekretariat Badan Penyuluhan dan Pengembangan Sumber Daya Manusia | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Planologi Kehutanan | Sekretariat Direktorat Jenderal Planologi Kehutanan | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Sekretariat Jenderal | Biro Sumber Daya Manusia dan Organisasi | Bagian Administrasi Jabatan Fungsional",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Sekretariat Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Pusat Data dan Informasi | Bidang Pengelolaan Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Sekretariat Direktorat Jenderal Perhutanan Sosial | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Hutan Lestari | Sekretariat Direktorat Jenderal Pengelolaan Hutan Lestari | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Sekretariat Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Inspektorat Jenderal | Sekretariat Inspektorat Jenderal | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENATAAN RUANG LAUT | BALAI PENATAAN RUANG LAUT PADANG | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | PUSAT DATA DAN INFORMASI | BALAI PENGELOLAAN INFORMASI SUMBER DAYA KELAUTAN DAN PERIKANAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | PUSAT DATA DAN INFORMASI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | BADAN PENGENDALIAN DAN PENGAWASAN MUTU HASIL KELAUTAN DAN PERIKANAN | SEKRETARIAT BADAN PENGENDALIAN DAN PENGAWASAN MUTU HASIL KELAUTAN DAN PERIKANAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO HUBUNGAN MASYARAKAT DAN KERJA SAMA LUAR NEGERI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENATAAN RUANG LAUT | BALAI PENATAAN RUANG LAUT MAKASSAR | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENATAAN RUANG LAUT | DIREKTORAT PENGENDALIAN PEMANFAATAN RUANG LAUT | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | PUSAT DATA DAN INFORMASI",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENATAAN RUANG LAUT | DIREKTORAT PEMBINAAN PENATAAN RUANG LAUT | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | PUSAT KEBIJAKAN STRATEGIS | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO KEUANGAN DAN BARANG MILIK NEGARA | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENGELOLAAN KELAUTAN | BALAI BESAR PRODUKSI GARAM KUPANG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | SEKRETARIAT INSPEKTORAT JENDERAL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO UMUM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENATAAN RUANG LAUT | DIREKTORAT PEMANFAATAN RUANG PESISIR DAN PULAU-PULAU KECIL | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Banten",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Inspektorat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi;",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi",
+   "jenisFormasi": "LULUSAN TERBAIK",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Menengah | Sekretariat Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Menengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3319 | Politeknik Negeri Cilacap | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "205 | Universitas Jember | Biro Keuangan dan Umum | Bagian Kepegawaian",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5004 | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi | Bidang Tata Kelola Sistem Pemerintahan Berbasis Elektronik dan Transformasi Digital",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "1915 | Universitas Nusa Cendana | Unit Pelaksana Teknis Pengembang Teknologi Informasi dan Komunikasi | Unit Pelaksana Teknis Pengembang Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3775 | Politeknik Negeri Semarang | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "532 | Universitas Mulawarman | Biro Akademik dan Kemahasiswaan | Bagian Akademik",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6311 | Universitas Papua | Fakultas Teknik | Laboratorium Teknik Elektro",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3044 | Universitas Singaperbangsa Karawang | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6248 | Universitas Mataram | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5085 | Akademi Komunitas Negeri Rejang Lebong | Subbagian Akademik dan Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3727 | Politeknik Negeri Samarinda | Bagian Akademik dan Kemahasiswaan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5060 | Lembaga Layanan Pendidikan Tinggi Wilayah XII",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5299 | Institut Teknologi Bacharuddin Jusuf Habibie | Unit Pelaksana Teknis Teknologi Informasi dan Komunikasi | Unit Pelaksana Teknis Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3348 | Politeknik Negeri Jakarta | Unit Penunjang akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3878 | Politeknik Negeri Ujung Pandang | Jurusan Teknik Informatika dan Komputer | Program Studi Teknik Multimedia dan Jaringan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "1916 | Universitas Nusa Cendana | Unit Pelaksana Teknis Pengembang Teknologi Informasi dan Komunikasi | Unit Pelaksana Teknis Pengembang Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | BALAI PELATIHAN PETERNAKAN BATU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO KERJA SAMA PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI BESAR PERAKITAN DAN MODERNISASI MEKANISASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO HUKUM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | DIREKTORAT PEMETAAN LAHAN DAN IRIGASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | DIREKTORAT PELINDUNGAN DAN PENGENDALIAN LAHAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO ORGANISASI DAN SUMBER DAYA MANUSIA APARATUR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN BANJARBARU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN MAKASSAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO KOMUNIKASI DAN LAYANAN INFORMASI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN SURABAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI BESAR VETERINER DENPASAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO UMUM DAN PENGADAAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | PUSAT PELINDUNGAN VARIETAS TANAMAN DAN PERIZINAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | PUSAT DATA DAN SISTEM INFORMASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN SAMARINDA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI PERAKITAN DAN PENGUJIAN TANAMAN PEMANIS DAN SERAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO PERENCANAAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI BESAR PERAKITAN DAN MODERNISASI SUMBER DAYA LAHAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL TANAMAN PANGAN | SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI BESAR PEMBIBITAN TERNAK UNGGUL DAN HIJAUAN PAKAN TERNAK BATURRADEN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | DIREKTORAT PENYEDIAAN LAHAN DAN IRIGASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | PUSAT PENILAIAN DAN SERTIFIKASI PROFESI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN SEMARANG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI PERAKITAN DAN PENGUJIAN LINGKUNGAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN BANDUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN MEDAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | SEKOLAH MENENGAH KEJURUAN-PP NEGERI BANJARBARU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI BESAR PERAKITAN DAN MODERNISASI PETERNAKAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA TENGAH | BIDTIK POLDA PAPUA TENGAH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORBRIMOB POLRI | RORENMINOPS KORBRIMOB POLRI | BAGREN RORENMINOPS KORBRIMOB POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JAMBI | BIDTIK POLDA JAMBI | SUBBIDTEKKOM BIDTIK POLDA JAMBI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | ROSDM POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | BIDTIK POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | BIDHUMAS POLDA KEP. BABEL | SUBBIDMULMED BIDHUMAS POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES METRO DEPOK POLDA METRO JAYA | SI TIK POLRES METRO DEPOK POLDA METRO JAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | BIDHUMAS POLDA KEPRI | SUBBIDMULMED BIDHUMAS POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | BIDTIK POLDA KEP. BABEL | SUBBIDTEKKOM BIDTIK POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | DITRESNARKOBA POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALBAR | BIDTIK POLDA KALBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTENG | ROOPS POLDA KALTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALSEL | DITRESKRIMUM POLDA KALSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORBRIMOB POLRI | RORENMINOPS KORBRIMOB POLRI | BAGREN RORENMINOPS KORBRIMOB POLRI",
+   "jenisFormasi": "LULUSAN TERBAIK",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BENGKULU | BIDHUMAS POLDA BENGKULU | SUBBIDMULMED BIDHUMAS POLDA BENGKULU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | PUSJARAH POLRI | SET PUSJARAH POLRI | SUBBAGREN SET PUSJARAH POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTB | BID TIK POLDA NTB",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALSEL | ROSDM POLDA KALSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | BID TIK POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | PUSDOKKES POLRI | RUMKIT BHAYANGKARA TK I PUSDOKKES POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BALI | BID TIK POLDA BALI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | POLRES ROKAN HILIR POLDA RIAU | BAG SDM POLRES ROKAN HILIR POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | BIDHUMAS POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | POLRES BENGKALIS POLDA RIAU | BAG SDM POLRES BENGKALIS POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALBAR | BIDKEU POLDA KALBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULSEL | BID TIK POLDA SULSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORTASTIPIDKOR POLRI | DITP2A KORTASTIPIDKOR POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | BIDTIK POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTENG | ROSDM POLDA KALTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTARA | DITINTELKAM POLDA KALTARA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | SPN POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JATENG | BIDTIK POLDA JATENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | STAMAOPS POLRI | RORENMIN STAMAOPS POLRI | BAGSUMDA RORENMIN STAMAOPS POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | ROSDM POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | BID TIK POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA GORONTALO | ROSDM POLDA GORONTALO",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORTASTIPIDKOR POLRI | BAGOPS KORTASTIPIDKOR POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTENG | ROLOG POLDA KALTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA GORONTALO | BIDTIK POLDA GORONTALO",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | BID TIK POLDA KEPRI | SUBBIDTEKKOM BID TIK POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | SETUM POLRI | SUBBAGTAKAH SETUM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | POLRES KEPULAUAN MERANTI POLDA RIAU | BAG SDM POLRES KEPULAUAN MERANTI POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTRA | DITLANTAS POLDA SULTRA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | BARESKRIM POLRI | PUSLABFOR BARESKRIM POLRI | BIDFISKOMFOR PUSLABFOR BARESKRIM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA LAMPUNG | BIDTIK POLDA LAMPUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | BIDTIK POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | BIDTIK POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTARA | BIDTIK POLDA KALTARA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA LAMPUNG | BIDHUMAS POLDA LAMPUNG | SUBBAGRENMIN BIDHUMAS POLDA LAMPUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTARA | DITRESKRIMSUS POLDA KALTARA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTRA | DITRESKRIMSUS POLDA SULTRA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | STAMAOPS POLRI | RORENMIN STAMAOPS POLRI | BAGREN RORENMIN STAMAOPS POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JAMBI | BIDHUMAS POLDA JAMBI | SUBBIDMULMED BIDHUMAS POLDA JAMBI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BENGKULU | BIDTIK POLDA BENGKULU | SUBBIDTEKKOM BIDTIK POLDA BENGKULU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | BID TIK POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | ROSDM POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | ROOPS POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORTASTIPIDKOR POLRI | BAGWASBANTEK KORTASTIPIDKOR POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | BIDHUMAS POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BANTEN | BID TIK POLDA BANTEN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Ahli Pertama",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTENG | BID TIK POLDA KALTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Gorontalo",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Kepulauan Riau",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Maluku Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Kepulauan Bangka Belitung",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Maluku",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Nusa Tenggara Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Tengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Kalimantan Tengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sumatera Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Bengkulu",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Aceh",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Aceh",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Kalimantan Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Kalimantan Timur",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Tengah",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sumatera Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Tenggara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Menengah, Pendidikan Khusus, dan Pendidikan Layanan Khusus | Balai Besar Pengembangan Penjaminan Mutu Pendidikan Vokasi Bidang Otomotif dan Elektronika | BAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Sumatera Barat | Subbagian Umum, Balai GTK Provinsi Sumatera Barat, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Perbukuan | Subbagian Tata Usaha, Pusat Perbukuan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Biro Umum dan Pengadaan Barang dan Jasa | Bagian Rumah Tangga, Persuratan, dan Kearsipan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi | Bidang Tata Kelola Sistem Pemerintahan Berbasis Elektronik dan Transformasi Digital",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi | Bidang Tata Kelola Sistem Pemerintahan Berbasis Elektronik dan Transformasi Digital",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Penjaminan Mutu Pendidikan Provinsi Sulawesi Utara | Subbagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Provinsi Jawa Timur | Bagian Umum, Balai Besar GTK Provinsi Jawa Timur, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Asesmen Pendidikan | Subbagian Tata Usaha, Pusat Asesmen Pendidikan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Kalimantan Tengah | Subbagian Umum, Balai GTK Provinsi Kalimantan Tengah, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Inspektorat Jenderal | Sekretariat Inspektorat Jenderal | Bagian Umum",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Kalimantan Selatan | Subbagian Umum, Balai GTK Provinsi Kalimantan Selatan, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Lampung | Subbagian Umum, Balai GTK Provinsi Lampung, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Besar Penjaminan Mutu Pendidikan Provinsi Jawa Timur | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Strategi Kebijakan Pendidikan | Subbagian Tata Usaha, Pusat Strategi Kebijakan Pendidikan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Sekretariat Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Bagian Keuangan dan Umum, Sekretariat Ditjen PAUD, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Inspektorat Jenderal | Sekretariat Inspektorat Jenderal | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Provinsi D.I. Yogyakarta | Bagian Umum, Balai Besar GTK Provinsi D.I. Yogyakarta, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Penjaminan Mutu Pendidikan Provinsi Kalimantan Barat | Subbagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Kalimantan Barat | Subbagian Umum, Balai GTK Provinsi Kalimantan Barat, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Riau | Subbagian Umum, Balai GTK Provinsi Riau, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Penjaminan Mutu Pendidikan Provinsi Kalimantan Tengah | Subbagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Menengah, Pendidikan Khusus, dan Pendidikan Layanan Khusus | Balai Besar Pengembangan Penjaminan Mutu Pendidikan Vokasi Bidang Mesin dan Teknik Industri | BAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Provinsi Sulawesi Selatan | Bagian Umum, Balai Besar GTK Provinsi Sulawesi Selatan, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Menengah, Pendidikan Khusus, dan Pendidikan Layanan Khusus | Sekretariat Direktorat Jenderal Pendidikan Menengah, Pendidikan Khusus, dan Pendidikan Layanan Khusus | Bagian Program dan Pelaporan, Sekretariat Ditjen Pendidikan Menengah, Pendidikan Khusus, dan Pendidikan Layanan Khusus",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Penjaminan Mutu Pendidikan Provinsi Jambi | Subbagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Penjaminan Mutu Pendidikan Provinsi Sulawesi Barat | Subbagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, Pendidikan Nonformal, dan Pendidikan Informal | Balai Penjaminan Mutu Pendidikan Provinsi Nusa Tenggara Barat | Subbagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5022 | Sekretariat Jenderal | Pusat Pembiayaan dan Asesmen Pendidikan Tinggi | Subbagian Tata Usaha | Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6532 | Sekretariat Jenderal | Pusat Pembiayaan dan Asesmen Pendidikan Tinggi | Bidang Fasilitasi Layanan Pembiayaan Pendidikan Tinggi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6530 | Sekretariat Jenderal | Pusat Pembiayaan dan Asesmen Pendidikan Tinggi | Subbagian Tata Usaha",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6534 | Sekretariat Jenderal | Pusat Pembiayaan dan Asesmen Pendidikan Tinggi | Bidang Pengelolaan Asesmen Pendidikan Tinggi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6269 | Sekretariat Jenderal | Biro Organisasi dan Sumber Daya Manusia | Bagian Manajemen Talenta",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6315 | Lembaga Layanan Pendidikan Tinggi Wilayah XVII | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5016 | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi | Subbagian Tata Usaha | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6530 | Sekretariat Jenderal | Pusat Pembiayaan dan Asesmen Pendidikan Tinggi | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I MEDAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | SEKRETARIAT DIREKTORAT JENDERAL HORTIKULTURA",
+   "jenisFormasi": "LULUSAN TERBAIK",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I PALEMBANG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | DIREKTORAT PELINDUNGAN HORTIKULTURA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PERKEBUNAN | BALAI BESAR PERBENIHAN DAN PELINDUNGAN TANAMAN PERKEBUNAN SURABAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | PUSAT PENILAIAN DAN PENGEMBANGAN KOMPETENSI ASN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | DIREKTORAT PEMETAAN LAHAN DAN IRIGASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | SEKRETARIAT DIREKTORAT JENDERAL HORTIKULTURA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO ORGANISASI DAN SUMBER DAYA MANUSIA APARATUR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I JAYAPURA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | PUSAT PERAKITAN DAN MODERNISASI PERTANIAN HORTIKULTURA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I MAKASSAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL TANAMAN PANGAN | DIREKTORAT PELINDUNGAN TANAMAN PANGAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | DIREKTORAT IRIGASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL TANAMAN PANGAN | SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | DIREKTORAT KESEHATAN MASYARAKAT VETERINER",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | DIREKTORAT PERBENIHAN HORTIKULTURA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL TANAMAN PANGAN | BALAI BESAR PENGEMBANGAN PENGUJIAN MUTU BENIH TANAMAN PANGAN DAN HORTIKULTURA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS II BANJARBARU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL TANAMAN PANGAN | DIREKTORAT PERBENIHAN TANAMAN PANGAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS II MATARAM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PERKEBUNAN | BALAI BESAR PERBENIHAN DAN PELINDUNGAN TANAMAN PERKEBUNAN SURABAYA",
+   "jenisFormasi": "LULUSAN TERBAIK",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL TANAMAN PANGAN | DIREKTORAT ANEKA KACANG DAN UMBI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | PUSAT SOSIAL EKONOMI DAN KEBIJAKAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Mahkamah Agung RI",
+   "lokasi": "PSTI - MAHKAMAH AGUNG RI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 632
+  },
+  {
+   "jabatan": "Penata Kelola Sistem dan Teknologi Informasi",
+   "instansi": "Mahkamah Agung RI",
+   "lokasi": "PSTI - MAHKAMAH AGUNG RI",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 84
+  },
+  {
+   "jabatan": "Sandiman Ahli Pertama",
+   "instansi": "Badan Gizi Nasional",
+   "lokasi": "Badan Gizi Nasional | Sekretariat Utama",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Sandiman Ahli Pertama",
+   "instansi": "Kejaksaan Republik Indonesia",
+   "lokasi": "Kejaksaan Republik Indonesia",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 226
+  },
+  {
+   "jabatan": "Sandiman Ahli Pertama",
+   "instansi": "Kejaksaan Republik Indonesia",
+   "lokasi": "Kejaksaan Republik Indonesia",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 26
+  },
+  {
+   "jabatan": "Sandiman Ahli Pertama",
+   "instansi": "Kejaksaan Republik Indonesia",
+   "lokasi": "Kejaksaan Republik Indonesia",
+   "jenisFormasi": "LULUSAN TERBAIK",
+   "kebutuhan": 8
+  },
+  {
+   "jabatan": "Sandiman Terampil",
+   "instansi": "Badan Siber dan Sandi Negara",
+   "lokasi": "Badan Siber dan Sandi Negara | Direktorat Operasi Keamanan Siber",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Badan Pemeriksa Keuangan",
+   "lokasi": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kejaksaan Republik Indonesia",
+   "lokasi": "Kejaksaan Agung Jakarta",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 16
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kejaksaan Republik Indonesia",
+   "lokasi": "Kejaksaan Agung Jakarta",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 470
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kejaksaan Republik Indonesia",
+   "lokasi": "Kejaksaan Agung Jakarta",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 34
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+   "lokasi": "UPT Imigrasi dan Pemasyarakatan 1",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 37
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+   "lokasi": "Unit Pusat 1",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Badan Penyuluhan dan Pengembangan Sumber Daya Manusia | Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilayah IV | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Hutan Lestari | Balai Pengelolaan Hutan Lestari Wilayah I | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Pusat Pengembangan Hutan Berkelanjutan | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Direktorat Konservasi Spesies dan Genetik | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Konservasi Sumber Daya Alam Kalimantan Barat | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Hutan Lestari | Balai Pengelolaan Hutan Lestari Wilayah V | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Taman Nasional Bukit Barisan Selatan | Bagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Balai Perhutanan Sosial Banjarbaru | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Hutan Lestari | Balai Pengelolaan Hutan Lestari Wilayah X | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Inspektorat Jenderal | Sekretariat Inspektorat Jenderal | Bagian Rencana dan Informasi Hasil Pengawasan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Sekretariat Jenderal | Biro Sumber Daya Manusia dan Organisasi | Bagian Administrasi Sumber Daya Manusia",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Planologi Kehutanan | Direktorat Rencana, Perubahan Kawasan Hutan dan Pembentukan Wilayah Pengelolaan Hutan | Subdirektorat Perubahan Peruntukan dan Fungsi Kawasan Hutan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Taman Nasional Kerinci Seblat | Bagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Sekretariat Jenderal | Biro Umum | Bagian Tata Usaha Pimpinan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Planologi Kehutanan | Balai Pemantapan Kawasan Hutan Wilayah XX | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Sekretariat Jenderal | Biro Umum | Bagian Rumah Tangga Kementerian",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Pusat Pengembangan Hutan Berkelanjutan | Bidang Perencanaan dan Formulasi Pengembangan Hutan Berkelanjutan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Balai Pengendalian Kebakaran Hutan Wilayah Sumatera | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kehutanan",
+   "lokasi": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Sekretariat Direktorat Jenderal Perhutanan Sosial | Subbagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | INSPEKTORAT V | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO PENGADAAN BARANG/JASA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | INSPEKTORAT I | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | INSPEKTORAT II | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | INSPEKTORAT III | SUBBAGIAN TATA USAHA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kelautan dan Perikanan",
+   "lokasi": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO UMUM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Selatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Banten",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Bengkulu",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Barat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sumatera Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+   "lokasi": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Utara",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi;",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Inspektorat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Koperasi",
+   "lokasi": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Pusat Pelatihan Sumber Daya Manusia | Bagian Tata Usaha",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+   "lokasi": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi Sulawesi Utara | Subbagian Umum, Balai GTK Provinsi Sulawesi Utara, Kemendikdasmen",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3776 | Politeknik Negeri Semarang | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5036 | Lembaga Layanan Pendidikan Tinggi Wilayah I | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3350 | Politeknik Negeri Jakarta | Unit Penunjang akademik Teknologi Informasi dan Komunikasi | Jurusan Administrasi Niaga",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5042 | Lembaga Layanan Pendidikan Tinggi Wilayah III | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3673 | Politeknik Negeri Padang | Bagian Keuangan dan Umum | UPA TIK",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3725 | Politeknik Negeri Samarinda | Bagian Perencanaan, Keuangan, dan Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3227 | Politeknik Negeri Bandung | Unit Penunjang Akademik Teknologi Informasi Dan Komunikasi",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5070 | Akademi Komunitas Negeri Pacitan | Subbagian Akademik dan Umum | Subbagian Akademik dan Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3725 | Politeknik Negeri Samarinda | Bagian Perencanaan, Keuangan, dan Umum",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3349 | Politeknik Negeri Jakarta | Unit Penunjang akademik Teknologi Informasi dan Komunikasi | Jurusan Teknik Informatika dan Komputer",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "4489 | Universitas Cenderawasih | Biro Akademik dan Kemahasiswaan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5049 | Lembaga Layanan Pendidikan Tinggi Wilayah V | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5567 | Institut Teknologi Sumatera | Biro Akademik, Perencanaan, dan Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5057 | Lembaga Layanan Pendidikan Tinggi Wilayah X | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5052 | Lembaga Layanan Pendidikan Tinggi Wilayah VI | Bagian Umum | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "4491 | Universitas Cenderawasih | Biro Keuangan dan Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5044 | Lembaga Layanan Pendidikan Tinggi Wilayah IX | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6509 | Institut Seni Indonesia Yogyakarta | Unit Penunjang Akademik Perpustakaan",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5053 | Lembaga Layanan Pendidikan Tinggi Wilayah VII | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "4490 | Universitas Cenderawasih | Biro Perencanaan, Kerja Sama, dan Hubungan Masyarakat",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5062 | Lembaga Layanan Pendidikan Tinggi Wilayah XII",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3734 | Politeknik Negeri Samarinda | Jurusan Administrasi Bisnis | Program Studi D-IV Manajemen Pemasaran",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3567 | Politeknik Negeri Madura | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "2652 | Universitas Tanjungpura | Fakultas Kedokteran | Rumah Sakit Universitas Tanjungpura",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3318 | Politeknik Negeri Cilacap | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "4293 | Universitas Bengkulu | Fakultas Keguruan dan Ilmu Pendidikan | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "6510 | Institut Seni Indonesia Yogyakarta | Fakultas Seni Rupa dan Desain | Bagian Umum",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3227 | Politeknik Negeri Bandung | Unit Penunjang Akademik Teknologi Informasi Dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "2512 | Universitas Tidar | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "453 | Universitas Lampung | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "3963 | Politeknik Pertanian Negeri Payakumbuh | Unit Penunjang Akademik Teknologi Informasi dan Komputer",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+   "lokasi": "5005 | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi | Bidang Tata Kelola Sistem Pemerintahan Berbasis Elektronik dan Transformasi Digital",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | BALAI PELATIHAN PERTANIAN LAMPUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI BESAR VETERINER MAROS",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | PUSAT DATA DAN SISTEM INFORMASI PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI PEMBIBITAN TERNAK UNGGUL DAN HIJAUAN PAKAN TERNAK DENPASAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | PUSAT PELINDUNGAN VARIETAS TANAMAN DAN PERIZINAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO PERENCANAAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PERKEBUNAN | DIREKTORAT TANAMAN SEMUSIM DAN TAHUNAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI PEMBIBITAN TERNAK UNGGUL DAN HIJAUAN PAKAN TERNAK PADANG MANGATAS",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | BALAI BESAR PELATIHAN MANAJEMEN DAN KEPEMIMPINAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK ENJINIRING PERTANIAN INDONESIA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | PUSAT PENDIDIKAN PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO KERJA SAMA PERTANIAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kementerian Pertanian",
+   "lokasi": "Kementerian Pertanian | DIREKTORAT JENDERAL PERKEBUNAN | DIREKTORAT TANAMAN KELAPA SAWIT DAN ANEKA PALMA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORBRIMOB POLRI",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDHUMAS POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | BID TIK POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | DITINTELKAM POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | RORENA POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULSEL | ROOPS POLDA SULSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTRA | BID TIK POLDA SULTRA",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | BIDHUMAS POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | ROLOG POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JAMBI | ROOPS POLDA JAMBI | SUBBAGRENMIN ROOPS POLDA JAMBI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | ITWASDA POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | ROSDM POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | DITRESKRIMSUS POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | POLRES SABU RAIJUA POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA | ROSDM POLDA PAPUA",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTRA | DITLANTAS POLDA SULTRA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALBAR | DITLANTAS POLDA KALBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA | BIDTIK POLDA PAPUA",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | ROOPS POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | STAMARENA POLRI | RORENMIN STAMARENA POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | RORENA POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | ROLOG POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | YANMA POLDA METRO JAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA DIY | BID TIK POLDA DIY",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | SAHLI POLRI | TAUD SAHLI POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JAMBI | ROSDM POLDA JAMBI | SUBBAGRENMIN ROSDM POLDA JAMBI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | ROSDM POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | ROLOG POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMUT | ROOPS POLDA SUMUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | ROSDM POLDA KEP. BABEL | SUBBAGRENMIN ROSDM POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | POLRES BELITUNG TIMUR POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | ROOPS POLDA KEP. BABEL | SUBBAGRENMIN ROOPS POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | ITWASUM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | BID TIK POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTB | ROSDM POLDA NTB",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | POLRES SITARO POLDA SULUT | BAGREN POLRES SITARO POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | DITINTELKAM POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALSEL | DITLANTAS POLDA KALSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BALI | SPRIPIM POLDA BALI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | BIDTIK POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | DIVHUMAS POLRI | BAGRENMIN DIVHUMAS POLRI | SUBBAGBINFUNG BAGRENMIN DIVHUMAS POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | POLRES KARIMUN POLDA KEPRI | SI TIK POLRES KARIMUN POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | DITINTELKAM POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | SPN POLDA RIAU | SUBBAGRENMIN SPN POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA | BIDTIK POLDA PAPUA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | POLRES NATUNA POLDA KEPRI | SIHUMAS POLRES NATUNA POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | BIDPROPAM POLDA KEPRI | SUBBAGRENMIN BIDPROPAM POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | POLRES HALMAHERA BARAT POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | DITRES PPA DAN PPO POLDA JABAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | YANMA POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | ROOPS POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTB | DITRES PPA DAN PPO POLDA NTB",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | DITRES PPA DAN PPO POLDA METRO JAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | DITPOLAIRUD POLDA RIAU | SUBBAGRENMIN DITPOLAIRUD POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | BIDPROPAM POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMSEL | BIDHUMAS POLDA SUMSEL | SUBBAGRENMIN BIDHUMAS POLDA SUMSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | DIRINTELKAM POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | SSDM POLRI | ROBINKAR SSDM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA LAMPUNG | DITINTELKAM POLDA LAMPUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | KABIDPROPAM POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | SAHLI POLRI | TAUD SAHLI POLRI",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | BIDHUMAS POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTRA | SPRIPIM POLDA SULTRA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | DITRESKRIMUM POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JATIM | BID TIK POLDA JATIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | DITINTELKAM POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | RO SDM POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDPROPAM POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BENGKULU | ROOPS POLDA BENGKULU | SUBBAGRENMIN ROOPS POLDA BENGKULU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | POLRES HALMAHERA TENGAH POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | ROOPS POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | BIDTIK POLDA JABAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | POLRES BANGKA BARAT POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTARA | POLRES MALINAU POLDA KALTARA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMSEL | DITRESKRIMSUS POLDA SUMSEL | SUBBAGRENMIN DITRESKRIMSUS POLDA SUMSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA GORONTALO | ROOPS POLDA GORONTALO",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | ITWASDA POLDA JABAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | DITLANTAS POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | SATBRIMOB POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | POLRES SERAM BAGIAN BARAT POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | POLRES ACEH JAYA POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | POLRES SIMEULUE POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | ROSDM POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | BIDPROPAM POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMSEL | ROSDM POLDA SUMSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | POLRES ACEH BESAR POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | BIDHUMAS POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | POLRES BANGKA POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | RORENA POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | DANSATBRIMOB POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | ROSDM POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES PELABUHAN TANJUNG PRIOK POLDA METRO JAYA | BAG SDM POLRES PELABUHAN TANJUNG PRIOK POLDA METRO JAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | DITLANTAS POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | ROSDM POLDA KALTIM",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | BIDPROPAM POLDA JABAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULSEL | BID TIK POLDA SULSEL",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | POLRES TIDORE POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | ROSDM POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BENGKULU | ROSDM POLDA BENGKULU | SUBBAGRENMIN ROSDM POLDA BENGKULU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | DITINTELKAM POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | ITWASDA POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | ROLOG POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | POLRES BELITUNG POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA LAMPUNG | DITRESNARKOBA POLDA LAMPUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTIM | DITRESKRIMSUS POLDA KALTIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | DITRESSIBER POLDA JABAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | SSDM POLRI | ROJIANSTRA SSDM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | ROLOG POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | KARO OPS POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | POLRES BOLAANG MONGONDOW UTARA POLDA SULUT | BAGREN POLRES BOLAANG MONGONDOW UTARA POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | ROOPS POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTRA | BID TIK POLDA SULTRA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMUT | ROLOG POLDA SUMUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | SSDM POLRI | RODALPERS SSDM POLRI | BAGRIMDIK PNS",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | POLRES SABANG POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDTIK POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JATENG | BIDHUMAS POLDA JATENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES METRO JAKARTA SELATAN | BAG SDM POLRES METRO JAKARTA SELATAN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA DIY | DITRESNARKOBA POLDA DIY",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES METRO JAKPUS POLDA METRO JAYA | SI TIK POLRES METRO JAKPUS POLDA METRO JAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | DITRESKRIMSUS POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | PUSLITBANG POLRI | SET PUSLITBANG POLRI",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA LAMPUNG | POLRES PESISIR BARAT | SIE TIK POLRES PESISIR BARAT POLDA LAMPUNG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | POLRES TELUK WONDAMA POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEP. BABEL | POLRES BANGKA TENGAH POLDA KEP. BABEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | ITWASDA POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | KAROLOG POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | POLRES TELUK WONDAMA POLDA PAPUA BARAT",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | BARESKRIM POLRI | PUSLABFOR BARESKRIM POLRI | BIDFISKOMFOR PUSLABFOR BARESKRIM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JAMBI | DITPOLAIRUD POLDA JAMBI | SUBBAGRENMIN DITPOLAIRUD POLDA JAMBI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMBAR | ROOPS POLDA SUMBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDKUM POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUT | POLRES TERNATE POLDA MALUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JATIM | DITRES PPA DAN PPO POLDA JATIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | ROOPS POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | DITRES PPA DAN PPO POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDKEU POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORBRIMOB POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | DITSAMAPTA POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMSEL | BIDTIK POLDA SUMSEL | SUBBIDTEKINFO BIDTIK POLDA SUMSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA NTT | ROLOG POLDA NTT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMSEL | SPN POLDA SUMSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | KABIDTIK POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 4
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | ROOPS POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA MALUKU | DITLANTAS POLDA MALUKU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULBAR | BIDTIK POLDA SULBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BANTEN | DITLANTAS POLDA BANTEN",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | PUSDOKKES POLRI | SET PUSDOKKES POLRI | BAGRENMIN SETPUSDOKKES POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA | BIDTIK POLDA PAPUA",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BENGKULU | ROLOG POLDA BENGKULU | SUBBAGRENMIN ROLOG POLDA BENGKULU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JATIM | ITWASDA POLDA JATIM",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | ROSDM POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | KARO RENA POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | DITRESSIBER POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA | ROSDM POLDA PAPUA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | PUSKEU POLRI | BIDDAL PUSKEU POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 2
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | ITWASUM POLRI | RORENMIN ITWASUM POLRI",
+   "jenisFormasi": "PENYANDANG DISABILITAS",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDDOKKES POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | POLRES KEPULAUAN ANAMBAS POLDA KEPRI | SI TIK POLRES KEPULAUAN ANAMBAS POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALBAR | DITRES PPA DAN PPO POLDA KALBAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | ROLOG POLDA JABAR",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | IRWASDA POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | PUSLITBANG POLRI | SET PUSLITBANG POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT DAYA | RO SDM POLDA PAPUA BARAT DAYA",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMUT | BIDKEU POLDA SUMUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SUMUT | DITRESSIBER POLDA SUMUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | YANMA POLRI | SUBBAGRENMIN YANMA POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULSEL | BID TIK POLDA SULSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | DIVHUMAS POLRI | URKEU DIVHUMAS POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULTENG | ROLOG POLDA SULTENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALTARA | ROSDM POLDA KALTARA",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | ROSDM POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA ACEH | RORENA POLDA ACEH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KEPRI | POLRES BINTAN POLDA KEPRI | BAG SDM POLRES BINTAN POLDA KEPRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA SULUT | DITINTELKAM POLDA SULUT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA KALSEL | ROOPS POLDA KALSEL",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA RIAU | BIDLABFOR POLDA RIAU | SUBBAGRENMIN BIDLABFOR POLDA RIAU",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA TENGAH | BIDTIK POLDA PAPUA TENGAH",
+   "jenisFormasi": "PUTRA/PUTRI PAPUA",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | ITWASUM POLRI | RORENMIN ITWASUM POLRI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 3
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA DIY | DITPAMOBVIT POLDA DIY",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA BALI | BIDPROPAM POLDA BALI",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JATENG | DITRES PPA DAN PPO POLDA JATENG",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA TENGAH | BIDTIK POLDA PAPUA TENGAH",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 5
+  },
+  {
+   "jabatan": "Pranata Komputer Terampil",
+   "instansi": "Kepolisian Negara",
+   "lokasi": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDDOKKES POLDA PAPUA BARAT | RUMKIT BHAYANGKARA TK IV LOEDEWIJK MANDATJAN BIDDOKKES POLDA PAPUA BARAT",
+   "jenisFormasi": "UMUM",
+   "kebutuhan": 1
+  }
+ ]
+}
