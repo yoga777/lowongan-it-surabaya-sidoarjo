@@ -1,117 +1,758 @@
 {
- "fetchedAt": "2026-12-04T02:00:00Z",
+ "fetchedAt": "2026-12-17T07:58:18Z",
  "jobs": [
   {
-   "bidCount": 9,
-   "budgetHigh": 300000,
-   "budgetLow": 200000,
-   "budgetText": "Rp 200,000 - 300,000",
-   "city": "Bogor",
-   "description": "Saya sedang mencari script cek id game seperti mlbb yang mana bisa cek nickname, region, dan topup nya",
+   "title": "Lowongan Kerja IT Dev Team (Full stack)",
+   "url": "https://projects.co.id/public/browse_projects/view/726a1d/lowongan-kerja-it-dev-team-full-stack",
+   "owner": "andylim8461",
+   "city": "",
+   "budgetLow": 8000000,
+   "budgetHigh": 12000000,
+   "budgetText": "Rp 8,000,000 - 12,000,000",
+   "bidCount": 177,
+   "finishDays": 30,
+   "publishedDate": "10/12/2026",
+   "skills": [
+    "MySQL",
+    "JavaScript",
+    "HTML",
+    "NodeJS",
+    "SQL Server",
+    "MS SQL",
+    "Golang"
+   ],
+   "description": "Lowongan Kerja IT Dev Team (Full stack) Lokasi: Indonesia Sistem Kerja: Remote / Full Work From Home"
+  },
+  {
+   "title": "IT Development Team – Full Stack Developer, DevOps Engineer",
+   "url": "https://projects.co.id/public/browse_projects/view/3b6b1d/it-development-team-full-stack-developer-devops-engineer",
+   "owner": "hallo-hrtsg",
+   "city": "Kota Bekasi",
+   "budgetLow": 6000000,
+   "budgetHigh": 10000000,
+   "budgetText": "Rp 6,000,000 - 10,000,000",
+   "bidCount": 21,
+   "finishDays": 30,
+   "publishedDate": "16/12/2026",
+   "skills": [
+    "Programming"
+   ],
+   "description": "We're expanding our IT Development Team! Kami mencari talenta IT profesional yang siap berkontribusi"
+  },
+  {
+   "title": "Jasa Install Plugin Claude",
+   "url": "https://projects.co.id/public/browse_projects/view/1d6b1d/jasa-install-plugin-claude",
+   "owner": "stevendjingga",
+   "city": "",
+   "budgetLow": 500000,
+   "budgetHigh": 600000,
+   "budgetText": "Rp 500,000 - 600,000",
+   "bidCount": 55,
    "finishDays": 3,
-   "owner": "ChannX",
+   "publishedDate": "14/12/2026",
+   "skills": [
+    "Web Research",
+    "Software Installation",
+    "Web Programming",
+    "Website",
+    "Website Building",
+    "Web Scrapping",
+    "Artificial Intelligence",
+    "Claude Code"
+   ],
+   "description": "Butuh jasa install plugin untuk tools di claude, diutamakan yang sudah pernah install plugin di clau"
+  },
+  {
+   "title": "Dicari 4 Evaluator UI/UX Designer untuk Pengujian Usability Prototipe Figma di Smartphone (Metode SMART Heuristics – Live Zoom Recorded)",
+   "url": "https://projects.co.id/public/browse_projects/view/0b6b1d/dicari-4-evaluator-uiux-designer-untuk-pengujian-usability-prototipe-figma-di-smartphone-metode-smart-heuristics-live-zoom-recorded",
+   "owner": "AsySyafii",
+   "city": "",
+   "budgetLow": 250000,
+   "budgetHigh": 500000,
+   "budgetText": "Rp 250,000 - 500,000",
+   "bidCount": 17,
+   "finishDays": 7,
+   "publishedDate": "13/12/2026",
+   "skills": [
+    "Android",
+    "UI Design",
+    "UX Design"
+   ],
+   "description": "Tentang Proyek Kami membutuhkan 4 orang UI/UX Designer (atau praktisi desain antarmuka aplikasi mobi"
+  },
+  {
+   "title": "Dicari 4 Evaluator UI/UX Designer untuk Pengujian Usability Prototipe Figma di Smartphone (Metode SMART Heuristics – Live Zoom Recorded)",
+   "url": "https://projects.co.id/public/browse_projects/view/ba6a1d/dicari-4-evaluator-uiux-designer-untuk-pengujian-usability-prototipe-figma-di-smartphone-metode-smart-heuristics-live-zoom-recorded",
+   "owner": "AsySyafii",
+   "city": "",
+   "budgetLow": 250000,
+   "budgetHigh": 500000,
+   "budgetText": "Rp 250,000 - 500,000",
+   "bidCount": 11,
+   "finishDays": 7,
+   "publishedDate": "13/12/2026",
+   "skills": [
+    "Android",
+    "UI Design",
+    "UX Design"
+   ],
+   "description": "Tentang Proyek Kami membutuhkan 4 orang UI/UX Designer (atau praktisi desain antarmuka aplikasi mobi"
+  },
+  {
+   "title": "Modul payment gateway",
+   "url": "https://projects.co.id/public/browse_projects/view/ab6a1d/modul-payment-gateway",
+   "owner": "fmkelana",
+   "city": "Kab. Malang",
+   "budgetLow": 1000000,
+   "budgetHigh": 10000000,
+   "budgetText": "Rp 1,000,000 - 10,000,000",
+   "bidCount": 106,
+   "finishDays": 7,
+   "publishedDate": "11/12/2026",
+   "skills": [
+    "API Gateway"
+   ],
+   "description": "Saya punya project yang membutuhkan modul payment gateway"
+  },
+  {
+   "title": "Update Titip Google Maps",
+   "url": "https://projects.co.id/public/browse_projects/view/4b6a1d/update-titip-google-maps",
+   "owner": "Novitarhyn",
+   "city": "Kota Semarang",
+   "budgetLow": 150000,
+   "budgetHigh": 150000,
+   "budgetText": "Rp 150,000 - 150,000",
+   "bidCount": 20,
+   "finishDays": 7,
+   "publishedDate": "09/12/2026",
+   "skills": [
+    "Google Maps"
+   ],
+   "description": "Update titip lokasi di Google Maps"
+  },
+  {
+   "title": "java programmer",
+   "url": "https://projects.co.id/public/browse_projects/view/d0691d/java-programmer",
+   "owner": "misstari",
+   "city": "",
+   "budgetLow": 4000000,
+   "budgetHigh": 7000000,
+   "budgetText": "Rp 4,000,000 - 7,000,000",
+   "bidCount": 178,
+   "finishDays": 30,
+   "publishedDate": "07/12/2026",
+   "skills": [
+    "Java",
+    "JavaScript",
+    "Java Spring MVC",
+    "Java Swing",
+    "Java Native"
+   ],
+   "description": "Dicari java programmer"
+  },
+  {
+   "title": "Penetration test web app.",
+   "url": "https://projects.co.id/public/browse_projects/view/156a1d/penetration-test-web-app",
+   "owner": "hery.irawan",
+   "city": "Kota Jakarta Selatan",
+   "budgetLow": 2000000,
+   "budgetHigh": 5000000,
+   "budgetText": "Rp 2,000,000 - 5,000,000",
+   "bidCount": 64,
+   "finishDays": 7,
+   "publishedDate": "06/12/2026",
+   "skills": [
+    "Penetration Testing"
+   ],
+   "description": "Penetration test untuk web app"
+  },
+  {
+   "title": "Teknisi IT",
+   "url": "https://projects.co.id/public/browse_projects/view/a6691d/teknisi-it",
+   "owner": "Valtekindo",
+   "city": "Kota Bandung",
+   "budgetLow": 250000,
+   "budgetHigh": 350000,
+   "budgetText": "Rp 250,000 - 350,000",
+   "bidCount": 21,
+   "finishDays": 1,
    "publishedDate": "04/12/2026",
    "skills": [
-    "Laravel Framework",
+    "Networking"
+   ],
+   "description": "Dibutuhkan teknisi IT"
+  },
+  {
+   "title": "Script Check ID Game",
+   "url": "https://projects.co.id/public/browse_projects/view/8e691d/script-check-id-game",
+   "owner": "ChannX",
+   "city": "Kota Bogor",
+   "budgetLow": 200000,
+   "budgetHigh": 300000,
+   "budgetText": "Rp 200,000 - 300,000",
+   "bidCount": 64,
+   "finishDays": 3,
+   "publishedDate": "04/12/2026",
+   "skills": [
+    "Laravel",
     "NodeJS",
     "ReactJS",
     "TypeScript"
    ],
-   "title": "Script Check ID Game",
-   "url": "https://projects.co.id/public/browse_projects/view/8e691d/script-check-id-game"
+   "description": "Membuat script check ID game"
   },
   {
-   "bidCount": 96,
-   "budgetHigh": 10000000,
-   "budgetLow": 5000000,
-   "budgetText": "Rp 5,000,000 - 10,000,000",
-   "city": "Jakarta Barat",
-   "description": "OPEN RECRUITMENT — FULL-STACK WEB DEVELOPER. Oslera | EdTech Startup. Platform belajar kedokteran berbasis flashcard dan spaced repetition untuk persiapan ujian kompetensi. Membangun MVP web app: PWA responsif (mobile-first), registrasi/login, flashcard dengan algoritma FSRS, Practice Mode, bookmark, streak dan progres belajar.",
-   "finishDays": 21,
-   "owner": "Andi555",
+   "title": "Membuat Aplikasi sederhana berbasis WEB",
+   "url": "https://projects.co.id/public/browse_projects/view/7a681d/membuat-aplikasi-sederhana-berbasis-web",
+   "owner": "RizalAja",
+   "city": "Kab. Sleman",
+   "budgetLow": 2000000,
+   "budgetHigh": 4000000,
+   "budgetText": "Rp 2,000,000 - 4,000,000",
+   "bidCount": 109,
+   "finishDays": 14,
+   "publishedDate": "03/12/2026",
+   "skills": [
+    "PHP",
+    "MySQL",
+    "Website Development"
+   ],
+   "description": "Membuat Aplikasi sederhana berbasis WEB untuk pendataan"
+  },
+  {
+   "title": "Uji dokumentasi dPanel (Raspberry Pi)",
+   "url": "https://projects.co.id/public/browse_projects/view/aa681d/uji-dokumentasi-dpanel-raspberry-pi",
+   "owner": "dpanel",
+   "city": "Kota Surabaya",
+   "budgetLow": 100000,
+   "budgetHigh": 250000,
+   "budgetText": "Rp 100,000 - 250,000",
+   "bidCount": 3,
+   "finishDays": 3,
+   "publishedDate": "03/12/2026",
+   "skills": [
+    "Linux",
+    "Raspberry Pi"
+   ],
+   "description": "Menguji dokumentasi dPanel di Raspberry Pi"
+  },
+  {
+   "title": "Pembuatan Website Whatsapp Blast",
+   "url": "https://projects.co.id/public/browse_projects/view/2b681d/pembuatan-website-whatsapp-blast",
+   "owner": "santoso123",
+   "city": "Kota Jakarta Timur",
+   "budgetLow": 1000000,
+   "budgetHigh": 3000000,
+   "budgetText": "Rp 1,000,000 - 3,000,000",
+   "bidCount": 87,
+   "finishDays": 14,
    "publishedDate": "02/12/2026",
    "skills": [
-    "Web Programming",
-    "Web Design",
-    "Website Building"
+    "PHP",
+    "NodeJS",
+    "WhatsApp API"
    ],
-   "title": "Pembuatan Website Pembelajaran Kedokteran Berbasis Flashcard",
-   "url": "https://projects.co.id/public/browse_projects/view/3d691d/pembuatan-website-pembelajaran-kedokteran-berbasis-flashcard"
+   "description": "Pembuatan website whatsapp blast"
   },
   {
-   "bidCount": 100,
-   "budgetHigh": 7000000,
-   "budgetLow": 5000000,
-   "budgetText": "Rp 5,000,000 - 7,000,000",
-   "city": "Jakarta Barat",
-   "description": "Kami membutuhkan WordPress Developer berpengalaman untuk mengembangkan website corporate dengan estimasi 35–40 halaman. Pekerjaan berfokus pada implementasi desain menjadi website yang responsif dan berfungsi penuh, dilengkapi fitur custom: Regulatory Database, Visa Finder, Position Finder, serta Certificate Validity Checker.",
-   "finishDays": 14,
-   "owner": "Andi555",
+   "title": "Mentor Belajar Mapserver",
+   "url": "https://projects.co.id/public/browse_projects/view/9d681d/mentor-belajar-mapserver",
+   "owner": "gislearner",
+   "city": "",
+   "budgetLow": 500000,
+   "budgetHigh": 1000000,
+   "budgetText": "Rp 500,000 - 1,000,000",
+   "bidCount": 12,
+   "finishDays": 7,
+   "publishedDate": "01/12/2026",
+   "skills": [
+    "GIS",
+    "MapServer"
+   ],
+   "description": "Mentor belajar Mapserver"
+  },
+  {
+   "title": "Dicari Pengajar / Mentor IT",
+   "url": "https://projects.co.id/public/browse_projects/view/3e681d/dicari-pengajar-mentor-it",
+   "owner": "edutechid",
+   "city": "Kota Bandung",
+   "budgetLow": 1000000,
+   "budgetHigh": 2000000,
+   "budgetText": "Rp 1,000,000 - 2,000,000",
+   "bidCount": 45,
+   "finishDays": 30,
    "publishedDate": "01/12/2026",
    "skills": [
     "Programming",
-    "Cross Platform Programming",
-    "Database Programming",
-    "Web Programming",
-    "Wordpress",
-    "Wordpress Templates"
+    "Teaching"
    ],
-   "title": "WordPress Developer – Corporate Website & Custom Features",
-   "url": "https://projects.co.id/public/browse_projects/view/46691d/wordpress-developer-corporate-website-amp-custom-features"
+   "description": "Dicari pengajar / mentor IT"
   },
   {
-   "bidCount": 305,
-   "budgetHigh": 750000,
-   "budgetLow": 400000,
-   "budgetText": "Rp 400,000 - 750,000",
-   "city": "",
-   "description": "Saya mencari freelancer yang bisa membuat aplikasi berbasis web. MEMBER: login member (user ID dan password diterbitkan ADMIN), halaman utama berisi form & upload gambar, setelah itu langsung logout. ADMIN: login admin, halaman utama list data dan gambar yang diinput member, fitur pembuatan user ID dan password.",
-   "finishDays": 5,
-   "owner": "pakjo073",
-   "publishedDate": "29/11/2026",
+   "title": "QA TESTER",
+   "url": "https://projects.co.id/public/browse_projects/view/f0681d/qa-tester",
+   "owner": "coolpayid",
+   "city": "Kota Jakarta Selatan",
+   "budgetLow": 3000000,
+   "budgetHigh": 5000000,
+   "budgetText": "Rp 3,000,000 - 5,000,000",
+   "bidCount": 98,
+   "finishDays": 30,
+   "publishedDate": "30/11/2026",
    "skills": [
-    "Web Programming",
+    "QA Testing",
+    "Software Testing"
+   ],
+   "description": "Dibutuhkan QA tester"
+  },
+  {
+   "title": "I need someone to review my web app security",
+   "url": "https://www.peopleperhour.com/freelance-jobs/software-testing/i-need-someone-to-review-my-web-app-security-4535108",
+   "description": "I am looking for an experienced web application security specialist to review my web app and identify security vulnerabilities.",
+   "skills": [
+    "Software Testing",
+    "Web App Security"
+   ],
+   "budgetLow": 112,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 36,
+   "publishedDate": "2026-12-17",
+   "owner": "Ben H.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "WordPress course booking system with calendar, logins and Stripe",
+   "url": "https://www.peopleperhour.com/freelance-jobs/cms-development/wordpress-course-booking-system-with-calendar-logins-and-st-4535080",
+   "description": "WordPress course booking system with calendar, logins and Stripe payments for a UK training provider.",
+   "skills": [
+    "WordPress",
+    "CMS Development",
+    "Stripe"
+   ],
+   "budgetLow": 268,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 84,
+   "publishedDate": "2026-12-17",
+   "owner": "Increase Traffic Ltd",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "WordPress developer required for Marathi travel stories website",
+   "url": "https://www.peopleperhour.com/freelance-jobs/e-commerce-cms-development/wordpress-developer-required-for-marathi-travel-stories-webs-4535076",
+   "description": "WordPress developer required for a Marathi travel stories website.",
+   "skills": [
+    "WordPress",
+    "E-commerce CMS Development"
+   ],
+   "budgetLow": 150,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 31,
+   "publishedDate": "2026-12-17",
+   "owner": "Vishal C.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "SEO tool for CMS site",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/seo-tool-for-cms-site-4535071",
+   "description": "SEO tool for a CMS site.",
+   "skills": [
+    "Website Development",
+    "SEO",
+    "CMS"
+   ],
+   "budgetLow": 57,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 39,
+   "publishedDate": "2026-12-17",
+   "owner": "Jonathan B.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Inventory tracking system",
+   "url": "https://www.peopleperhour.com/freelance-jobs/e-commerce-cms-development/inventor-tracking-system-4534991",
+   "description": "Inventory tracking system development project.",
+   "skills": [
+    "E-commerce CMS Development",
+    "Inventory System"
+   ],
+   "budgetLow": 500,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 59,
+   "publishedDate": "2026-12-15",
+   "owner": "Garrett K.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Optimised pet shop website",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/optimised-pet-shop-website-4534988",
+   "description": "Optimised pet shop website project.",
+   "skills": [
+    "Website Development"
+   ],
+   "budgetLow": 345,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 46,
+   "publishedDate": "2026-12-15",
+   "owner": "Slam ..",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Shopify expert",
+   "url": "https://www.peopleperhour.com/freelance-jobs/e-commerce-cms-development/shopify-expert-4534965",
+   "description": "Shopify expert needed for e-commerce website work.",
+   "skills": [
+    "Shopify",
+    "E-commerce"
+   ],
+   "budgetLow": 510,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 69,
+   "publishedDate": "2026-12-15",
+   "owner": "Philip J.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Client-facing website",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/client-facing-website-4534804",
+   "description": "Client-facing website development project.",
+   "skills": [
+    "Website Development"
+   ],
+   "budgetLow": 40,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "/hr",
+   "bidCount": 14,
+   "publishedDate": "2026-12-14",
+   "owner": "Susan S.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Attendance system",
+   "url": "https://www.peopleperhour.com/freelance-jobs/software-development/attendance-system-4534598",
+   "description": "Attendance system development project.",
+   "skills": [
+    "Software Development"
+   ],
+   "budgetLow": 51,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 58,
+   "publishedDate": "2026-12-12",
+   "owner": "Andrew M.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Football website",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/football-website-4534494",
+   "description": "Football website development project.",
+   "skills": [
+    "Website Development"
+   ],
+   "budgetLow": 638,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 59,
+   "publishedDate": "2026-12-11",
+   "owner": "Anthony P.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Virtual assistant / developer support",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/virtual-assistant-4534466",
+   "description": "Virtual assistant / developer support project.",
+   "skills": [
+    "Technology & Programming"
+   ],
+   "budgetLow": 39,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "/hr",
+   "bidCount": 62,
+   "publishedDate": "2026-12-11",
+   "owner": "Ahmed S.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Developer needed",
+   "url": "https://www.peopleperhour.com/freelance-jobs/software-development/developer-needed-4534442",
+   "description": "Developer needed for software development project.",
+   "skills": [
+    "Software Development"
+   ],
+   "budgetLow": 351,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 106,
+   "publishedDate": "2026-12-11",
+   "owner": "Adrain C.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "EMR system",
+   "url": "https://www.peopleperhour.com/freelance-jobs/software-development/emr-system-4534301",
+   "description": "EMR system development project.",
+   "skills": [
+    "Software Development",
+    "EMR"
+   ],
+   "budgetLow": 255,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 52,
+   "publishedDate": "2026-12-10",
+   "owner": "Aden M.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Website development project",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/website-development-project-4534222",
+   "description": "Website development project.",
+   "skills": [
+    "Website Development"
+   ],
+   "budgetLow": 160,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 66,
+   "publishedDate": "2026-12-09",
+   "owner": "Raj P.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Website development project",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/website-development-project-4534219",
+   "description": "Website development project.",
+   "skills": [
+    "Website Development"
+   ],
+   "budgetLow": 191,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 59,
+   "publishedDate": "2026-12-09",
+   "owner": "Raj P.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Create new Website",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/create-new-website-4534179",
+   "description": "Hello, I’m looking for a web designer to create a professional website for my consulting services. If this is something you can assist with, please reach out to me with examples of your work and your pricing. Thank you!",
+   "skills": [
+    "Website Development",
     "Web Design"
    ],
-   "title": "Membuat Aplikasi sederhana Berbasis WEB",
-   "url": "https://projects.co.id/public/browse_projects/view/f5681d/membuat-aplikasi-sederhana-berbasis-web"
+   "budgetLow": 100,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 114,
+   "publishedDate": "2026-12-09",
+   "owner": "Shan S.",
+   "city": "",
+   "finishDays": 0
   },
   {
-   "bidCount": 10,
-   "budgetHigh": 250000,
-   "budgetLow": 200000,
-   "budgetText": "Rp 200,000 - 250,000",
-   "city": "",
-   "description": "Kami ingin membuktikan bahwa panduan menghubungkan server dengan agen dPanel berjalan lancar di perangkat rumahan: hubungkan Raspberry Pi milik Anda ke dPanel dengan satu perintah, lalu kelola lewat dashboard (terminal di browser dan file manager), dan laporkan kesulitan serta feedback dokumentasinya.",
-   "finishDays": 7,
-   "owner": "",
-   "publishedDate": "29/11/2026",
+   "title": "Website changing to dynamic",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/website-changing-to-dynamic-4533941",
+   "description": "I have a Wordpress website that my friend kindly created. I think it requires coding. I’m not tech savvy. I was advised to use you to get the website ‘dynamic’ so I can update and access the website myself. It also needs SEO, no black hat techniques.",
    "skills": [
-    "Linux",
-    "Embedded Linux",
-    "Debian",
-    "Ubuntu",
-    "Linux Administration"
+    "WordPress",
+    "Website Development",
+    "SEO"
    ],
-   "title": "Uji Dokumentasi dPanel: Hubungkan Raspberry Pi (Ubuntu/Debian) dengan Agen dPanel",
-   "url": "https://projects.co.id/public/browse_projects/view/e9681d/uji-dokumentasi-dpanel-hubungkan-raspberry-pi-ubuntudebian-dengan-agen-dpanel"
+   "budgetLow": 153,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 108,
+   "publishedDate": "2026-12-07",
+   "owner": "Suzannah M.",
+   "city": "",
+   "finishDays": 0
   },
   {
-   "bidCount": 19,
-   "budgetHigh": 200000,
-   "budgetLow": 150000,
-   "budgetText": "Rp 150,000 - 200,000",
-   "city": "",
-   "description": "Membuat video tutorial (diposting di Threads) tentang cara membuat aplikasi PPOB di HP menggunakan AI, mengikuti panduan resmi penyelenggara, termasuk demo sandbox dan segmen MCP sekitar 1 menit.",
-   "finishDays": 0,
-   "owner": "",
-   "publishedDate": "",
+   "title": "Interactive PDF Development",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/interactive-pdf-development-4533869",
+   "description": "Hi, I would like assistance with transforming a PSD/PDF design into a fully interactive hosted PDF document.",
    "skills": [
-    "Video Tutorial",
-    "AI"
+    "PDF Development",
+    "Website Development"
    ],
-   "title": "Video Tutorial Threads: Bikin Aplikasi PPOB di HP Pakai AI",
-   "url": "https://projects.co.id/public/browse_projects/view/8c681d/video-tutorial-threads-bikin-aplikasi-ppob-di-hp-pakai-ai-35-menit"
+   "budgetLow": 200,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 55,
+   "publishedDate": "2026-12-07",
+   "owner": "Taffy C.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Portofolio tracking website",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/portofolio-tracking-website-4533827",
+   "description": "Please read the whole description or your proposal might simply be ignored. I need someone that is able to build a portfolio tracking website.",
+   "skills": [
+    "Website Development"
+   ],
+   "budgetLow": 107,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 64,
+   "publishedDate": "2026-12-07",
+   "owner": "Dan C.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "GoHighLevel expert: real estate CRM, WhatsApp API and AI agent",
+   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/gohighlevel-expert-real-estate-crm-whatsapp-api-and-ai-agent-4533806",
+   "description": "Real estate developer in Lima, Peru. We need a GoHighLevel expert to set up, in OUR account, a CRM with WhatsApp API and AI agent.",
+   "skills": [
+    "GoHighLevel",
+    "CRM",
+    "WhatsApp API",
+    "AI Agent"
+   ],
+   "budgetLow": 1000,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 49,
+   "publishedDate": "2026-12-07",
+   "owner": "Alejandro D.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Convert 2 web apps into iphone and android apps and publish them",
+   "url": "https://www.peopleperhour.com/freelance-jobs/mobile-development/convert-2-web-apps-into-iphone-and-android-apps-and-publish-them-4533754",
+   "description": "I have two finished, working web apps, ready to turn into store apps: - Umami Diabetic: an Italian-speaking app.",
+   "skills": [
+    "Mobile Development",
+    "iOS",
+    "Android"
+   ],
+   "budgetLow": 17,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 37,
+   "publishedDate": "2026-12-06",
+   "owner": "Stefano F.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "WordPress / WooCommerce online cosmetics store",
+   "url": "https://www.peopleperhour.com/freelance-jobs/e-commerce-cms-development/wordpress-woocommerce-online-cosmetics-store-4533703",
+   "description": "Hello, I am looking for an experienced WordPress / WooCommerce developer to build an online store for cosmetics.",
+   "skills": [
+    "WordPress",
+    "WooCommerce",
+    "E-commerce"
+   ],
+   "budgetLow": 642,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 131,
+   "publishedDate": "2026-12-05",
+   "owner": "George T.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "E-commerce website for retail sole trader + ongoing maintenance",
+   "url": "https://www.peopleperhour.com/freelance-jobs/e-commerce-cms-development/e-commerce-website-for-retail-sole-trader-ongoing-maintenance-4533333",
+   "description": "I need a developer to build a new e-commerce website for a small UK retail business. It should be modern and include ongoing maintenance.",
+   "skills": [
+    "E-commerce",
+    "Website Development"
+   ],
+   "budgetLow": 1300,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 133,
+   "publishedDate": "2026-12-03",
+   "owner": "Kaamil S.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "Developing an educational resource",
+   "url": "https://www.peopleperhour.com/freelance-jobs/website-development/developing-an-educational-resource-4533243",
+   "description": "I want to start an educational website. It will focus on revision and learning material for GCSE and A-level students.",
+   "skills": [
+    "Website Development",
+    "Education"
+   ],
+   "budgetLow": 1500,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 101,
+   "publishedDate": "2026-12-03",
+   "owner": "V P.",
+   "city": "",
+   "finishDays": 0
+  },
+  {
+   "title": "C#/.NET Developer – Hyperliquid & Lighter",
+   "url": "https://www.peopleperhour.com/freelance-jobs/software-development/c-net-developer-hyperliquid-lighter-4533100",
+   "description": "# C#/.NET Developer Wanted – Cryptocurrency Trading Desktop Application. We are looking for an experienced C#/.NET developer.",
+   "skills": [
+    "C#",
+    ".NET",
+    "Cryptocurrency Trading"
+   ],
+   "budgetLow": 100,
+   "budgetHigh": 0,
+   "currency": "USD",
+   "budgetSuffix": "",
+   "bidCount": 36,
+   "publishedDate": "2026-12-02",
+   "owner": "Hyon Woo L.",
+   "city": "",
+   "finishDays": 0
   },
   {
    "bidCount": 1,
@@ -130,140 +771,6 @@
    ],
    "title": "DI BELI AKUN ADSENSE 2024 KEBAWAH YANG SUDAH PIN PO PLUS BLOG/DOMAIN",
    "url": "https://projects.co.id/public/browse_projects/view/000000/dibeli-akun-adsense-contoh-uji"
-  },
-  {
-   "title": "Build e-commerce website for my coffee sales business",
-   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/e-commerce-cms-development/build-e-commerce-website-for-my-coffee-sales-business-4533401",
-   "description": "I'm looking for someone to help me with my vision of making a visually stunning but classy website to showcase my coffee and chocolate truffles. It must give me ability to change sales stock easily, email, and SEO ready. I have AI images and text ready to go. Timescale is up to April 2027 to go live.",
-   "skills": [
-    "E-commerce",
-    "Website Development",
-    "SEO"
-   ],
-   "budgetLow": 264,
-   "budgetHigh": 0,
-   "currency": "GBP",
-   "publishedDate": "2026-12-03",
-   "finishDays": 0,
-   "bidCount": 62,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
-  },
-  {
-   "title": "Build a WordPress website from a finished design",
-   "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/build-a-wordpress-website-from-a-finished-design-4533380",
-   "description": "I need a WordPress developer to build my firm's website from a completed design. All the copy, layout and images are done, and I'll provide the HTML file plus desktop and mobile screenshots. The job: 9 pages and 4 blog posts matching the design on desktop and mobile, clean URLs, a Services dropdown and mobile menu, Free Guides page with 18 PDF downloads behind a form, contact form, Yoast/Rank Math SEO set up, fast-loading images.",
-   "skills": [
-    "WordPress",
-    "Web Design",
-    "SEO"
-   ],
-   "budgetLow": 88,
-   "budgetHigh": 0,
-   "currency": "GBP",
-   "publishedDate": "2026-12-03",
-   "finishDays": 0,
-   "bidCount": 55,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
-  },
-  {
-   "title": "IT professional to perform platform migration",
-   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/it-professional-to-perform-platform-migration-4533358",
-   "description": "We are a small company with multiple clients and we run multiple email addresses via Microsoft 365. One email is an IMAP account (viewed on Outlook) hosted with Siteground. We require a full migration of the website and emails (including history) from Siteground to Microsoft.",
-   "skills": [
-    "Microsoft 365",
-    "Migration",
-    "IT Support"
-   ],
-   "budgetLow": 35,
-   "budgetHigh": 0,
-   "currency": "GBP",
-   "budgetSuffix": "/hr",
-   "publishedDate": "2026-12-03",
-   "finishDays": 0,
-   "bidCount": 40,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
-  },
-  {
-   "title": "E-commerce website for retail sole trader + ongoing maintenance",
-   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/e-commerce-website-for-retail-sole-trader-ongoing-maintena-4533333",
-   "description": "I need a developer to build a new e-commerce website for a small UK retail business. It should be mobile-friendly with product listings, a cart, secure checkout (Stripe/PayPal) and an easy admin area for managing products and stock. Happy to use Shopify, WooCommerce or whatever you recommend. I also need ongoing maintenance after launch.",
-   "skills": [
-    "E-commerce",
-    "Shopify",
-    "WooCommerce"
-   ],
-   "budgetLow": 1000,
-   "budgetHigh": 0,
-   "currency": "GBP",
-   "publishedDate": "2026-12-03",
-   "finishDays": 0,
-   "bidCount": 81,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
-  },
-  {
-   "title": "Turn my python code into - desktop app",
-   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/turn-my-python-code-into-desktop-app-4533185",
-   "description": "I have a finished Python code that I just need to make into an app that you can open on PC (not browser) like an .exe program. You can use AI to make it. Budget can increase during work.",
-   "skills": [
-    "Python",
-    "Desktop App",
-    "PyInstaller"
-   ],
-   "budgetLow": 50,
-   "budgetHigh": 0,
-   "currency": "USD",
-   "publishedDate": "2026-12-02",
-   "finishDays": 0,
-   "bidCount": 47,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
-  },
-  {
-   "title": "C#/.NET Developer – Hyperliquid & Lighter",
-   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/c-net-developer-hyperliquid-lighter-4533194",
-   "description": "We are looking for an experienced C#/.NET developer to modify and complete an existing desktop application designed to monitor positions on perpetual DEXs (Hyperliquid and Lighter). Main tasks: fix missing Hyperliquid positions and open orders (including HIP-3), fix spot asset balances, data column mappings, and USD valuations. Existing source code is available.",
-   "skills": [
-    "C#",
-    ".NET",
-    "API Integration"
-   ],
-   "budgetLow": 100,
-   "budgetHigh": 0,
-   "currency": "USD",
-   "publishedDate": "2026-12-02",
-   "finishDays": 0,
-   "bidCount": 30,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
-  },
-  {
-   "title": "Zoho CRM to Monday.com CRM",
-   "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868",
-   "description": "We currently run Zoho CRM and are looking to change to Monday.com CRM. We are requesting pricing for all our data from Zoho to Monday.com to be migrated across once we have created our Monday.com account. Project is pre-funded.",
-   "skills": [
-    "CRM",
-    "Zoho",
-    "Data Migration"
-   ],
-   "budgetLow": 500,
-   "budgetHigh": 0,
-   "currency": "GBP",
-   "publishedDate": "2026-11-30",
-   "finishDays": 0,
-   "bidCount": 75,
-   "owner": "",
-   "city": "",
-   "source": "PeoplePerHour"
   }
  ]
 }
