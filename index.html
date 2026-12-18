@@ -384,7 +384,7 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
     </select>
    </div>
   </div>
-  <h2>Lokasi</h2>
+  <h2 id="locHeading">Lokasi</h2>
   <div class="loc-search-wrap">
    <div class="loc-search">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
@@ -440,7 +440,7 @@ footer.site{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--mut
 const $=id=>document.getElementById(id);
 const q=$('q'),catSel=$('catSel'),srcSel=$('srcSel'),wtSel=$('wtSel'),salSel=$('salSel'),sortSel=$('sortSel'),panel=$('jobPanel'),locList=$('locList'),savedBox=$('savedFilter');
 const WT_LABEL={remote:'Remote',hybrid:'Hybrid',onsite:'Onsite'};
-let JOBS=[],activeLoc='Semua',activeJobLoc='Semua',onlySaved=false;
+let JOBS=[],activeLoc='Semua',activeJobLoc='Semua',cpnsLoc='Semua',onlySaved=false;
 let activeTab='tetap';try{const _t=localStorage.getItem('lokerit-tab');activeTab=['freelance','cpns'].includes(_t)?_t:'tetap'}catch(e){}
 const PER_PAGE=10;let page=1,lastSig='';
 let SAVED=new Set();try{SAVED=new Set(JSON.parse(localStorage.getItem('lokerit-saved')||'[]'))}catch(e){}
@@ -482,7 +482,19 @@ function locMatches(name){
  return hay.includes(locQuery);
 }
 function buildLoc(){
- if(activeTab==='cpns'){locList.innerHTML='<button type="button" class="fbtn" aria-pressed="true"><span>Semua lokasi penempatan</span><span class="n">'+pool().length+'</span></button>';$('locToggle').hidden=true;$('locEmpty').hidden=true;return}
+ if(activeTab==='cpns'){
+  const counts={};pool().forEach(j=>{counts[j.location]=(counts[j.location]||0)+1});
+  const locs=['Semua',...Object.keys(counts).sort((a,b)=>(counts[b]-counts[a])||a.localeCompare(b,'id'))];
+  const shown=locs.filter(l=>l==='Semua'||!locQuery||l.toLowerCase().includes(locQuery));
+  const LIMIT=4,fold=!locExpanded&&!locQuery&&window.innerWidth>640;
+  locList.innerHTML=shown.map((l,i)=>'<button type="button" class="fbtn'+(fold&&i>=LIMIT&&l!==cpnsLoc?' extra':'')+'" data-loc="'+esc(l)+'" aria-pressed="'+(l===cpnsLoc)+'"><span>'+esc(l==='Semua'?'Semua lokasi penempatan':l)+'</span><span class="n">'+(l==='Semua'?pool().length:counts[l])+'</span></button>').join('');
+  const tg=$('locToggle');
+  if(!locQuery&&shown.length>LIMIT&&window.innerWidth>640){tg.hidden=false;tg.classList.toggle('open',locExpanded);tg.setAttribute('aria-expanded',String(locExpanded));tg.innerHTML=(locExpanded?'Sembunyikan daftar penempatan':'Lihat semua '+shown.length+' lokasi penempatan')+icoChev}else{tg.hidden=true}
+  $('locEmpty').textContent='Tidak ada lokasi penempatan yang cocok dengan kata kunci itu.';
+  $('locEmpty').hidden=shown.length>1||!locQuery;
+  locList.querySelectorAll('button').forEach(b=>b.onclick=()=>{cpnsLoc=b.dataset.loc;buildLoc();render()});
+  return;
+ }
  const counts={};pool().forEach(j=>{counts[j.location]=(counts[j.location]||0)+1});
  const locs=['Semua',...Object.keys(counts).sort((a,b)=>counts[b]-counts[a])];
  const shown=locs.filter(locMatches);
@@ -490,6 +502,7 @@ function buildLoc(){
  locList.innerHTML=shown.map((l,i)=>'<button type="button" class="fbtn'+(fold&&i>=LIMIT&&l!==activeJobLoc?' extra':'')+'" data-loc="'+esc(l)+'" aria-pressed="'+(l===activeJobLoc)+'"><span>'+esc(l)+'</span><span class="n">'+(l==='Semua'?pool().length:counts[l])+'</span></button>').join('');
  const tg=$('locToggle');
  if(!locQuery&&shown.length>LIMIT&&window.innerWidth>640){tg.hidden=false;tg.classList.toggle('open',locExpanded);tg.setAttribute('aria-expanded',String(locExpanded));tg.innerHTML=(locExpanded?'Sembunyikan daftar kota':'Lihat semua '+shown.length+' kota')+icoChev}else{tg.hidden=true}
+ $('locEmpty').textContent='Tidak ada chip yang cocok — kota/kabupaten apa pun bisa dipilih dari saran yang muncul saat mengetik.';
  $('locEmpty').hidden=shown.length>1||!locQuery;
  locList.querySelectorAll('button').forEach(b=>b.onclick=()=>{activeLoc=b.dataset.loc;activeJobLoc=b.dataset.loc;saveLocPref();hideLocNote();buildLoc();render()});
 }
@@ -528,11 +541,20 @@ function updateCpnsBanner(){
  if(!adaBumn)txt+=(txt?' ':'')+'Rekrutmen Bersama BUMN 2026 belum dibuka; lowongan BUMN akan muncul di tab ini begitu resmi dibuka.';
  b.textContent=txt;b.hidden=!txt;
 }
+function updateLocLabels(){
+ const cp=activeTab==='cpns';
+ $('locHeading').textContent=cp?'Lokasi penempatan':'Lokasi';
+ const ls=$('locSearch');
+ ls.placeholder=cp?'Cari penempatan… mis. Jawa Timur, POLDA, Jakarta':'Cari kota/kabupaten… mis. Bogor, Bali, Jogja';
+ ls.setAttribute('aria-label',cp?'Cari lokasi penempatan CPNS dan BUMN':'Cari lokasi kota atau kabupaten');
+}
 function setTab(t){
  if(t===activeTab)return;
  activeTab=t;try{localStorage.setItem('lokerit-tab',t)}catch(e){}
  $('listTitle').textContent=t==='freelance'?'Daftar Proyek Freelance':t==='cpns'?'Formasi CPNS & BUMN':'Daftar Lowongan';
  if(t==='cpns'){wtSel.value='';salSel.value=''}
+ locQuery='';locExpanded=false;const _ls=$('locSearch');if(_ls)_ls.value='';
+ updateLocLabels();
  page=1;lastSig='';
  buildTabs();buildLoc();buildSaved();buildSelects();updateCpnsBanner();render();
 }
@@ -540,7 +562,10 @@ function setTab(t){
 function render(){
  const query=q.value.trim().toLowerCase();
  let rows=pool().filter(j=>{
-  if(activeTab!=='cpns'&&activeLoc!=='Semua'&&(!activeJobLoc||j.location!==activeJobLoc))return false;
+  if(activeTab==='cpns'){
+   if(cpnsLoc!=='Semua'&&j.location!==cpnsLoc)return false;
+   if(locQuery&&!(j.location+' '+j.summary).toLowerCase().includes(locQuery))return false;
+  }else if(activeLoc!=='Semua'&&(!activeJobLoc||j.location!==activeJobLoc))return false;
   if(onlySaved&&!SAVED.has(jobKey(j)))return false;
   if(catSel.value&&j.category!==catSel.value)return false;
   if(srcSel.value&&j.source_name!==srcSel.value)return false;
@@ -555,13 +580,13 @@ function render(){
  if(sortSel.value==='location')rows.sort((a,b)=>a.location.localeCompare(b.location,'id'));
  $('resultCount').textContent=rows.length+' dari '+pool().length+' '+tabNoun();
  renderLocTag();
- const sig=[activeTab,activeLoc,activeJobLoc,onlySaved,catSel.value,srcSel.value,wtSel.value,salSel.value,sortSel.value,query].join('|');
+ const sig=[activeTab,activeLoc,activeJobLoc,cpnsLoc,activeTab==='cpns'?locQuery:'',onlySaved,catSel.value,srcSel.value,wtSel.value,salSel.value,sortSel.value,query].join('|');
  if(sig!==lastSig){lastSig=sig;page=1}
  const perPage=activeTab==='cpns'?20:PER_PAGE;
  const totalPages=Math.max(1,Math.ceil(rows.length/perPage));
  if(page>totalPages)page=totalPages;
  if(!rows.length){$('pager').hidden=true;
-  if(activeLoc!=='Semua'&&!activeJobLoc){
+  if(activeTab!=='cpns'&&activeLoc!=='Semua'&&!activeJobLoc){
    panel.innerHTML='<div class="empty"><strong>Belum ada '+tabNoun()+' untuk '+esc(activeLoc)+'</strong>Kota ini tetap terpilih dan tersimpan — begitu ada '+tabNoun()+' di kota ini, akan langsung muncul di sini. Sementara itu, kamu bisa melihat semua lokasi.<br><button type="button" id="emptyAll">Lihat semua lokasi</button></div>';
    $('emptyAll').onclick=()=>{activeLoc='Semua';activeJobLoc='Semua';saveLocPref();hideLocNote();buildLoc();render()};
    return;
@@ -700,7 +725,7 @@ function renderPager(total,totalPages){
   document.getElementById('daftar').scrollIntoView({behavior:'smooth'});
  });
 }
-function resetAll(){q.value='';catSel.value='';srcSel.value='';wtSel.value='';salSel.value='';sortSel.value='default';activeLoc='Semua';activeJobLoc='Semua';onlySaved=false;locQuery='';locExpanded=false;const ls=$('locSearch');if(ls)ls.value='';hideSuggest();try{localStorage.removeItem('lokerit-loc')}catch(e){}hideLocNote();buildLoc();buildSaved();render()}
+function resetAll(){q.value='';catSel.value='';srcSel.value='';wtSel.value='';salSel.value='';sortSel.value='default';activeLoc='Semua';activeJobLoc='Semua';cpnsLoc='Semua';onlySaved=false;locQuery='';locExpanded=false;const ls=$('locSearch');if(ls)ls.value='';hideSuggest();try{localStorage.removeItem('lokerit-loc')}catch(e){}hideLocNote();buildLoc();buildSaved();render()}
 
 /* ===== Default filter sesuai lokasi user ===== */
 const CITY_COORDS={'Jakarta':[-6.2088,106.8456],'Tangerang':[-6.1702,106.6403],'Bekasi':[-6.2383,106.9756],'Bogor':[-6.5971,106.806],'Depok':[-6.4025,106.7942],'Bandung':[-6.9175,107.6191],'Cimahi':[-6.8841,107.5239],'Semarang':[-6.9667,110.4167],'Yogyakarta':[-7.7956,110.3695],'Solo':[-7.5755,110.8243],'Surabaya':[-7.2575,112.7521],'Sidoarjo':[-7.4478,112.7183],'Gresik':[-7.1564,112.6555],'Mojokerto':[-7.4706,112.4401],'Malang':[-7.9666,112.6326],'Kediri':[-7.8166,112.0118],'Denpasar':[-8.6705,115.2126],'Medan':[3.5952,98.6722],'Palembang':[-2.9761,104.7754],'Batam':[1.0456,104.0305],'Pekanbaru':[0.5071,101.4478],'Balikpapan':[-1.2379,116.8529],'Samarinda':[-0.4948,117.1436],'Pontianak':[-0.0263,109.3425],'Makassar':[-5.1477,119.4327],'Banjarmasin':[-3.3186,114.5944],'Manado':[1.4748,124.8421]};
@@ -753,6 +778,14 @@ function renderSuggest(){
 }
 function renderLocTag(){
  const tag=$('locTag');
+ if(activeTab==='cpns'){
+  if(cpnsLoc==='Semua'&&!locQuery){tag.hidden=true;tag.innerHTML='';return}
+  const label=cpnsLoc!=='Semua'?cpnsLoc:'Penempatan mengandung “'+locQuery+'”';
+  tag.innerHTML='<span class="pill">'+icoPin+esc(label)+'<button type="button" id="locTagX" aria-label="Hapus filter penempatan">×</button></span>';
+  tag.hidden=false;
+  $('locTagX').onclick=()=>{cpnsLoc='Semua';locQuery='';locSearchEl.value='';hideSuggest();buildLoc();render()};
+  return;
+ }
  if(activeLoc==='Semua'){tag.hidden=true;tag.innerHTML='';return}
  let hint='';
  if(activeJobLoc&&activeJobLoc!==activeLoc)hint='Menampilkan '+tabNoun()+' '+esc(activeJobLoc)+' (area terdekat yang tersedia).';
@@ -762,6 +795,12 @@ function renderLocTag(){
  $('locTagX').onclick=()=>{activeLoc='Semua';activeJobLoc='Semua';saveLocPref();hideLocNote();buildLoc();render()};
 }
 function selectCity(name){
+ if(activeTab==='cpns'){
+  cpnsLoc='Semua';locQuery=name.toLowerCase();locSearchEl.value=name;hideSuggest();
+  buildLoc();render();
+  document.getElementById('daftar').scrollIntoView({behavior:'smooth'});
+  return;
+ }
  activeLoc=name;activeJobLoc=mapToJobLoc(name);
  locQuery='';locSearchEl.value='';hideSuggest();
  saveLocPref();hideLocNote();buildLoc();render();
@@ -807,6 +846,7 @@ fetch('data/jobs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HT
  if(savedLoc){activeLoc=savedLoc;activeJobLoc=savedLoc==='Semua'?'Semua':mapToJobLoc(savedLoc)}
  if(activeTab==='freelance')$('listTitle').textContent='Daftar Proyek Freelance';
  if(activeTab==='cpns')$('listTitle').textContent='Formasi CPNS & BUMN';
+ updateLocLabels();
  buildTabs();buildLoc();buildSaved();buildSelects();updateCpnsBanner();
  const pops=['PHP','Laravel','Fullstack','QA','IT Support','Data','React','Teknisi'];
  $('quickChips').innerHTML='<span>Pencarian populer:</span>'+pops.map(p=>'<button type="button" data-q="'+p+'">'+p+'</button>').join('');
@@ -823,7 +863,7 @@ q.addEventListener('input',render);catSel.onchange=render;srcSel.onchange=render
 $('locToggle').onclick=()=>{locExpanded=!locExpanded;buildLoc()};
 let _rzT;window.addEventListener('resize',()=>{clearTimeout(_rzT);_rzT=setTimeout(buildLoc,200)});
 $('resetBtn').onclick=resetAll;
-locSearchEl.addEventListener('input',()=>{locQuery=locSearchEl.value.trim().toLowerCase();buildLoc();renderSuggest()});
+locSearchEl.addEventListener('input',()=>{locQuery=locSearchEl.value.trim().toLowerCase();buildLoc();renderSuggest();if(activeTab==='cpns')render()});
 locSearchEl.addEventListener('focus',()=>renderSuggest());
 locSearchEl.addEventListener('blur',()=>setTimeout(hideSuggest,150));
 locSearchEl.addEventListener('keydown',e=>{
@@ -832,10 +872,11 @@ locSearchEl.addEventListener('keydown',e=>{
  e.preventDefault();
  const sug=locSuggestEl.querySelector('button[data-city]');
  if(sug&&!locSuggestEl.hidden){selectCity(sug.dataset.city);return}
+ if(activeTab==='cpns'){hideSuggest();render();document.getElementById('daftar').scrollIntoView({behavior:'smooth'});return}
  const first=locList.querySelector('button[data-loc]:not([data-loc="Semua"])')||locList.querySelector('button[data-loc]');
  if(first)first.click();
 });
-locSearchEl.addEventListener('search',()=>{locQuery=locSearchEl.value.trim().toLowerCase();buildLoc();renderSuggest()});
+locSearchEl.addEventListener('search',()=>{locQuery=locSearchEl.value.trim().toLowerCase();buildLoc();renderSuggest();if(activeTab==='cpns')render()});
 const toTop=$('toTop');
 addEventListener('scroll',()=>{toTop.classList.toggle('show',scrollY>600)},{passive:true});
 toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
