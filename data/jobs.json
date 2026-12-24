@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T22:49:48.576825Z",
+ "fetchedAt": "2026-12-24T23:38:45.873552Z",
  "jobs": [
   {
    "title": "Developer Back Office System",
@@ -15715,7 +15715,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "18 jam yang lalu",
+   "posted": "19 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.500.000 – Rp 4.500.000 per month",
    "salary_min": 3500000,
@@ -15813,20 +15813,6 @@
    "work_type": "hybrid",
    "salary": "Rp 1.800.000 – Rp 2.000.000 per month",
    "salary_min": 1800000,
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Support (Yogyakarta",
-   "company": "PT Abacus Cash Solution",
-   "location": "Yogyakarta",
-   "category": "IT Support",
-   "url": "https://glints.com/id/opportunities/jobs/it-support-yogyakarta/852cb4ae-0e7c-4517-bfe8-faf5a40f1411",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/it-support-yogyakarta/852cb4ae-0e7c-4517-bfe8-faf5a40f1411",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "23 hari yang lalu",
-   "work_type": "onsite",
    "kind": "tetap"
   },
   {
@@ -15945,6 +15931,20 @@
    "summary": "",
    "posted": "6 hari yang lalu",
    "work_type": "hybrid",
+   "kind": "tetap"
+  },
+  {
+   "title": "Web Programmer & Designer",
+   "company": "PT RUPA RAYA INDONESIA",
+   "location": "Makassar",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/web-programmer-designer/a1988c75-28de-4ada-9435-c80135a33de3",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/web-programmer-designer/a1988c75-28de-4ada-9435-c80135a33de3",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "",
+   "posted": "6 hari yang lalu",
+   "work_type": "onsite",
    "kind": "tetap"
   },
   {
@@ -16541,6 +16541,22 @@
    "summary": "",
    "posted": "17 hari yang lalu",
    "work_type": "onsite",
+   "kind": "tetap"
+  },
+  {
+   "title": ".NET Developer (ASAP - WFO Jakarta Area)",
+   "company": "PT Sigma Global Teknologi",
+   "location": "Jakarta",
+   "category": "Backend",
+   "url": "https://glints.com/id/opportunities/jobs/net-developer-asap-wfo-jakarta-area/2af5a4b7-18d6-42ff-809a-7076639fa073",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/net-developer-asap-wfo-jakarta-area/2af5a4b7-18d6-42ff-809a-7076639fa073",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "",
+   "posted": "20 bulan yang lalu",
+   "work_type": "onsite",
+   "salary": "Rp 8.000.000 – Rp 9.000.000 per month",
+   "salary_min": 8000000,
    "kind": "tetap"
   },
   {
