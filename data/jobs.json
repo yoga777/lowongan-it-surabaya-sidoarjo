@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T22:35:13.747473Z",
+ "fetchedAt": "2026-12-25T23:34:28.193678Z",
  "jobs": [
   {
    "title": "IT Lead",
@@ -15697,6 +15697,20 @@
    "work_type": "onsite",
    "salary": "Rp 1.975.000 – Rp 2.300.000 per month",
    "salary_min": 1975000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Product Designer Internship - UI/UX",
+   "company": "PT Qtera Mandiri",
+   "location": "Jakarta",
+   "category": "UI/UX",
+   "url": "https://glints.com/id/opportunities/jobs/product-designer-internship-ui-ux/9f7084ad-7e4d-44b9-ac8a-d9a40471f1f8",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/product-designer-internship-ui-ux/9f7084ad-7e4d-44b9-ac8a-d9a40471f1f8",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "",
+   "posted": "2 bulan yang lalu",
+   "work_type": "onsite",
    "kind": "tetap"
   },
   {
