@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T03:53:14.061443Z",
+ "fetchedAt": "2026-12-25T04:49:59.392417Z",
  "jobs": [
   {
    "title": "IT Lead",
@@ -10483,7 +10483,7 @@
   },
   {
    "title": "Teknisi EDC & QRIS Statis",
-   "company": "PT Mitra Usaha Jaya Utama",
+   "company": "PT MITRA USAHA JAYA UTAMA",
    "location": "Bandung",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96603086",
@@ -11103,7 +11103,7 @@
   },
   {
    "title": "IT",
-   "company": "Perdana Media Investment",
+   "company": "154 Card",
    "location": "Depok",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96565755",
@@ -11359,19 +11359,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Account Manager IT - Medan",
-   "company": "PT Hipernet Indodata",
-   "location": "Medan",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96544306",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96544306",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "As a Managed Service Provider company, Hypernet Technologies offers optimized information and technology services and IT resources management.",
-   "posted": "6 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Customer Technical Support - Medan",
    "company": "PT. Mora Telematika Indonesia TBK",
    "location": "Medan",
@@ -11381,6 +11368,19 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "BPJS Kesehatan BPJS Ketenagakerjaan Karir Lembur",
+   "posted": "6 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Account Manager IT - Medan",
+   "company": "PT Hipernet Indodata",
+   "location": "Medan",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96544306",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96544306",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "As a Managed Service Provider company, Hypernet Technologies offers optimized information and technology services and IT resources management.",
    "posted": "6 hari yang lalu",
    "kind": "tetap"
   },
@@ -11823,7 +11823,7 @@
   },
   {
    "title": "Staff IT",
-   "company": "PT HARSINDO MITRA PERKASA",
+   "company": "PT Harsindo Mitra Perkasa",
    "location": "Solo",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96529307",
@@ -12418,7 +12418,7 @@
   },
   {
    "title": "IT Staff",
-   "company": "SAMORA GROUP",
+   "company": "Samora Group",
    "location": "Medan",
    "category": "DevOps & Network",
    "url": "https://id.jobstreet.com/id/job/96508025",
@@ -13025,7 +13025,7 @@
   },
   {
    "title": "Field Engineer (Trijo Medan)",
-   "company": "PT UNISKAI PETUALANGAN SELANGIT",
+   "company": "PT Uniskai Petualangan Selangit",
    "location": "Medan",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96456552",
@@ -13255,7 +13255,7 @@
   },
   {
    "title": "URGENT! CUSTOMER SERVICE & TRAINER APLIKASI HRIS – KARANGANYAR, JAWA TENGAH",
-   "company": "PT WOWIN PURNOMO PUTERA",
+   "company": "PT Wowin Purnomo Putera",
    "location": "Solo",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96436835",
@@ -13478,7 +13478,7 @@
   },
   {
    "title": "Web Developer",
-   "company": "Indosoft",
+   "company": "IndoSoft",
    "location": "Malang",
    "category": "Fullstack",
    "url": "https://id.jobstreet.com/id/job/96408408",
@@ -13712,6 +13712,32 @@
    "kind": "tetap"
   },
   {
+   "title": "IT Infrastructure Network Officer",
+   "company": "PT Pesta Pora Abadi",
+   "location": "Malang",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96358526",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96358526",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "IT Infrastructure Network Operations",
+   "posted": "16 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Business Partner Solution Operations Officer",
+   "company": "PT Pesta Pora Abadi",
+   "location": "Malang",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96358842",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96358842",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "IT Bisnis Analyst",
+   "posted": "16 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Customer Value Management Analyst",
    "company": "GriyaNet Indonesia",
    "location": "Malang",
@@ -13754,45 +13780,6 @@
    "posted": "16 hari yang lalu",
    "salary": "Rp 5.600.000 – Rp 6.500.000 per month",
    "salary_min": 5600000,
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Infrastructure Network Officer",
-   "company": "PT Pesta Pora Abadi",
-   "location": "Malang",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96358526",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96358526",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "IT Infrastructure Network Operations",
-   "posted": "16 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Business Partner Solution Operations Officer",
-   "company": "PT Pesta Pora Abadi",
-   "location": "Malang",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96358842",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96358842",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "IT Bisnis Analyst",
-   "posted": "16 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Developer & Packaging Designer",
-   "company": "Alist Distribution",
-   "location": "Surabaya",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96355340",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96355340",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Kami mencari talenta yang kreatif sekaligus teknis untuk peran Packaging Designer & Web / System Developer, mampu merancang desain packaging dan...",
-   "posted": "16 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -14145,6 +14132,19 @@
    "kind": "tetap"
   },
   {
+   "title": "IT Automation Intern",
+   "company": "PT Alto Network",
+   "location": "Solo",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96306359",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96306359",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Help Lead IT Automation engineer to provide automations for IT Infra BAUs. Providing automation tools",
+   "posted": "22 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "IT Project Management Intern",
    "company": "PT Alto Network",
    "location": "Solo",
@@ -14400,7 +14400,7 @@
   },
   {
    "title": "Embedded System Programmer",
-   "company": "cv.global solusindo",
+   "company": "CV.Global Solusindo",
    "location": "Malang",
    "category": "Fullstack",
    "url": "https://id.jobstreet.com/id/job/96186383",
@@ -15612,7 +15612,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "13 hari yang lalu",
+   "posted": "14 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -15626,7 +15626,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "20 jam yang lalu",
+   "posted": "21 jam yang lalu",
    "work_type": "onsite",
    "salary": "Rp 6.000.000 – Rp 8.000.000 per month",
    "salary_min": 6000000,
@@ -15658,7 +15658,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "21 jam yang lalu",
+   "posted": "22 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -15686,7 +15686,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "23 jam yang lalu",
+   "posted": "1 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.500.000 – Rp 4.500.000 per month",
    "salary_min": 3500000,
@@ -15842,7 +15842,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "3 hari yang lalu",
+   "posted": "4 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 8.000.000 – Rp 12.000.000 per month",
    "salary_min": 8000000,
@@ -15858,7 +15858,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "3 hari yang lalu",
+   "posted": "4 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -15902,20 +15902,6 @@
    "summary": "",
    "posted": "6 hari yang lalu",
    "work_type": "hybrid",
-   "kind": "tetap"
-  },
-  {
-   "title": "Web Programmer & Designer",
-   "company": "PT RUPA RAYA INDONESIA",
-   "location": "Makassar",
-   "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/web-programmer-designer/a1988c75-28de-4ada-9435-c80135a33de3",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/web-programmer-designer/a1988c75-28de-4ada-9435-c80135a33de3",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "6 hari yang lalu",
-   "work_type": "onsite",
    "kind": "tetap"
   },
   {
@@ -16182,7 +16168,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "10 hari yang lalu",
+   "posted": "11 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -16616,24 +16602,8 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "21 hari yang lalu",
-   "work_type": "onsite",
-   "kind": "tetap"
-  },
-  {
-   "title": "Engineer On Site (IT Support - Jakarta)",
-   "company": "PT Comtronics Systems",
-   "location": "Jakarta",
-   "category": "IT Support",
-   "url": "https://glints.com/id/opportunities/jobs/engineer-on-site-it-support-jakarta/e0bc26db-b01b-450c-af62-f50546ccbac7",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/engineer-on-site-it-support-jakarta/e0bc26db-b01b-450c-af62-f50546ccbac7",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
    "posted": "22 hari yang lalu",
    "work_type": "onsite",
-   "salary": "Rp 5.500.000 – Rp 6.000.000 per month",
-   "salary_min": 5500000,
    "kind": "tetap"
   },
   {
