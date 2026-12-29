@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T05:02:12.064780Z",
+ "fetchedAt": "2026-12-29T05:44:43.740880Z",
  "jobs": [
   {
    "title": "Frontend Developer",
@@ -84,6 +84,22 @@
    "posted": "28 menit yang lalu",
    "salary": "Rp 8.000.000 – Rp 12.000.000 per month",
    "salary_min": 8000000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Computer teacher",
+   "company": "English Empire Tutoring Center",
+   "location": "Denpasar",
+   "category": "Backend",
+   "url": "https://id.jobstreet.com/id/job/96686932",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96686932",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Gunakan keahlian PHP, Laravel, MVC, SQL, Cpanel, HTML, dan CSS untuk mendukung pengembangan aplikasi",
+   "posted": "28 menit yang lalu",
+   "salary": "Rp4.000.000 – Rp4.500.000 per month",
+   "salary_min": 4000000,
    "description": "",
    "kind": "tetap"
   },
@@ -177,6 +193,22 @@
    "sourceName": "Jobstreet",
    "summary": "Lead digital transformation. Mentor teams. Competitive salary, professional development & flexible w",
    "posted": "37 menit yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Engineering",
+   "company": "PT Lembah Tanahlot Permai",
+   "location": "Denpasar",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96686582",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96686582",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Lead engineering and maintenance operations to keep building systems safe, reliable, and efficient.",
+   "posted": "45 menit yang lalu",
+   "salary": "Rp5.000.000 – Rp6.000.000 per month",
+   "salary_min": 5000000,
    "description": "",
    "kind": "tetap"
   },
@@ -3648,7 +3680,6 @@
    "posted": "16 jam yang lalu",
    "salary": "Rp 5.333.333 – Rp 8.000.000 per month",
    "salary_min": 5333333,
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3664,7 +3695,6 @@
    "posted": "16 jam yang lalu",
    "salary": "Rp 8.000.000 – Rp 8.500.000 per month",
    "salary_min": 8000000,
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -4757,21 +4787,6 @@
    "sourceName": "Jobstreet",
    "summary": "Provide technical and clinical support for medical devices in hospitals.",
    "posted": "18 jam yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Security Engineer Lead",
-   "company": "PT Cipta Piranti Sejahtera",
-   "location": "Jakarta",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96613851",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96613851",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Memimpin keamanan siber perusahaan, mengawasi pengujian keamanan sistem, serta memastikan keberlanjutan penerapan standar keamanan ISO/IEC 27001:2022",
-   "posted": "18 jam yang lalu",
-   "salary": "Rp 10.000.000 – Rp 15.000.000 per month",
-   "salary_min": 10000000,
    "kind": "tetap"
   },
   {
@@ -9472,19 +9487,6 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Support reliable IT operations by troubleshooting technology services and contributing in a fast-paced shift environment.",
-   "posted": "1 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "UI/UX Designer",
-   "company": "PT Integrasia Utama",
-   "location": "Jakarta",
-   "category": "UI/UX",
-   "url": "https://id.jobstreet.com/id/job/96659730",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96659730",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Experience: Minimum 3 years of experience as a UI/UX Designer Required Skills: • Proficient in design tools such as Figma, Adobe XD, Sketch, or similar.",
    "posted": "1 hari yang lalu",
    "kind": "tetap"
   },
@@ -16338,6 +16340,32 @@
    "kind": "tetap"
   },
   {
+   "title": "Technical Trainer",
+   "company": "PT Multicrane Perkasa",
+   "location": "Balikpapan",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96100532",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96100532",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Memiliki pengalaman profesional sebagai Mekanik dan/atau Trainer di bidang industri alat berat minimal 5 tahun. Memiliki pemahaman yang kuat dalam...",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Support",
+   "company": "PT Pangansari Utama",
+   "location": "Balikpapan",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/94513768",
+   "sourceUrl": "https://id.jobstreet.com/id/job/94513768",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Pangansari Group is an integrated food manufacturing, distribution, and catering company operating in Indonesia since 1975 is seeking professionals...",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Staff IT",
    "company": "Travelsya Wisata Indonesia",
    "location": "Balikpapan",
@@ -16559,32 +16587,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Technical Trainer",
-   "company": "PT Multicrane Perkasa",
-   "location": "Balikpapan",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96100532",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96100532",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Memiliki pengalaman profesional sebagai Mekanik dan/atau Trainer di bidang industri alat berat minimal 5 tahun. Memiliki pemahaman yang kuat dalam...",
-   "posted": "30+ hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Support",
-   "company": "PT Pangansari Utama",
-   "location": "Balikpapan",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/94513768",
-   "sourceUrl": "https://id.jobstreet.com/id/job/94513768",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Pangansari Group is an integrated food manufacturing, distribution, and catering company operating in Indonesia since 1975 is seeking professionals...",
-   "posted": "30+ hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Web Developer",
    "company": "Boleh Dicoba Digital",
    "location": "Bandung",
@@ -16698,6 +16700,19 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Minimal Diploma dengan jurusan rekayasa perangkat lunak, pemrograman, atau jurusan terkait lainnya.",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Frontend Developer",
+   "company": "Juicebox",
+   "location": "Denpasar",
+   "category": "Frontend",
+   "url": "https://id.jobstreet.com/id/job/96100785",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96100785",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Senior frontend developer to lead the frontend on flagship headless builds.",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17374,6 +17389,22 @@
    "kind": "tetap"
   },
   {
+   "title": "Software Engineer / Developer & Curriculum Developer",
+   "company": "PT Focus Group Capital",
+   "location": "Surabaya",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/software-engineer-developer-curriculum-developer/e6334e79-832e-47b2-aa85-7de739372c17",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/software-engineer-developer-curriculum-developer/e6334e79-832e-47b2-aa85-7de739372c17",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "",
+   "posted": "31 menit yang lalu",
+   "work_type": "onsite",
+   "salary": "Rp 3.500.000 – Rp 4.500.000 per month",
+   "salary_min": 3500000,
+   "kind": "tetap"
+  },
+  {
    "title": ".Net Developer - Jakarta Utara",
    "company": "PT Sigma Global Teknologi",
    "location": "Jakarta",
@@ -17429,7 +17460,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "2 jam yang lalu",
+   "posted": "3 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -17679,7 +17710,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "5 hari yang lalu",
+   "posted": "6 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 1.975.000 – Rp 2.300.000 per month",
    "salary_min": 1975000,
@@ -18319,7 +18350,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "20 bulan yang lalu",
+   "posted": "21 bulan yang lalu",
    "work_type": "onsite",
    "salary": "Rp 8.000.000 – Rp 9.000.000 per month",
    "salary_min": 8000000,
@@ -18457,6 +18488,20 @@
    "summary": "",
    "posted": "27 hari yang lalu",
    "work_type": "hybrid",
+   "kind": "tetap"
+  },
+  {
+   "title": "UI/UX Product Designer",
+   "company": "ASTRONAUT TEKNOLOGI INDONESIA",
+   "location": "Jakarta",
+   "category": "UI/UX",
+   "url": "https://glints.com/id/opportunities/jobs/ui-ux-product-designer/92c826b1-c91a-49e3-88ff-2e48044ed623",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/ui-ux-product-designer/92c826b1-c91a-49e3-88ff-2e48044ed623",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "",
+   "posted": "28 hari yang lalu",
+   "work_type": "onsite",
    "kind": "tetap"
   },
   {
