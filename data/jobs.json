@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T09:09:13.735400Z",
+ "fetchedAt": "2026-12-30T09:40:11.865384Z",
  "jobs": [
   {
    "title": "Business Analyst – Creatio (CRM & Contact Center Implementation).",
@@ -40,6 +40,20 @@
    "sourceName": "Jobstreet",
    "summary": "Full Stack Developer to plan, organize, and manage application development activities with end-to-en",
    "posted": "13 menit yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT SUPPORT",
+   "company": "PT. Makassar Kulina Utama",
+   "location": "Makassar",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96705546",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96705546",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "BPJS Kesehatan dan Ketenagakerjaan, Cuti Tahunan",
+   "posted": "18 menit yang lalu",
    "description": "",
    "kind": "tetap"
   },
@@ -148,15 +162,31 @@
    "kind": "tetap"
   },
   {
-   "title": "Junior Teknisi Fiber Optik",
-   "company": "PT. Internet Madju Abad Milenindo",
-   "location": "Denpasar",
+   "title": "IT Coding Teacher (Primary to High School) - Pekanbaru",
+   "company": "Koding Next",
+   "location": "Pekanbaru",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96702118",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96702118",
+   "url": "https://id.jobstreet.com/id/job/96704860",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96704860",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mencari Teknisi Wifi Fiber Optik untuk penempatan di area Bali. Terbuka bagi kandidat berpengalaman maupun fresh graduate yang siap bekerja di lapangan.",
+   "summary": "If you're passionate about teaching and would like to join our friendly team, please send your application with your salary expectations.",
+   "posted": "1 jam yang lalu",
+   "salary": "Rp 3.900.000 – Rp 4.000.000 per month",
+   "salary_min": 3900000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "IQC Engineer",
+   "company": "PT PCPartner Technology Indonesia",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96704380",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96704380",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Looking for strong analytical & problem-solver candidates for analyzing quality issues related to incoming materials & also investigating NG materials",
    "posted": "1 jam yang lalu",
    "description": "",
    "kind": "tetap"
@@ -218,22 +248,6 @@
    "posted": "1 jam yang lalu",
    "salary": "Rp 4.600.000 – Rp 5.800.000 per month",
    "salary_min": 4600000,
-   "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior Teknisi Fiber Optik Maintenance",
-   "company": "PT. Internet Madju Abad Milenindo",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96700910",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96700910",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Senior Teknisi Fiber Optik Maintenance",
-   "posted": "2 jam yang lalu",
-   "salary": "Rp3.400.000 – Rp5.000.000 per month",
-   "salary_min": 3400000,
    "description": "",
    "kind": "tetap"
   },
@@ -514,35 +528,16 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Staff - La Brisa",
-   "company": "PT. LYD Management Bali",
+   "title": "Junior Teknisi Fiber Optik",
+   "company": "PT. Internet Madju Abad Milenindo",
    "location": "Denpasar",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96690800",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96690800",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Career Growth Competitive Benefit Supportive Environment Responsible for maintaining and supporting POS systems, CCTV, network infrastructure, photo booth, and all IT equipment at La Brisa.",
-   "posted": "4 jam yang lalu",
-   "salary": "Rp3.800.000 – Rp4.000.000 per month",
-   "salary_min": 3800000,
-   "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "NOC Engineer (Permanent WFH - Mandarin Speaker)",
-   "company": "Nanyang Tech Pte Ltd",
-   "location": "Batam",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96698964",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96698964",
+   "url": "https://id.jobstreet.com/id/job/96702118",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96702118",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Work from home as a NOC Engineer for a leading tech provider. Competitive salary, flexible schedules, and career growth.",
+   "summary": "Mencari Teknisi Wifi Fiber Optik untuk penempatan di area Bali. Terbuka bagi kandidat berpengalaman maupun fresh graduate/tanpa pengalaman.",
    "posted": "4 jam yang lalu",
-   "work_type": "remote",
-   "salary": "Rp 6,000,000 – Rp 9,000,000 per month",
-   "salary_min": 6000000,
    "description": "",
    "kind": "tetap"
   },
@@ -983,6 +978,22 @@
    "sourceName": "Jobstreet",
    "summary": "Lead and manage the end-to-end development and enhancement of IT products",
    "posted": "4 jam yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Teknisi Fiber Optik Maintenance",
+   "company": "PT. Internet Madju Abad Milenindo",
+   "location": "Denpasar",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96700910",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96700910",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Senior Teknisi Fiber Optik Maintenance",
+   "posted": "5 jam yang lalu",
+   "salary": "Rp 3.400.000 – Rp 5.000.000 per month",
+   "salary_min": 3400000,
    "description": "",
    "kind": "tetap"
   },
@@ -2108,6 +2119,39 @@
    "sourceName": "Jobstreet",
    "summary": "Responsible for carrying out infrastructure maintenance and repair activities to ensure infrastructure reliability, safety, and optimal performance.",
    "posted": "6 jam yang lalu",
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Staff - La Brisa",
+   "company": "PT. LYD Management Bali",
+   "location": "Denpasar",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96690800",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96690800",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Career Growth; Competitive Benefit; Supportive Environment; Responsible for maintaining and supporting POS systems, CCTV, network infrastructure, photo booth, and computer equipment at La Brisa.",
+   "posted": "7 jam yang lalu",
+   "salary": "Rp 3.800.000 – Rp 4.000.000 per month",
+   "salary_min": 3800000,
+   "description": "",
+   "kind": "tetap"
+  },
+  {
+   "title": "NOC Engineer (Permanent WFH - Mandarin Speaker)",
+   "company": "Nanyang Tech Pte Ltd",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96698964",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96698964",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Work from home as a NOC Engineer for a leading tech provider. Competitive salary, flexible schedules, and career growth.",
+   "posted": "7 jam yang lalu",
+   "work_type": "remote",
+   "salary": "Rp 6,000,000 – Rp 9,000,000 per month",
+   "salary_min": 6000000,
    "description": "",
    "kind": "tetap"
   },
@@ -3659,7 +3703,6 @@
    "sourceName": "Jobstreet",
    "summary": "-",
    "posted": "15 jam yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3675,7 +3718,6 @@
    "posted": "15 jam yang lalu",
    "salary": "Rp6.000.000 – Rp8.500.000 per month",
    "salary_min": 6000000,
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3689,7 +3731,6 @@
    "sourceName": "Jobstreet",
    "summary": "Technical Support",
    "posted": "15 jam yang lalu",
-   "description": "",
    "kind": "tetap"
   },
   {
@@ -3790,19 +3831,6 @@
    "posted": "15 jam yang lalu",
    "salary": "Rp 5.500.000 – Rp 7.500.000 per month",
    "salary_min": 5500000,
-   "kind": "tetap"
-  },
-  {
-   "title": "STAFF IT",
-   "company": "PT. Wijaya Manggala Premier Lestari",
-   "location": "Pekanbaru",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96694804",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96694804",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Penempatan Kota Pekanbaru",
-   "posted": "16 jam yang lalu",
    "kind": "tetap"
   },
   {
@@ -5096,19 +5124,6 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Corporate Manager",
-   "company": "PT.Pelayaran Mitra Tujuh Samudra",
-   "location": "Pekanbaru",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96683150",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96683150",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Pimpin transformasi digital perkapalan global. pengembangan karier, dan lingkungan kerja dinamis men",
-   "posted": "18 jam yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "DevOps Engineer",
    "company": "PT Ragdalion Revolusi Industri",
    "location": "Bekasi",
@@ -6242,6 +6257,19 @@
    "sourceName": "Jobstreet",
    "summary": "Support business process analysis (organization management, employee lifecycle, payroll, recruitment, and learning) to translate business needs into system requirements.",
    "posted": "18 jam yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "STAFF IT",
+   "company": "PT. Wijaya Manggala Premier Lestari",
+   "location": "Pekanbaru",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96694804",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96694804",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Penempatan Kota Pekanbaru",
+   "posted": "19 jam yang lalu",
    "kind": "tetap"
   },
   {
@@ -8048,15 +8076,15 @@
    "kind": "tetap"
   },
   {
-   "title": "Technical Engineer",
-   "company": "Hectronic",
-   "location": "Balikpapan",
+   "title": "IT Corporate Manager",
+   "company": "PT.Pelayaran Mitra Tujuh Samudra",
+   "location": "Pekanbaru",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96691325",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96691325",
+   "url": "https://id.jobstreet.com/id/job/96683150",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96683150",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Teknologi terkini, gaji kompetitif, dan pengembangan karir jangka panjang menanti Anda.",
+   "summary": "Pimpin transformasi digital perkapalan global. pengembangan karier, dan lingkungan kerja dinamis menanti.",
    "posted": "21 jam yang lalu",
    "kind": "tetap"
   },
@@ -9252,25 +9280,23 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96675416",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kami mencari Wireless Network Engineer untuk merancang, memasang, mengonfigurasi, dan memelihara inf",
+   "summary": "Kami mencari Wireless Network Engineer untuk merancang, memasang, mengonfigurasi, dan memelihara infrastruktur jaringan",
    "posted": "1 hari yang lalu",
    "salary": "Rp4.000.000 – Rp5.000.000 per month",
    "salary_min": 4000000,
    "kind": "tetap"
   },
   {
-   "title": "Teknisi Fiber Optic",
-   "company": "PT Karya Solusi Prima Sejahtera",
-   "location": "Makassar",
+   "title": "Technical Engineer",
+   "company": "Hectronic",
+   "location": "Balikpapan",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96672513",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96672513",
+   "url": "https://id.jobstreet.com/id/job/96691325",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96691325",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Teknologi fiber optic terkini & karir berkelanjutan.",
+   "summary": "Teknologi terkini, gaji kompetitif, dan pengembangan karir jangka panjang menanti Anda.",
    "posted": "1 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
-   "salary_min": 4000000,
    "kind": "tetap"
   },
   {
@@ -9284,7 +9310,7 @@
    "sourceName": "Jobstreet",
    "summary": "Lead engineering and maintenance operations to keep building systems safe, reliable, and efficient.",
    "posted": "1 hari yang lalu",
-   "salary": "Rp5.000.000 – Rp6.000.000 per month",
+   "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
    "salary_min": 5000000,
    "kind": "tetap"
   },
@@ -9297,9 +9323,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96686932",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Gunakan keahlian PHP, Laravel, MVC, SQL, Cpanel, HTML, dan CSS untuk mendukung pengembangan aplikasi web yang berkualitas dan inovatif.",
+   "summary": "Gunakan keahlian PHP, Laravel, MVC, SQL, Cpanel, HTML, dan CSS untuk mendukung pengembangan aplikasi.",
    "posted": "1 hari yang lalu",
-   "salary": "Rp4.000.000 – Rp4.500.000 per month",
+   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
    "salary_min": 4000000,
    "kind": "tetap"
   },
@@ -10697,8 +10723,23 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96668279",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Job Descriptions: Monitor and supervise Infrastructure project activities on site, and ensure that the project is executed in accordance with the plan.",
+   "summary": "Job Descriptions: Monitor and supervise Infrastructure project activities on site, and ensure that",
    "posted": "2 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Teknisi Fiber Optic",
+   "company": "PT Karya Solusi Prima Sejahtera",
+   "location": "Makassar",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96672513",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96672513",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Teknologi fiber optic terkini & karir berkelanjutan.",
+   "posted": "2 hari yang lalu",
+   "salary": "Rp4.000.000 – Rp4.300.000 per month",
+   "salary_min": 4000000,
    "kind": "tetap"
   },
   {
@@ -10712,7 +10753,7 @@
    "sourceName": "Jobstreet",
    "summary": "Mengawal proyek pengembangan platform self-service Laundry berbasis QRIS hingga siap digunakan.",
    "posted": "2 hari yang lalu",
-   "salary": "Rp5.000.000 – Rp7.000.000 per month",
+   "salary": "Rp 5.000.000 – Rp 7.000.000 per month",
    "salary_min": 5000000,
    "kind": "tetap"
   },
@@ -10725,7 +10766,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96667769",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Teknisi GPS berpengalaman dicari! Gaji kompetitif, asuransi lengkap, pengembangan karir, dan work-li",
+   "summary": "Teknisi GPS berpengalaman dicari! Gaji kompetitif, asuransi lengkap, pengembangan karir, dan work-life balance.",
    "posted": "2 hari yang lalu",
    "kind": "tetap"
   },
@@ -10751,7 +10792,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96669829",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "OEM small electrical household appliance Quality Assurance Career development Conducting test verification against its specification, establishing and maintaining quality records and performing the process & supplier audit.",
+   "summary": "OEM small electrical household appliance; Quality Assurance; Career development; Conducting test verification against its specification, establishing and maintaining quality records and performing the process & supplier audit.",
    "posted": "2 hari yang lalu",
    "kind": "tetap"
   },
@@ -10764,7 +10805,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96670250",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Terbuka bagi fresh graduate dengan latar belakang pendidikan IT. Terapkan keahlian IT dalam digitalisasi dan otomatisasi sistem HR. Kembangkan karier di bidang HRIS, HR Analytics, dan manajemen SDM.",
+   "summary": "Terbuka bagi fresh graduate dengan latar belakang pendidikan IT.; Terapkan keahlian IT dalam digitalisasi dan otomatisasi sistem HR.; Kembangkan karier di bidang HRIS, HR Analytics, dan manajemen SDM.",
    "posted": "2 hari yang lalu",
    "salary": "Rp 5.800.000 – Rp 6.300.000 per month",
    "salary_min": 5800000,
@@ -12635,19 +12676,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Technician / Teknisi / Maintenance Fiber Optic Engineer - Gianyar / Badung Bali",
-   "company": "FIBERSTAR (PT. Mega Akses Persada)",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96654415",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96654415",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Berpengalaman memperbaiki jaringan fiber optik dan bersedia keliling Gianyar / Badung (Bali)? Yuk apply!",
-   "posted": "4 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Backend Developer",
    "company": "Taksu Tech",
    "location": "Denpasar",
@@ -12656,7 +12684,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96657907",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "As a Backend Developer, you'll be instrumental in building and maintaining robust, scalable, and high-performance server-side applications.",
+   "summary": "As a Backend Developer, you'll be instrumental in building and maintaining robust, scalable, and high-performance server-side applications. You'll...",
    "posted": "4 hari yang lalu",
    "kind": "tetap"
   },
@@ -12669,7 +12697,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96657968",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "As a Frontend Developer, you will be responsible for bringing user interfaces to life, translating design mockups into functional and responsive web applications.",
+   "summary": "As a Frontend Developer, you will be responsible for bringing user interfaces to life, translating design concepts into interactive,...",
    "posted": "4 hari yang lalu",
    "kind": "tetap"
   },
@@ -12682,7 +12710,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96657970",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Being part of a team means you have talent. You may be able to work on several projects that can hone your skills.",
+   "summary": "Being part of a team means you have talent. You may be able to work on several projects that can hone your skills in technology and development as...",
    "posted": "4 hari yang lalu",
    "kind": "tetap"
   },
@@ -12842,7 +12870,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96655986",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Picture yourself brightening someone’s day. When you join our Hotels team, that’s exactly what you’ll do, every day.",
+   "summary": "Picture yourself brightening someone’s day. When you join our Hotels team, that’s exactly what you’l",
    "posted": "5 hari yang lalu",
    "kind": "tetap"
   },
@@ -12857,8 +12885,21 @@
    "sourceName": "Jobstreet",
    "summary": "Lead digital systems across growing businesses to drive smarter operations and business growth.",
    "posted": "5 hari yang lalu",
-   "salary": "Rp4.500.000 – Rp5.000.000 per month",
+   "salary": "Rp 4.500.000 – Rp 5.000.000 per month",
    "salary_min": 4500000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Technician / Teknisi / Maintenance Fiber Optic Engineer - Gianyar / Badung Bali",
+   "company": "FIBERSTAR (PT. Mega Akses Persada)",
+   "location": "Denpasar",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96654415",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96654415",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Berpengalaman memperbaiki jaringan fiber optik dan bersedia keliling Gianyar / Badung (Bali)? Yuk apply!",
+   "posted": "5 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -13116,32 +13157,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Technical Support Staff Area Manado (Material Building)",
-   "company": "PT Sumber Inti Perkasa Pembangunan",
-   "location": "Manado",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96630188",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96630188",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Merancang alat demo produk mortar, menjadi fasilitator pelatihan, serta memberikan dukungan teknis aplikasi bagi tim sales dan pelanggan.",
-   "posted": "6 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Copy of Part time Pengajar Informatika Kota Samarinda",
-   "company": "Ruangguru.com",
-   "location": "Samarinda",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96633354",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96633354",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Pendidikan minimal S1 dengan program studi Teknik Informatika, Sistem informasi, atau yang berkorelasi, mahasiswa (min. semester 5) diperbolehkan...",
-   "posted": "6 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "QA Engineer Intern",
    "company": "CV Mozhaiq Solusi Digital",
    "location": "Samarinda",
@@ -13191,38 +13206,12 @@
    "title": "Operations Support",
    "company": "PT. Agros Global Indonesia",
    "location": "Makassar",
-   "category": "DevOps & Network",
+   "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96633274",
    "sourceUrl": "https://id.jobstreet.com/id/job/96633274",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Keep supply chain operations moving through accurate records, coordinated deliveries and reliable inventory management across our distribution network.",
-   "posted": "6 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Technical Support",
-   "company": "PT. Trinusa Darma Satha",
-   "location": "Denpasar",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/96630231",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96630231",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Berhubungan dengan Kamar Operasi",
-   "posted": "6 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "(Part-Time) Programming Teacher Gatot Subroto",
-   "company": "Timedoor Academy",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96630858",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96630858",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Mengajar programming bagi siswa usia 5–18 tahun dalam lingkungan belajar yang menyenangkan dan supor",
+   "summary": "Keep supply chain operations moving through accurate records, coordinated deliveries and reliable in",
    "posted": "6 hari yang lalu",
    "kind": "tetap"
   },
@@ -13258,30 +13247,15 @@
    "title": "IT Staff",
    "company": "Pengiklan Anonim",
    "location": "Pekanbaru",
-   "category": "Lainnya",
+   "category": "Data",
    "url": "https://id.jobstreet.com/id/job/96641058",
    "sourceUrl": "https://id.jobstreet.com/id/job/96641058",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bertanggung jawab dalam pengelolaan, pengembangan, dan pemeliharaan sistem IT perusahaan, termasuk a",
+   "summary": "Bertanggung jawab dalam pengelolaan, pengembangan, dan pemeliharaan sistem IT perusahaan, termasuk aplikasi, database, jaringan, dan sistem ERP",
    "posted": "6 hari yang lalu",
-   "salary": "Rp5.000.000 – Rp6.000.000 per month",
+   "salary": "Rp 5.000.000 – Rp 6.000.000 per month",
    "salary_min": 5000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior Service Engineer",
-   "company": "Dainan Tech (S) Pte Ltd",
-   "location": "Batam",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96629468",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96629468",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Install and support test chamber equipment through maintenance, troubleshooting and customer service.",
-   "posted": "6 hari yang lalu",
-   "salary": "Rp 11,000,000 – Rp 14,000,000 per month",
-   "salary_min": 11000000,
    "kind": "tetap"
   },
   {
@@ -13642,6 +13616,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Technical Support Staff Area Manado (Material Building)",
+   "company": "PT Sumber Inti Perkasa Pembangunan",
+   "location": "Manado",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96630188",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96630188",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Merancang alat demo produk mortar, menjadi fasilitator pelatihan, serta memberikan dukungan teknis aplikasi bagi tim sales dan pelanggan.",
+   "posted": "7 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Teknisi Jaringan WIFI (Network Engineer) - Kota Pontianak",
    "company": "PT Duta Generasi Mandiri",
    "location": "Pontianak",
@@ -13657,6 +13644,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Copy of Part time Pengajar Informatika Kota Samarinda",
+   "company": "Ruangguru.com",
+   "location": "Samarinda",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96633354",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96633354",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Pendidikan minimal S1 dengan program studi Teknik Informatika, Sistem informasi, atau yang berkorelasi, mahasiswa (min. semester 5) diperbolehkan...",
+   "posted": "7 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Service Point Engineer (Makassar)",
    "company": "PT Nusantara Compnet Integrator",
    "location": "Makassar",
@@ -13665,20 +13665,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96613772",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mendapatkan pengalaman menangani berbagai proyek dan teknologi jaringan Certification Opportunities Career Development Opportunities Melaksanakan pemeliharaan terhadap perangkat yang telah terpasang di klien (preventive maintenance)",
-   "posted": "7 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "DATA ENTRY SYSTEM",
-   "company": "PT.DELTA FOOD DISTRIBUSI",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96611698",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96611698",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Akurat & efisien dalam data entry. Gaji kompetitif, kesehatan, pengembangan karir di perusahaan dist",
+   "summary": "Mendapatkan pengalaman menangani berbagai proyek dan teknologi jaringan Certification Opportunities Career Development Opportunities; Melaksanakan pemeliharaan terhadap perangkat yang telah terpasang di klien (preventive maintenance)",
    "posted": "7 hari yang lalu",
    "kind": "tetap"
   },
@@ -13711,28 +13698,28 @@
    "kind": "tetap"
   },
   {
-   "title": "Shipyard Project Engineer",
-   "company": "Pengiklan Anonim",
-   "location": "Batam",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96608500",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96608500",
+   "title": "Technical Support",
+   "company": "PT. Trinusa Darma Satha",
+   "location": "Denpasar",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/96630231",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96630231",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Lead shipyard projects with expertise in maritime standards and vessel construction excellence.",
+   "summary": "Berhubungan dengan Kamar Operasi",
    "posted": "7 hari yang lalu",
    "kind": "tetap"
   },
   {
-   "title": "Visual & Software Development Engineer",
-   "company": "PT. Pegaunihan Technology Indonesia",
-   "location": "Batam",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96611906",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96611906",
+   "title": "(Part-Time) Programming Teacher Gatot Subroto",
+   "company": "Timedoor Academy",
+   "location": "Denpasar",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96630858",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96630858",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Professional Growth and Development Multinational Environment Exclusive Mentor Develop and integrate BSP software. hence enabling hardware and software function ...",
+   "summary": "Mengajar programming bagi siswa usia 5–18 tahun dalam lingkungan belajar yang menyenangkan dan supor",
    "posted": "7 hari yang lalu",
    "kind": "tetap"
   },
@@ -13750,6 +13737,21 @@
    "work_type": "onsite",
    "salary": "Rp 6.500.000 – Rp 9.500.000 per month",
    "salary_min": 6500000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Service Engineer",
+   "company": "Dainan Tech (S) Pte Ltd",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96629468",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96629468",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Install and support test chamber equipment through maintenance, troubleshooting and customer service.",
+   "posted": "7 hari yang lalu",
+   "salary": "Rp 11,000,000 – Rp 14,000,000 per month",
+   "salary_min": 11000000,
    "kind": "tetap"
   },
   {
@@ -14208,21 +14210,6 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Project Manager",
-   "company": "PT Bintang Indayu Gemilang",
-   "location": "Balikpapan",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96587027",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96587027",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Drives the project lifecycle by managing resources, dependencies, and timelines across cross-functio",
-   "posted": "8 hari yang lalu",
-   "salary": "Rp4.500.000 – Rp5.500.000 per month",
-   "salary_min": 4500000,
-   "kind": "tetap"
-  },
-  {
    "title": "Manager IT",
    "company": "Sumber Plastik Stationery",
    "location": "Makassar",
@@ -14231,23 +14218,10 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96607897",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mengelola dan mengawasi sistem informasi, jaringan, infrastruktur IT, serta dukungan teknologi untuk operasional perusahaan.",
+   "summary": "Mengelola dan mengawasi sistem informasi, jaringan, infrastruktur IT, serta dukungan teknologi untuk",
    "posted": "8 hari yang lalu",
-   "salary": "Rp 7.000.000 – Rp 9.000.000 per month",
+   "salary": "Rp7.000.000 – Rp9.000.000 per month",
    "salary_min": 7000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "(Part-Time) Programming Teacher Ubud",
-   "company": "Timedoor Academy",
-   "location": "Denpasar",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96589540",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96589540",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Mengajar programming kepada siswa usia 5–18 tahun dan mengembangkan pengalaman di industri EdTech.",
-   "posted": "8 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -14279,28 +14253,15 @@
    "kind": "tetap"
   },
   {
-   "title": "PROGRAMMER STAFF",
-   "company": "PT Epson Batam",
-   "location": "Batam",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96561232",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96561232",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Develop Internal Application System (Web Based), Develop Mobile Apps. Support end-user helpdesk and troubleshooting.",
-   "posted": "8 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Quality Engineer",
-   "company": "PT Bizlink Technology Indonesia",
-   "location": "Batam",
+   "title": "DATA ENTRY SYSTEM",
+   "company": "PT.DELTA FOOD DISTRIBUSI",
+   "location": "Denpasar",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96588316",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96588316",
+   "url": "https://id.jobstreet.com/id/job/96611698",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96611698",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Competitive salary Transportation provided Opportunities for career growth and development You will be responsible for Control the quality of the process, participate in the confirmation of samples, and handle abnormalities in the process",
+   "summary": "Akurat & efisien dalam data entry. Gaji kompetitif, kesehatan, pengembangan karir di perusahaan dist",
    "posted": "8 hari yang lalu",
    "kind": "tetap"
   },
@@ -14326,7 +14287,33 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96606819",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Competitive salary Transportation provided Colaboration Environment The Security Security system Plant leads all departments to ensure all processes are according to Master Security Specification (MSS) v3.6 .",
+   "summary": "Competitive salary; Transportation provided; Colaboration Environment; The Security Security system Plant leads all departments to ensure all processes are according to Master Security Specification (MSS) v3.6 .",
+   "posted": "8 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Shipyard Project Engineer",
+   "company": "Pengiklan Anonim",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96608500",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96608500",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Lead shipyard projects with expertise in maritime standards and vessel construction excellence.",
+   "posted": "8 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Visual & Software Development Engineer",
+   "company": "PT. Pegaunihan Technology Indonesia",
+   "location": "Batam",
+   "category": "Fullstack",
+   "url": "https://id.jobstreet.com/id/job/96611906",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96611906",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Professional Growth and Development; Multinational Environment; Exclusive Mentor; Develop and integrate BSP software. hence enabling hardware and software function ...",
    "posted": "8 hari yang lalu",
    "kind": "tetap"
   },
@@ -14634,6 +14621,21 @@
    "kind": "tetap"
   },
   {
+   "title": "IT Project Manager",
+   "company": "PT Bintang Indayu Gemilang",
+   "location": "Balikpapan",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96587027",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96587027",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Drives the project lifecycle by managing resources, dependencies, and timelines across cross-functional teams to deliver high-quality outcomes.",
+   "posted": "9 hari yang lalu",
+   "salary": "Rp4.500.000 – Rp5.500.000 per month",
+   "salary_min": 4500000,
+   "kind": "tetap"
+  },
+  {
    "title": "Facility & Server Engineer POP",
    "company": "PT Garuda Prima Internetindo (Flynet)",
    "location": "Denpasar",
@@ -14643,6 +14645,19 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "\"HiredToday.com and the Company will not ask for any form of payment during the recruitment process.",
+   "posted": "9 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "(Part-Time) Programming Teacher Ubud",
+   "company": "Timedoor Academy",
+   "location": "Denpasar",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96589540",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96589540",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Mengajar programming kepada siswa usia 5–18 tahun dan mengembangkan pengalaman di industri EdTech.",
    "posted": "9 hari yang lalu",
    "kind": "tetap"
   },
@@ -14681,11 +14696,37 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96581331",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Hands-On Data Center (IDC) Infrastructure & Shift Allowance Fresh Graduates (D3/S1) from any major Welcome Mandarin Speaker Required (Speaking, Reading & Writing) Hiring Data Center IT Engineer fluent in Mandarin for on-site server & network ops. Fresh grads (D3/S1) in IT/CS/othe",
+   "summary": "Hands-On Data Center (IDC) Infrastructure & Shift Allowance; Fresh Graduates (D3/S1) from any major Welcome; Mandarin Speaker Required (Speaking, Reading & Writing); Hiring Data Center IT Engineer fluent in Mandarin for on-site server & network ops. Fresh grads (D3/S1) in IT/CS/o",
    "posted": "9 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 7.000.000 – Rp 10.000.000 per month",
    "salary_min": 7000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "PROGRAMMER STAFF",
+   "company": "PT Epson Batam",
+   "location": "Batam",
+   "category": "Fullstack",
+   "url": "https://id.jobstreet.com/id/job/96561232",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96561232",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Develop Internal Application System (Web Based), Develop Mobile Apps. Support end-user helpdesk and troubleshooting.",
+   "posted": "9 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Quality Engineer",
+   "company": "PT Bizlink Technology Indonesia",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96588316",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96588316",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Competitive salary; Transportation provided; Opportunities for career growth and development; You will be responsible for Control the quality of the process, participate in the confirmation of samples, and handle abnormalities in the process",
+   "posted": "9 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -14964,19 +15005,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Data Center Shift Technician (Batam)",
-   "company": "PT CBRE Consultancy Services",
-   "location": "Batam",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96553560",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96553560",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "About the Role: As a CBRE Data Center Shift Technician, you will perform preventative maintenance and corrective repairs within a Data Center...",
-   "posted": "11 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "SMT SENIOR ENGINEER",
    "company": "SP MANUFACTURING",
    "location": "Batam",
@@ -15087,51 +15115,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Network Engineer (Fiber Optic) - Area Manado",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Manado",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96534242",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96534242",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Teknisi fiber optik untuk area Manado dan sekitarnya",
-   "posted": "12 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
-   "salary_min": 4000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Network Engineer (Fiber Optic) - Area Minahasa Utara",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Manado",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96534356",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96534356",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Teknisi fiber optik untuk area Minahasa Utara dan sekitarnya",
-   "posted": "12 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
-   "salary_min": 4000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Network Engineer (Fiber Optic) - Area Bitung",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Manado",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96534788",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96534788",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Teknisi fiber optik untuk area Bitung dan sekitarnya",
-   "posted": "12 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
-   "salary_min": 4000000,
-   "kind": "tetap"
-  },
-  {
    "title": "Network Engineer (Fiber Optic) - Area Makassar",
    "company": "PT Duta Generasi Mandiri",
    "location": "Makassar",
@@ -15142,7 +15125,7 @@
    "sourceName": "Jobstreet",
    "summary": "Teknisi fiber optik untuk area Makassar dan sekitarnya",
    "posted": "12 hari yang lalu",
-   "salary": "Rp 4.100.000 – Rp 4.400.000 per month",
+   "salary": "Rp4.100.000 – Rp4.400.000 per month",
    "salary_min": 4100000,
    "kind": "tetap"
   },
@@ -15155,9 +15138,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96549840",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Instalasi, konfigurasi, dan pemeliharaan jaringan wireless PTP/PTMP, MikroTik, serta LAN/WAN di lapa",
+   "summary": "Instalasi, konfigurasi, dan pemeliharaan jaringan wireless PTP/PTMP, MikroTik, serta LAN/WAN di lapangan dengan standar K3 dan kerja ketinggian.",
    "posted": "12 hari yang lalu",
-   "salary": "Rp4.000.000 – Rp5.000.000 per month",
+   "salary": "Rp 4.000.000 – Rp 5.000.000 per month",
    "salary_min": 4000000,
    "kind": "tetap"
   },
@@ -15170,9 +15153,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96549944",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Pemantauan real-time, konfigurasi, troubleshooting, keamanan jaringan pelanggan, NMS, MikroTik, Fort",
+   "summary": "Pemantauan real-time, konfigurasi, troubleshooting, keamanan jaringan pelanggan, NMS, MikroTik, Fortigate, Cisco, Cambium, Ubiquiti, dan Ruijie",
    "posted": "12 hari yang lalu",
-   "salary": "Rp4.000.000 – Rp5.000.000 per month",
+   "salary": "Rp 4.000.000 – Rp 5.000.000 per month",
    "salary_min": 4000000,
    "kind": "tetap"
   },
@@ -15186,6 +15169,19 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Coordinates IT infrastructure implementation and support activities to ensure stable operations and compliance with agreed service levels.",
+   "posted": "12 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Data Center Shift Technician (Batam)",
+   "company": "PT CBRE Consultancy Services",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96553560",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96553560",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "About the Role: As a CBRE Data Center Shift Technician, you will perform preventative maintenance and corrective repairs within a Data Center...",
    "posted": "12 hari yang lalu",
    "kind": "tetap"
   },
@@ -15336,6 +15332,51 @@
    "kind": "tetap"
   },
   {
+   "title": "Network Engineer (Fiber Optic) - Area Manado",
+   "company": "PT Duta Generasi Mandiri",
+   "location": "Manado",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96534242",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96534242",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Teknisi fiber optik untuk area Manado dan sekitarnya",
+   "posted": "13 hari yang lalu",
+   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
+   "salary_min": 4000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Network Engineer (Fiber Optic) - Area Minahasa Utara",
+   "company": "PT Duta Generasi Mandiri",
+   "location": "Manado",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96534356",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96534356",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Teknisi fiber optik untuk area Minahasa Utara dan sekitarnya",
+   "posted": "13 hari yang lalu",
+   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
+   "salary_min": 4000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Network Engineer (Fiber Optic) - Area Bitung",
+   "company": "PT Duta Generasi Mandiri",
+   "location": "Manado",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96534788",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96534788",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Teknisi fiber optik untuk area Bitung dan sekitarnya",
+   "posted": "13 hari yang lalu",
+   "salary": "Rp 4.000.000 – Rp 4.300.000 per month",
+   "salary_min": 4000000,
+   "kind": "tetap"
+  },
+  {
    "title": "Data Analyst / AI Engineer",
    "company": "PT. BPR Artha Karya Perdana",
    "location": "Samarinda",
@@ -15383,24 +15424,10 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96528889",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Jobdesc : - Melakukan aktivitas instalasi dan aktivasi kepada pelanggan. (Pemasangan Baru) - Perbaikan gangguan kepada pelanggan.",
+   "summary": "Jobdesc : - Melakukan aktivitas instalasi dan aktivasi kepada pelanggan. (Pemasangan Baru) - Perbaik",
    "posted": "13 hari yang lalu",
-   "salary": "Rp 4.100.000 – Rp 4.350.000 per month",
+   "salary": "Rp4.100.000 – Rp4.350.000 per month",
    "salary_min": 4100000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior Engineer",
-   "company": "PT.Labtech Penta International",
-   "location": "Batam",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96507488",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96507488",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Drive automotive R&D innovation across hybrid, electric, petrol, and diesel vehicle technologies.",
-   "posted": "13 hari yang lalu",
-   "work_type": "hybrid",
    "kind": "tetap"
   },
   {
@@ -15630,6 +15657,21 @@
    "kind": "tetap"
   },
   {
+   "title": "Coding & Robotics Teacher",
+   "company": "Educourse.id",
+   "location": "Pekanbaru",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96490803",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96490803",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Job Descriptions Mengajar sesuai kurikulum dan panduan pembelajaran dan Membimbing siswa dalam perakitan robot, pemrograman, dan penggunaan sensor",
+   "posted": "14 hari yang lalu",
+   "salary": "Rp 65.000 – Rp 85.000 per hour",
+   "salary_min": 10400000,
+   "kind": "tetap"
+  },
+  {
    "title": "NPI Engineer",
    "company": "PT OSI ELECTRONICS",
    "location": "Batam",
@@ -15653,6 +15695,20 @@
    "sourceName": "Jobstreet",
    "summary": "OSI Electroncs seeking is responsible for maintaining a high standard of customer service in a company. Essential tasks of a Client Service...",
    "posted": "14 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Engineer",
+   "company": "PT.Labtech Penta International",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96507488",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96507488",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Drive automotive R&D innovation across hybrid, electric, petrol, and diesel vehicle technologies.",
+   "posted": "14 hari yang lalu",
+   "work_type": "hybrid",
    "kind": "tetap"
   },
   {
@@ -15750,19 +15806,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Controller Data Analyst",
-   "company": "Gokomodo",
-   "location": "Pontianak",
-   "category": "Data",
-   "url": "https://id.jobstreet.com/id/job/96463845",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96463845",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Memantau dan mengevaluasi laporan hasil monitoring harian dari masing-masing Controller Staff.",
-   "posted": "15 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "IT Specialist",
    "company": "TechConnect",
    "location": "Makassar",
@@ -15786,36 +15829,8 @@
    "sourceName": "Jobstreet",
    "summary": "Lets join with us!",
    "posted": "15 hari yang lalu",
-   "salary": "Rp3.200.000 – Rp4.200.000 per month",
+   "salary": "Rp 3.200.000 – Rp 4.200.000 per month",
    "salary_min": 3200000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Data Center Critical Services Manager (Batam)",
-   "company": "DayOne Data Center",
-   "location": "Batam",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96459717",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96459717",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "",
-   "posted": "15 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "iOS Mobile Developer ( Batam )",
-   "company": "PT SBG Solusi Bisnis",
-   "location": "Batam",
-   "category": "Mobile",
-   "url": "https://id.jobstreet.com/id/job/96452190",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96452190",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Participate in the development and implementation of iOS application according to product requirements",
-   "posted": "15 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
-   "salary_min": 4000000,
    "kind": "tetap"
   },
   {
@@ -15995,16 +16010,44 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Programmer / Software Developer (Penempatan Batam)",
-   "company": "PT Yafindo Global Investama",
-   "location": "Batam",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96457567",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96457567",
+   "title": "Controller Data Analyst",
+   "company": "Gokomodo",
+   "location": "Pontianak",
+   "category": "Data",
+   "url": "https://id.jobstreet.com/id/job/96463845",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96463845",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Dampak Skala Nasional Eksplorasi Integrasi Sistem End-to-End Ownership Mengembangkan aplikasi, mengintegrasikan sistem, dan memberi dukungan teknis untuk operasional perusahaan.",
+   "summary": "Memantau dan mengevaluasi laporan hasil monitoring harian dari masing-masing Controller Staff.",
    "posted": "16 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Data Center Critical Services Manager (Batam)",
+   "company": "DayOne Data Center",
+   "location": "Batam",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96459717",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96459717",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "",
+   "posted": "16 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "iOS Mobile Developer ( Batam )",
+   "company": "PT SBG Solusi Bisnis",
+   "location": "Batam",
+   "category": "Mobile",
+   "url": "https://id.jobstreet.com/id/job/96452190",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96452190",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Participate in the development and implementation of iOS application according to product requirements",
+   "posted": "16 hari yang lalu",
+   "salary": "Rp 4.000.000 – Rp 6.000.000 per month",
+   "salary_min": 4000000,
    "kind": "tetap"
   },
   {
@@ -16115,34 +16158,6 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Store Support (Penempatan Kotawaringin Barat dan Palangkaraya)",
-   "company": "Alfamart",
-   "location": "Banjarmasin",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96425166",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96425166",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Menyelesaikan permasalahan peralatan, aplikasi dan jaringan komputer dan jaringan di toko, serta memastikan hardware dan software di toko dapat...",
-   "posted": "18 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Network Engineer On Site (Banjarmasin)",
-   "company": "PT Provis Garuda Services",
-   "location": "Banjarmasin",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/96427162",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96427162",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Dicari Network Engineer On Site di Sulawesi Selatan untuk instalasi, monitoring, maintenance, dan troubleshooting jaringan.",
-   "posted": "18 hari yang lalu",
-   "salary": "Rp 3.000.000 – Rp 4.000.000 per month",
-   "salary_min": 3000000,
-   "kind": "tetap"
-  },
-  {
    "title": "IT Service Desk Supervisor / Junior Manager",
    "company": "PT Pesta Pora Abadi",
    "location": "Malang",
@@ -16181,6 +16196,34 @@
    "posted": "18 hari yang lalu",
    "salary": "Rp2.600.000 – Rp2.797.178 per month",
    "salary_min": 2600000,
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Store Support (Penempatan Kotawaringin Barat dan Palangkaraya)",
+   "company": "Alfamart",
+   "location": "Banjarmasin",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96425166",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96425166",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Menyelesaikan permasalahan peralatan, aplikasi dan jaringan komputer dan jaringan di toko, serta memastikan hardware dan software di toko dapat...",
+   "posted": "19 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Network Engineer On Site (Banjarmasin)",
+   "company": "PT Provis Garuda Services",
+   "location": "Banjarmasin",
+   "category": "DevOps & Network",
+   "url": "https://id.jobstreet.com/id/job/96427162",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96427162",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Dicari Network Engineer On Site di Sulawesi Selatan untuk instalasi, monitoring, maintenance, dan troubleshooting jaringan.",
+   "posted": "19 hari yang lalu",
+   "salary": "Rp 3.000.000 – Rp 4.000.000 per month",
+   "salary_min": 3000000,
    "kind": "tetap"
   },
   {
@@ -16302,7 +16345,7 @@
    "sourceName": "Jobstreet",
    "summary": "Mengembangkan solusi digital end-to-end untuk mendukung operasional dan pertumbuhan bisnis perusahaan.",
    "posted": "20 hari yang lalu",
-   "salary": "Rp7.000.000 – Rp8.000.000 per month",
+   "salary": "Rp 7.000.000 – Rp 8.000.000 per month",
    "salary_min": 7000000,
    "kind": "tetap"
   },
@@ -16359,49 +16402,6 @@
    "sourceName": "Jobstreet",
    "summary": "Cutting-edge tech, collaborative culture, and professional development opportunities - join our inno",
    "posted": "20 hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "TEKNISI FIBER OPTIC (BANJARMASIN)",
-   "company": "PT Binajasa Sumber Sarana (BSS Recruitment)",
-   "location": "Banjarmasin",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96359510",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96359510",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Menangani instalasi, pemeliharaan, dan troubleshooting jaringan Fiber Optic untuk mendukung operasional layanan.",
-   "posted": "21 hari yang lalu",
-   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
-   "salary_min": 4000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Telecommunication Technician (Fiber Optic )",
-   "company": "PT Sinar Jernih Suksesindo",
-   "location": "Banjarmasin",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96360150",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96360150",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Menjaga keandalan jaringan fiber optic melalui instalasi, pemeliharaan, dan penanganan gangguan secara menyeluruh.",
-   "posted": "21 hari yang lalu",
-   "salary": "Rp 3.888.888 – Rp 4.000.000 per month",
-   "salary_min": 3888888,
-   "kind": "tetap"
-  },
-  {
-   "title": "Senior Business Analyst",
-   "company": "Sefas Group",
-   "location": "Balikpapan",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96359408",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96359408",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "As a Business Analyst, you will play a key role in analyzing business performance, customer behavior",
-   "posted": "21 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -16553,8 +16553,38 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96339409",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mengembangkan sistem maintenance untuk meningkatkan reliability, availability, dan performance equipment.",
+   "summary": "Roaster; Mess; Mengembangkan sistem maintenance untuk meningkatkan reliability, availability, dan performance equipment.",
    "posted": "22 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "TEKNISI FIBER OPTIC (BANJARMASIN)",
+   "company": "PT Binajasa Sumber Sarana (BSS Recruitment)",
+   "location": "Banjarmasin",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96359510",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96359510",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Menangani instalasi, pemeliharaan, dan troubleshooting jaringan Fiber Optic untuk mendukung operasional layanan.",
+   "posted": "22 hari yang lalu",
+   "salary": "Rp 4.000.000 – Rp 4.500.000 per month",
+   "salary_min": 4000000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Telecommunication Technician (Fiber Optic )",
+   "company": "PT Sinar Jernih Suksesindo",
+   "location": "Banjarmasin",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96360150",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96360150",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Menjaga keandalan jaringan fiber optic melalui instalasi, pemeliharaan, dan penanganan gangguan secara menyeluruh.",
+   "posted": "22 hari yang lalu",
+   "salary": "Rp 3.888.888 – Rp 4.000.000 per month",
+   "salary_min": 3888888,
    "kind": "tetap"
   },
   {
@@ -16566,7 +16596,20 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96350694",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Support business growth through data analysis, customer insights, and recommendations to improve sal",
+   "summary": "Support business growth through data analysis, customer insights, and recommendations to improve sales performance and business decisions.",
+   "posted": "22 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Business Analyst",
+   "company": "Sefas Group",
+   "location": "Balikpapan",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96359408",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96359408",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "As a Business Analyst, you will play a key role in analyzing business performance, customer behavior, and operational processes to support...",
    "posted": "22 hari yang lalu",
    "kind": "tetap"
   },
@@ -16665,7 +16708,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96322169",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Menerima laporan pengguna, memantau kondisi perangkat, melakukan pemulihan gangguan dari jarak jauh,",
+   "summary": "Menerima laporan pengguna, memantau kondisi perangkat, melakukan pemulihan gangguan dari jarak jauh, memvalidasi alarm AI sblm diteruskan pada klien",
    "posted": "23 hari yang lalu",
    "kind": "tetap"
   },
@@ -16712,19 +16755,6 @@
    "posted": "23 hari yang lalu",
    "salary": "Rp 3.200.000 – Rp 3.500.000 per month",
    "salary_min": 3200000,
-   "kind": "tetap"
-  },
-  {
-   "title": "IT Development",
-   "company": "PT Bima Nusa Berdikari",
-   "location": "Pontianak",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96302462",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96302462",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Mengembangkan aplikasi end-to-end dan mendorong digitalisasi serta peningkatan proses bisnis.",
-   "posted": "25 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -16785,7 +16815,7 @@
   },
   {
    "title": "SAP Functional MM & PM",
-   "company": "PT. Sasana Cipta Mulia",
+   "company": "PT. SASANA CIPTA MULIA",
    "location": "Pontianak",
    "category": "Lainnya",
    "url": "https://id.jobstreet.com/id/job/96280156",
@@ -16793,20 +16823,33 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Mengelola implementasi dan pengembangan SAP MM & PM untuk mendukung operasi perusahaan.",
-   "posted": "26 hari yang lalu",
+   "posted": "26 hari yang lalu • Segera ditutup",
    "kind": "tetap"
   },
   {
-   "title": "Field Service Engineer Staff",
-   "company": "PT Setia Anugrah Medika",
-   "location": "Makassar",
+   "title": "IT Development",
+   "company": "PT Bima Nusa Berdikari",
+   "location": "Pontianak",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96277177",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96277177",
+   "url": "https://id.jobstreet.com/id/job/96302462",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96302462",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Melakukan instalasi, maintenance, troubleshooting, dan perbaikan alat kesehatan serta memberikan dukungan teknis kepada pengguna, dokter, dan teknisi rumah sakit.",
+   "summary": "Mengembangkan aplikasi end-to-end dan mendorong digitalisasi serta peningkatan proses bisnis.",
    "posted": "26 hari yang lalu • Segera ditutup",
+   "kind": "tetap"
+  },
+  {
+   "title": "Design Mentor - Apple Developer Academy @ Bali",
+   "company": "Yayasan Bina Nusantara",
+   "location": "Denpasar",
+   "category": "Fullstack",
+   "url": "https://id.jobstreet.com/id/job/96288529",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96288529",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Lead engaging teaching, coaching, and mentoring sessions focused on end-to-end product design, user-centered problem-solving, and mobile UX/UI...",
+   "posted": "26 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -16883,18 +16926,16 @@
    "kind": "tetap"
   },
   {
-   "title": "Teknisi Fiber Optik Area Balikpapan",
-   "company": "PT Duta Generasi Mandiri",
-   "location": "Balikpapan",
+   "title": "Field Service Engineer Staff",
+   "company": "PT Setia Anugrah Medika",
+   "location": "Makassar",
    "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96251572",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96251572",
+   "url": "https://id.jobstreet.com/id/job/96277177",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96277177",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Teknisi jaringan fiber optik penempatan kota Balikpapan",
-   "posted": "27 hari yang lalu • Segera ditutup",
-   "salary": "Rp3.800.000 – Rp4.200.000 per month",
-   "salary_min": 3800000,
+   "summary": "Career Growth Opportunities; Collaborative & Supportive Work Environment; Professional Development Opportunities; Melakukan instalasi, maintenance, troubleshooting, dan perbaikan alat kesehatan serta memberikan dukungan teknis kepada pelanggan.",
+   "posted": "27 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -16974,7 +17015,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Jaringan, server, IP",
-   "posted": "28 hari yang lalu • Segera ditutup",
+   "posted": "28 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -16987,7 +17028,22 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Teknisi wifi fiber optik penempatan kota Balikpapan",
-   "posted": "28 hari yang lalu • Segera ditutup",
+   "posted": "28 hari yang lalu",
+   "salary": "Rp3.800.000 – Rp4.200.000 per month",
+   "salary_min": 3800000,
+   "kind": "tetap"
+  },
+  {
+   "title": "Teknisi Fiber Optik Area Balikpapan",
+   "company": "PT Duta Generasi Mandiri",
+   "location": "Balikpapan",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96251572",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96251572",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Teknisi jaringan fiber optik penempatan kota Balikpapan",
+   "posted": "28 hari yang lalu",
    "salary": "Rp3.800.000 – Rp4.200.000 per month",
    "salary_min": 3800000,
    "kind": "tetap"
@@ -17001,9 +17057,9 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96227560",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Menangani instalasi, pemeliharaan, dan troubleshooting jaringan Fiber Optic untuk mendukung operasional infrastruktur dan layanan pelanggan.",
-   "posted": "28 hari yang lalu • Segera ditutup",
-   "salary": "Rp4.300.000 – Rp5.000.000 per month",
+   "summary": "Menangani instalasi, pemeliharaan, dan troubleshooting jaringan Fiber Optic untuk mendukung operasional layanan.",
+   "posted": "28 hari yang lalu",
+   "salary": "Rp 4.300.000 – Rp 5.000.000 per month",
    "salary_min": 4300000,
    "kind": "tetap"
   },
@@ -17017,9 +17073,9 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "IT Services Desk",
-   "posted": "28 hari yang lalu • Segera ditutup",
+   "posted": "28 hari yang lalu",
    "work_type": "onsite",
-   "salary": "Rp6.000.000 – Rp7.500.000 per month",
+   "salary": "Rp 6.000.000 – Rp 7.500.000 per month",
    "salary_min": 6000000,
    "kind": "tetap"
   },
@@ -17032,8 +17088,8 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96245916",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Pimpin transformasi digital dan otomatisasi pabrik untuk meningkatkan efisiensi, keandalan aset, dan",
-   "posted": "28 hari yang lalu • Segera ditutup",
+   "summary": "Jenjang Karir; Annual Bonus; Living Allowance; Pimpin transformasi digital dan otomatisasi pabrik untuk meningkatkan efisiensi, keandalan aset, dan produktivitas.",
+   "posted": "28 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17063,19 +17119,6 @@
    "posted": "28 hari yang lalu",
    "salary": "Rp 4.100.000 – Rp 4.500.000 per month",
    "salary_min": 4100000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan Kerja ACCOUNT SUPPORT SPECIALIST - BALIKPAPAN, KALIMANTAN TIMUR",
-   "company": "Career SIMGROUP",
-   "location": "Balikpapan",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96282867",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96282867",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja ACCOUNT SUPPORT SPECIALIST BALIKPAPAN KALIMANTAN TIMUR Balikpapan Desemb",
-   "posted": "29 hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17714,15 +17757,15 @@
    "kind": "tetap"
   },
   {
-   "title": "IT Support Staff",
-   "company": "Indofood Group",
+   "title": "Senior Product Designer (Pekanbaru)",
+   "company": "SawitPRO",
    "location": "Pekanbaru",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/95791931",
-   "sourceUrl": "https://id.jobstreet.com/id/job/95791931",
+   "category": "UI/UX",
+   "url": "https://id.jobstreet.com/id/job/96074770",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96074770",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Memiliki pengalaman minimal 1 tahun menangani Server / Network / Desktop Support / Infrastructure Me",
+   "summary": "Conduct field research in plantations, collection points, and mills (interviews, shadowing, usability tests) and turn findings into clear product...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17735,7 +17778,33 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96074781",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "We are looking for a Full Stack Developer who can build scalable web applications while also being a",
+   "summary": "We are looking for a Full Stack Developer who can build scalable web applications while also being able to quickly translate business and product...",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Senior Software Engineer - Fullstack, Product (Pekanbaru)",
+   "company": "SawitPRO",
+   "location": "Pekanbaru",
+   "category": "Fullstack",
+   "url": "https://id.jobstreet.com/id/job/96074711",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96074711",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Visit customers and collect user feedback to inform product improvements. Contribute to technical innovation and optimization efforts across the...",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "IT Support Staff",
+   "company": "Indofood Group",
+   "location": "Pekanbaru",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/95791931",
+   "sourceUrl": "https://id.jobstreet.com/id/job/95791931",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Memiliki pengalaman minimal 1 tahun menangani Server / Network / Desktop Support / Infrastructure Me",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17766,19 +17835,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Senior Software Engineer - Fullstack, Product (Pekanbaru)",
-   "company": "SawitPRO",
-   "location": "Pekanbaru",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96074711",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96074711",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Visit customers and collect user feedback to inform product improvements. Contribute to technical in",
-   "posted": "30+ hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "Product Data Analyst (Pekanbaru)",
    "company": "SawitPRO",
    "location": "Pekanbaru",
@@ -17805,32 +17861,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Senior Product Designer (Pekanbaru)",
-   "company": "SawitPRO",
-   "location": "Pekanbaru",
-   "category": "UI/UX",
-   "url": "https://id.jobstreet.com/id/job/96074770",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96074770",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Conduct field research in plantations, collection points, and mills (interviews, shadowing, usability tests).",
-   "posted": "30+ hari yang lalu",
-   "kind": "tetap"
-  },
-  {
-   "title": "Design Mentor - Apple Developer Academy @ Bali",
-   "company": "Yayasan Bina Nusantara",
-   "location": "Denpasar",
-   "category": "Fullstack",
-   "url": "https://id.jobstreet.com/id/job/96288529",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96288529",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Lead engaging teaching, coaching, and mentoring sessions focused on end-to-end product design, user-centred methodologies, and professional practices.",
-   "posted": "",
-   "kind": "tetap"
-  },
-  {
    "title": "UI/UX Designer (FINNS Beach Club)",
    "company": "Finns Bali",
    "location": "Denpasar",
@@ -17839,8 +17869,8 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95470302",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "FINNS Beach Club is looking for a talented individual who is passionate about digital design, user experience, and creating intuitive, engaging interfaces.",
-   "posted": "",
+   "summary": "FINNS Beach Club is looking for a talented individual who is passionate about digital design, user experience, and visual craftsmanship. We are...",
+   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17852,8 +17882,8 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96099035",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Madhava Visual Art (MAVA) Merupakan Line Up Dari Madhava Enterprises Yang Bergerak Di Bidang Branding, Digital Marketing, Serta Teknologi Kreatif.",
-   "posted": "",
+   "summary": "Madhava Visual Art (MAVA) Merupakan Line Up Dari Madhava Enterprises Yang Bergerak Di Bidang Branding Product Sehingga Produk Memiliki Nilai Tinggi...",
+   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17865,8 +17895,8 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/91799025",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Lovable lets anyone and everyone build software with plain English. From solopreneurs to Fortune 100 companies, millions of people use Lovable to build products.",
-   "posted": "",
+   "summary": "Lovable lets anyone and everyone build software with plain English. From solopreneurs to Fortune 100 teams, millions of people use Lovable to...",
+   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17879,7 +17909,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "It is a founder-track opportunity for an experienced web development professional who wants to build and lead their own company, supported by...",
-   "posted": "",
+   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17892,7 +17922,7 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "As a Frontend Software Engineer, you will play a key role in developing and optimizing our user interface to ensure a seamless video creation...",
-   "posted": "",
+   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -17904,7 +17934,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96177774",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "You will be part of one of the fastest-growing connectivity solution provider companies in Indonesia.",
+   "summary": "You will be part of one of the fastest-growing connectivity solution provider companies in Indonesia. You will be part of a fast-growing team that...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17917,7 +17947,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96098989",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Mengembangkan antarmuka aplikasi yang dinamis, responsif, dan mudah digunakan dengan menggunakan HTML, CSS, dan JavaScript, serta framework frontend...",
+   "summary": "Mengembangkan antarmuka aplikasi yang dinamis, responsif, dan mudah digunakan dengan menggunakan HTML5, CSS3, JavaScript (ES6+), dan Angular....",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17930,7 +17960,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95215680",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja IT Officer Makassar Oktober 2026 di PT PRIMAHOTEL MANAJEMEN INDONESIA. Silakan simak deskripsi lowongan di bawah ini untuk...",
+   "summary": "Info Terbaru Lowongan Kerja IT Officer Makassar Oktober 2026 di PT PRIMAHOTEL MANAJEMEN INDONESIA. Selamat Pagi bagi sobat yang sedang membutuhkan...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17956,7 +17986,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/94752259",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja Web Programmer Makassar Januari 2026 di Yayasan Pendidikan Gunung Sari.",
+   "summary": "Info Terbaru Lowongan Kerja Web Programmer Makassar Januari 2026 di Yayasan Pendidikan Gunung Sari. Salam Sejahtera buat sahabat yang sedang...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17969,7 +17999,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/96100532",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Memiliki pengalaman profesional sebagai Mekanik dan/atau Trainer di bidang industri alat berat minim",
+   "summary": "Memiliki pengalaman profesional sebagai Mekanik dan/atau Trainer di bidang industri alat berat minimal 5 tahun. Memiliki pemahaman yang kuat dalam...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17982,7 +18012,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/94513768",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Pangansari Group is an integrated food manufacturing, distribution, and catering company operating in East Kalimantan and Central Kalimantan.",
+   "summary": "Pangansari Group is an integrated food manufacturing, distribution, and catering company operating in Indonesia since 1975 is seeking professionals...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -17995,7 +18025,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/94598417",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Staff IT menjadi salah satu posisi yang dibutuhkan oleh Travelsya Wisata Indonesia saat ini, untuk lokasi Balikpapan Kota. Status pekerjaan yang...",
+   "summary": "Staff IT menjadi salah satu posisi yang dibutuhkan oleh Travelsya Wisata Indonesia saat ini, untuk lokasi Balikpapan Kota dan status Full...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18008,7 +18038,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/94587675",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Staff IT menjadi salah satu posisi yang dibutuhkan oleh Stit Balikpapan saat ini, untuk lokasi Balikpapan Kota. Status pekerjaan yang ditawarkan...",
+   "summary": "Staff IT menjadi salah satu posisi yang dibutuhkan oleh Stit Balikpapan saat ini, untuk lokasi Balikpapan Selatan dan status Full Time. Alamat: Gg....",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18021,7 +18051,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/94458826",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Lowongan Staff IT saat ini dibuka oleh Pantai Bsb untuk penempatan di wilayah Balikpapan Selatan, dengan status pekerjaan Full time.",
+   "summary": "Lowongan Staff IT saat ini dibuka oleh Pantai Bsb untuk penempatan di wilayah Balikpapan Selatan, dengan tipe pekerjaan Full Time. Alamat: Pantai...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18034,7 +18064,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766382",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Falentra Group membuka kesempatan bergabung sebagai IT Staff di Kota Balikpapan. Status pekerjaan yang ditawarkan adalah Full time.",
+   "summary": "Falentra Group membuka kesempatan bergabung sebagai IT Staff di Kota Balikpapan. Status pekerjaan yang ditawarkan: Full Time. Alamat: KOTA BALIKPAPAN",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18047,7 +18077,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766556",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Teknisi Jaringan dari PT. Kreasi Rekatama Nusantara, dengan kebutuhan Full time.",
+   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Teknisi Jaringan dari PT. Kreasi Rekatama Nusantara dengan jenis kerja Full...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18060,7 +18090,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766484",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Lowongan Engineer saat ini dibuka oleh Deboekit Riverside Resort untuk penempatan di wilayah Kota Balikpapan, dengan status pekerjaan Full time.",
+   "summary": "Lowongan Engineer saat ini dibuka oleh Deboekit Riverside Resort untuk penempatan di wilayah Kota Balikpapan, dengan tipe pekerjaan Full...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18073,7 +18103,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766402",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Mine Engineer dari Danantara Indonesia dengan kebutuhan Full time.",
+   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Mine Engineer dari Danantara Indonesia dengan jenis kerja Full Time. Alamat: BALIKPAPAN",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18086,7 +18116,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766339",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Specialist - Goetechnical Engineer dari PT Indo Bara Pratama dengan kebutuhan Full time.",
+   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Specialist - Goetechnical Engineer dari PT Indo Bara Pratama dengan jenis kerja Full...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18099,7 +18129,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766334",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Kualifikasi tertera pada gambar diatas yah Tentang Lowongan Ini PT Cominco Mitra Perkasa sedang mencari Kandidat untuk mengisi posisi Engineer...",
+   "summary": "Kualifikasi tertera pada gambar diatas yah Tentang Lowongan Ini PT Cominco Mitra Perkasa sedang mencari kandidat untuk posisi Engineer. Lokasi...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18112,7 +18142,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766435",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Project Control Engineer dari Trilink Indonesia dengan kebutuhan Full time.",
+   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi Project Control Engineer dari Trilink Indonesia dengan jenis kerja Full Time. Alamat:...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18125,7 +18155,20 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766381",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Diploma/Bachelor degree in related field Min 5 years experience on EPC project for Oil and Gass plant. Placement in Balikpapan...",
+   "summary": "Diploma/Bachelor degree in related field Min 5 years experience on EPC project for Oil and Gass plant/Facility project Strong coordinator and...",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
+   "title": "Process Engineer",
+   "company": "PT Trilink Indonesia",
+   "location": "Balikpapan",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/95766538",
+   "sourceUrl": "https://id.jobstreet.com/id/job/95766538",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Kesempatan berkarier sebagai Process Engineer kini tersedia di Trilink Indonesia, berlokasi di Kota Balikpapan dengan status Full Time. Alamat:...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18143,19 +18186,6 @@
    "kind": "tetap"
   },
   {
-   "title": "Process Engineer",
-   "company": "PT Trilink Indonesia",
-   "location": "Balikpapan",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/95766538",
-   "sourceUrl": "https://id.jobstreet.com/id/job/95766538",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Kesempatan berkarier sebagai Process Engineer kini tersedia di Trilink Indonesia, berlokasi di Kota Balikpapan, dengan status pekerjaan Full time.",
-   "posted": "30+ hari yang lalu",
-   "kind": "tetap"
-  },
-  {
    "title": "IT Staff",
    "company": "Sekolah Harapan Bangsa Balikpapan",
    "location": "Balikpapan",
@@ -18164,7 +18194,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/95766324",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi IT Staff dari Yayasan Tunas Cahaya Bangsa dengan kebutuhan Full time.",
+   "summary": "Bagi pencari kerja di area Kota Balikpapan, tersedia posisi IT Staff dari Yayasan Tunas Cahaya Bangsa dengan jenis kerja Full Time. Alamat: BALIKPAPAN",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18177,7 +18207,7 @@
    "sourceUrl": "https://id.jobstreet.com/id/job/92810723",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "•Familiarity with front office management software, electronic health records (EHR) systems, and Microsoft Office.",
+   "summary": "•Familiarity with front office management software, electronic health records (EHR) systems, and Microsoft Office Suite (especially Excel and...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18195,15 +18225,15 @@
    "kind": "tetap"
   },
   {
-   "title": "Lowongan Kerja Network Engineer – Radio Network Planning & Design Pekanbaru",
-   "company": "Arbeit Infotech Inc.",
+   "title": "Lowongan Kerja IT Support",
+   "company": "PT Primahotel Manajemen Indonesia",
    "location": "Balikpapan",
-   "category": "DevOps & Network",
-   "url": "https://id.jobstreet.com/id/job/93760323",
-   "sourceUrl": "https://id.jobstreet.com/id/job/93760323",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/94073611",
+   "sourceUrl": "https://id.jobstreet.com/id/job/94073611",
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja Network Engineer Radio Network Planning Design Pekanbaru Balikpapan Juni 2026 di Arbeit Infotech Inc. Perusahaan...",
+   "summary": "Info Terbaru Lowongan Kerja IT Support Balikpapan Februari 2026 di PT PRIMAHOTEL MANAJEMEN INDONESIA. Salam Sukses bagi kawan-kawan yang sedang...",
    "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
@@ -18230,22 +18260,9 @@
    "source_name": "Jobstreet",
    "sourceName": "Jobstreet",
    "summary": "Technical Support",
-   "posted": "30+ hari yang lalu",
+   "posted": "30+ hari yang lalu • Segera ditutup",
    "salary": "Rp 4.000.000 – Rp 4.200.000 per month",
    "salary_min": 4000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Lowongan Kerja Technical Support",
-   "company": "PT Asuransi Bintang, Tbk",
-   "location": "Manado",
-   "category": "IT Support",
-   "url": "https://id.jobstreet.com/id/job/95031180",
-   "sourceUrl": "https://id.jobstreet.com/id/job/95031180",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Info Terbaru Lowongan Kerja Technical Support Manado Oktober 2026 di Asuransi Bintang. Salam Sejahtera buat sobat yang sedang berburu pekerjaan....",
-   "posted": "30+ hari yang lalu",
    "kind": "tetap"
   },
   {
@@ -18258,7 +18275,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "38 menit yang lalu",
+   "posted": "1 jam yang lalu",
    "work_type": "hybrid",
    "salary": "Rp 6.000.000 – Rp 9.000.000 per month",
    "salary_min": 6000000,
@@ -18288,7 +18305,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "1 jam yang lalu",
+   "posted": "2 jam yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -19120,7 +19137,7 @@
    "source_name": "Glints",
    "sourceName": "Glints",
    "summary": "",
-   "posted": "19 hari yang lalu",
+   "posted": "20 hari yang lalu",
    "work_type": "onsite",
    "salary": "Rp 3.500.000 – Rp 4.000.000 per month",
    "salary_min": 3500000,
@@ -19302,7 +19319,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "25 hari yang lalu",
+   "posted": "26 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -20036,6 +20053,18 @@
    "summary": "",
    "posted": "45 bulan yang lalu",
    "work_type": "hybrid",
+   "kind": "tetap"
+  },
+  {
+   "title": "Lowongan Staff IT Programmer di Delifru Flavour Expert, Gresik | Glints",
+   "company": null,
+   "location": "Gresik",
+   "category": "Fullstack",
+   "url": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
+   "source_name": "Glints",
+   "sourceName": "Glints",
+   "summary": "Lowongan kerja Staff IT Programmer di Delifru Flavour Expert. Pengalaman 1 - 3 tahun. Contract, penempatan di Gresik .",
    "kind": "tetap"
   },
   {
