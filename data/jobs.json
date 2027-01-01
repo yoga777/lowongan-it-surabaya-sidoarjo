@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T11:37:00.005179Z",
+ "fetchedAt": "2027-01-01T12:38:55.437337Z",
  "jobs": [
   {
    "title": "IT Lead",
@@ -16942,6 +16942,19 @@
    "kind": "tetap"
   },
   {
+   "title": "IT Staff",
+   "company": "Pawon Tempuran",
+   "location": "Yogyakarta",
+   "category": "Lainnya",
+   "url": "https://id.jobstreet.com/id/job/96532264",
+   "sourceUrl": "https://id.jobstreet.com/id/job/96532264",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "IT Staff",
+   "posted": "15 hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "UI UX",
    "company": "PT Andara Rejo Makmur",
    "location": "Solo",
@@ -20173,22 +20186,6 @@
    "work_type": "onsite",
    "salary": "Rp 1.000.000 – Rp 1.500.000 per month",
    "salary_min": 1000000,
-   "kind": "tetap"
-  },
-  {
-   "title": "Junior .NET Developer - WFO South Jakarta",
-   "company": "PT Sigma Global Teknologi",
-   "location": "Jakarta",
-   "category": "Backend",
-   "url": "https://glints.com/id/opportunities/jobs/junior-net-developer-wfo-south-jakarta/3dc5e6a8-f7f8-429a-a350-bfc781013aa8",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/junior-net-developer-wfo-south-jakarta/3dc5e6a8-f7f8-429a-a350-bfc781013aa8",
-   "source_name": "Glints",
-   "sourceName": "Glints",
-   "summary": "",
-   "posted": "13 bulan yang lalu",
-   "work_type": "onsite",
-   "salary": "Rp 6.500.000 – Rp 7.000.000 per month",
-   "salary_min": 6500000,
    "kind": "tetap"
   },
   {
