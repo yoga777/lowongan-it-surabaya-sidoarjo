@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-02T00:45:51.167737Z",
+ "fetchedAt": "2027-01-02T01:34:53.269870Z",
  "jobs": [
   {
    "title": "IT Lead",
@@ -3678,19 +3678,6 @@
    "summary": "Collect online shopping emails and SMS from home",
    "posted": "17 jam yang lalu",
    "description": "",
-   "kind": "tetap"
-  },
-  {
-   "title": "Lead Account Manager",
-   "company": "MatchMade",
-   "location": "Jakarta",
-   "category": "Lainnya",
-   "url": "https://id.jobstreet.com/id/job/96590711",
-   "sourceUrl": "https://id.jobstreet.com/id/job/96590711",
-   "source_name": "Jobstreet",
-   "sourceName": "Jobstreet",
-   "summary": "Min. 5 years in enterprise software, systems implementation",
-   "posted": "17 jam yang lalu",
    "kind": "tetap"
   },
   {
@@ -19090,6 +19077,19 @@
    "kind": "tetap"
   },
   {
+   "title": "Lowongan Kerja Technical Support",
+   "company": "PT Asuransi Bintang, Tbk",
+   "location": "Manado",
+   "category": "IT Support",
+   "url": "https://id.jobstreet.com/id/job/95031180",
+   "sourceUrl": "https://id.jobstreet.com/id/job/95031180",
+   "source_name": "Jobstreet",
+   "sourceName": "Jobstreet",
+   "summary": "Info Terbaru Lowongan Kerja Technical Support Manado Oktober 2026 di Asuransi Bintang",
+   "posted": "30+ hari yang lalu",
+   "kind": "tetap"
+  },
+  {
    "title": "Senior Software Engineer - Fullstack, Product (Medan)",
    "company": "SawitPRO",
    "location": "Medan",
@@ -20120,7 +20120,7 @@
    "source_name": "Dealls",
    "sourceName": "Dealls",
    "summary": "",
-   "posted": "18 hari yang lalu",
+   "posted": "19 hari yang lalu",
    "work_type": "onsite",
    "kind": "tetap"
   },
@@ -21117,15 +21117,16 @@
    "kind": "tetap"
   },
   {
-   "title": "Lowongan Staff IT Programmer di Delifru Flavour Expert, Gresik | Glints",
+   "title": "Lowongan Onsite Programmer (Kediri) di Medify, | Glints",
    "company": null,
-   "location": "Gresik",
+   "location": "Kediri",
    "category": "Fullstack",
-   "url": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
-   "sourceUrl": "https://glints.com/id/opportunities/jobs/staff-it-programmer/7471919c-a84e-4fdd-a716-4ed4529ad768",
+   "url": "https://glints.com/id/opportunities/jobs/onsite-programmer-kediri/58f037e4-fd28-454e-8092-af26b93f5c42",
+   "sourceUrl": "https://glints.com/id/opportunities/jobs/onsite-programmer-kediri/58f037e4-fd28-454e-8092-af26b93f5c42",
    "source_name": "Glints",
    "sourceName": "Glints",
-   "summary": "Lowongan kerja Staff IT Programmer di Delifru Flavour Expert. Pengalaman 1 - 3 tahun. Contract, penempatan di Gresik .",
+   "summary": "Lowongan kerja Onsite Programmer ( Kediri ) di Medify. Pengalaman 1 - 3 tahun. Full time, penempatan di .",
+   "work_type": "onsite",
    "kind": "tetap"
   },
   {
